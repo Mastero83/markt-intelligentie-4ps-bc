@@ -5125,5 +5125,77 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-bc-expense-agent-bedrijfscreditcard-onkostenrapport-bcapps-14598",
+    "datum": "2026-11-29",
+    "gemeld_op": "2026-11-30",
+    "onderwerp": "Expense Agent: bedrijfscreditcardtransacties als regels in onkostenrapport (BC30)",
+    "samenvatting": "In de Business Central-broncode (BCApps PR #14598, BC30) kunnen bedrijfscreditcardtransacties nu aan onkostenrapporten worden toegevoegd voordat de bon bekend is. Bonnen kunnen daarna via nieuwe API's worden gematcht en bijgevoegd, waarbij de geëxtraheerde gegevens op declaraties en rapportregels worden toegepast.",
+    "relevantie": "Bouw- en installatiebedrijven met veel buitendienstpersoneel en bedrijfspassen krijgen hiermee een completere declaratieflow met de Expense Agent, die ook voor 4PS Construct-klanten op BC beschikbaar komt.",
+    "categorie": "ai_features",
+    "tags": [
+      "business-central",
+      "expense-agent",
+      "bc30",
+      "declaraties",
+      "creditcard",
+      "agents"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory – BCApps code changes (#14598)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bc30-business-skills-authoring-agent-eval-model-bcapps-14578",
+    "datum": "2026-11-27",
+    "gemeld_op": "2026-11-30",
+    "onderwerp": "BC30: verbeterde Business Skills-authoring en agent-evals per gekozen model",
+    "samenvatting": "In BCApps (BC30) is het schrijven van Business Skills verbeterd: Activate/Deactivate-acties op de lijst, een Markdown-editor en uitlegtekst over hoe Copilot en agents de skill-informatie gebruiken (PR #14578 en #14651). Daarnaast kunnen agent-evaluatiesuites nu vanuit de UI op een gekozen model worden gedraaid zonder testcode aan te passen (PR #14623).",
+    "relevantie": "Business Skills zijn de plek waar bedrijfsspecifieke regels voor Copilot en agents worden vastgelegd; voor 4PS en partners die bouwspecifieke skills en eigen agents bouwen wordt inrichten en testen hiermee eenvoudiger.",
+    "categorie": "ai_features",
+    "tags": [
+      "business-central",
+      "business-skills",
+      "bc30",
+      "agents",
+      "evaluatie",
+      "copilot"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory – BCApps code changes (#14578, #14651, #14623)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-buildern-mcp-claude-chatgpt-bouw-erp",
+    "datum": "2026-11-27",
+    "gemeld_op": "2026-11-30",
+    "onderwerp": "Buildern MCP: bouwsoftware koppelbaar aan Claude en ChatGPT",
+    "samenvatting": "Bouwsoftwareleverancier Buildern lanceerde op 27 november 2026 een MCP-koppeling (Advanced-abonnement) waarmee Claude, ChatGPT en andere MCP-assistenten live projectdata kunnen bevragen en bijwerken, zoals projecten, planning, begrotingen, inkooporders, meerwerk, dagrapporten, RFI's en urenstaten. De assistent ziet alleen wat de gebruikersrol toestaat en de beheerder bepaalt wie mag koppelen en welke acties zijn toegestaan.",
+    "relevantie": "Weer een bouwsoftwarepakket dat via MCP open gaat voor externe AI-assistenten, inclusief schrijfacties; een benchmark voor wat 4PS Construct met de BC MCP-server aan bouwklanten kan bieden.",
+    "categorie": "concurrentie",
+    "tags": [
+      "bouw",
+      "mcp",
+      "concurrentie",
+      "claude",
+      "chatgpt",
+      "bouwsoftware"
+    ],
+    "bronnen": [
+      {
+        "titel": "Buildern – Announcing Buildern MCP",
+        "url": "https://buildern.com/resources/blog/buildern-mcp-announcement/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]
