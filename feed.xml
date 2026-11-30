@@ -7,6 +7,26 @@
 <language>nl-nl</language>
 <lastBuildDate>Mon, 30 Nov 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Industra: Procore AI-agents voor één werkwijze over verspreide projectteams</title>
+<link>https://www.procore.com/casestudies/industra</link>
+<description>Probleem: de Canadese aannemer Industra werkt met teams op ver uit elkaar liggende projecten en zag dat medewerkers elk op hun eigen manier AI-tools gingen gebruiken, met wisselende resultaten. Oplossing: Industra startte met Procore's AI Starter Pack op drie projecten en gebruikt nu Procore AI-agents in het platform om submittals te beoordelen, tekeningconflicten te vinden via de RFI Agent en met Deep Search antwoorden uit bestekken te halen in plaats van handmatig in pdf's te zoeken; via Control Tower ziet de directie AI-gebruik en -kosten. Resultaat: op de pilotprojecten bespaart het volgens Industra ongeveer drie uur per week per projectleider per project en ongeveer de helft daarvan voor de uitvoerder; junior medewerkers kunnen reviews zelfstandiger afronden.
+
+Relevantie: Voor aannemers met meerdere vestigingen of projectteams: vraag of medewerkers nu al los ChatGPT of Copilot gebruiken en hoe ze dat willen standaardiseren, en verken of agents binnen het eigen systeem (Copilot en agents in BC/4PS) met centraal inzicht in gebruik en kosten één werkwijze kunnen geven.</description>
+<pubDate>Mon, 30 Nov 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-industra-procore-ai-agents-submittals-rfi</guid>
+</item>
+<item>
+<title>Samsara for Equipment: storingscodes van machines openen automatisch werkorders</title>
+<link>https://constructionmetrics.com/2026/11/29/samsara-360-camera-ai-open-cab-equipment/</link>
+<description>Probleem: bij incidenten met open-cabinemachines zoals graafmachines en heftrucks ontbreekt vaak beeld, en onderhoud en inzet van materieel lopen via losse fabrikantportalen. Oplossing: Samsara lanceerde een 360-camera met AI op het apparaat die telefoongebruik, gordelgebruik en harde stoten herkent, plus Samsara for Equipment, dat draaiuren en stationair draaien bijhoudt voor onderhoud op basis van uren; volgens Samsara kunnen agents automatisch een werkorder openen als een machine een storingscode meldt, en staan machines van verschillende merken in één dashboard. Resultaat: het gaat om een productlancering; er zijn nog geen resultaten uit de bouw, alleen claims van Samsara en een citaat van een klant buiten de bouw.
+
+Relevantie: Voor aannemers en grond-, weg- en waterbouwbedrijven met eigen materieelpark: vraag hoe onderhoud en storingen nu bij de materieeldienst binnenkomen en of telematica (draaiuren, storingscodes) automatisch onderhoudsorders in 4PS of BC zou moeten aanmaken.</description>
+<pubDate>Sun, 29 Nov 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-samsara-equipment-storingscode-werkorder</guid>
+</item>
+<item>
 <title>Expense Agent: bedrijfscreditcardtransacties als regels in onkostenrapport (BC30)</title>
 <link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
 <description>In de Business Central-broncode (BCApps PR #14598, BC30) kunnen bedrijfscreditcardtransacties nu aan onkostenrapporten worden toegevoegd voordat de bon bekend is. Bonnen kunnen daarna via nieuwe API's worden gematcht en bijgevoegd, waarbij de geëxtraheerde gegevens op declaraties en rapportregels worden toegepast.
@@ -15,6 +35,16 @@ Relevantie: Bouw- en installatiebedrijven met veel buitendienstpersoneel en bedr
 <pubDate>Sun, 29 Nov 2026 08:30:00 +0000</pubDate>
 <category>ai_features</category>
 <guid isPermaLink="false">radar-bc-expense-agent-bedrijfscreditcard-onkostenrapport-bcapps-14598</guid>
+</item>
+<item>
+<title>KBI Painting: AI-hoeveelheden halveren calculatietijd (ConstructConnect Takeoff BOOST)</title>
+<link>https://pmnsports.com/takeoff-boost-cut-my-estimates-by-50-to-not-use-it-would-be-crazy/</link>
+<description>Probleem: schildersbedrijf KBI Painting wil zoveel mogelijk inschrijven, maar herhalend meetwerk op tekeningen kostte de calculator veel tijd. Oplossing: met de Auto Takeoff van ConstructConnect Takeoff BOOST schaalt de calculator de tekening, kiest wat AI moet uitmeten en laat de hoeveelheden automatisch bepalen. Resultaat: bij een renovatie van 37 woongebouwen daalde de tijd volgens het artikel met ongeveer 91% (taken van 2 à 3 uur naar circa 15 minuten); de vrijgekomen tijd gebruikte het bedrijf om voor extra werk van 2 miljoen dollar in te schrijven en toch de oorspronkelijke deadline te halen.
+
+Relevantie: Voor onderaannemers en afbouwbedrijven die veel inschrijven: vraag hoeveel uur calculatie per inschrijving gaat zitten in herhalend meetwerk en hoeveel aanvragen ze nu laten liggen, en bespreek hoe AI-hoeveelheden kunnen doorstromen naar de calculatie- en projectmodule in 4PS of BC.</description>
+<pubDate>Sat, 28 Nov 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-kbi-painting-takeoff-boost-calculatie</guid>
 </item>
 <item>
 <title>Buildern MCP: bouwsoftware koppelbaar aan Claude en ChatGPT</title>
@@ -55,6 +85,16 @@ Relevantie: Bouw- en installatiebedrijven met veel buitendienstmedewerkers verli
 <pubDate>Thu, 26 Nov 2026 08:30:00 +0000</pubDate>
 <category>ai_features</category>
 <guid isPermaLink="false">radar-bc-expense-agent-lost-receipt-bcapps-14528</guid>
+</item>
+<item>
+<title>Peacock Salt: AI-orderagent verwerkt e-mailorders in Business Central (Agency AI)</title>
+<link>https://pacificaigroup.com/ai-revolution/news/peacock-salt-ai-order-agent</link>
+<description>Probleem: de Schotse zoutgroothandel Peacock Salt kreeg orders per e-mail in het eigen formaat van elke klant, vaak met hoeveelheden die naar pallets omgerekend moesten worden; handmatig lezen, matchen en invoeren in Business Central kostte volgens de case study zo'n 3 à 4 minuten per order. Oplossing: Agency AI bouwde een orderagent die de e-mail leest, klant en artikelen vindt, ruim 50 eigen bedrijfsregels toepast en goedgekeurde orders in Business Central zet; alles wat oordeel vraagt gaat naar het team. Er ging vijf maanden data-analyse aan vooraf, de agent is getest op circa 100.000 historische orders en de data blijft in de eigen Microsoft-omgeving. Resultaat: volgens de bedrijven kan de agent tot 30.000 orders per jaar verwerken en tot 2.000 uur handmatig controleren besparen; welk deel van de orders nog naar een mens gaat, wordt niet genoemd.
+
+Relevantie: Voor groothandels en toeleveranciers in de bouw met veel orders per mail: vraag hoeveel orders per dag binnenkomen, hoeveel van hun orderregels ze al op papier hebben staan, en of omrekeningen zoals pallets of verpakkingseenheden in hun stamdata kloppen, want dat bepaalt of een agent (of de Sales Order Agent) waarde oplevert.</description>
+<pubDate>Wed, 25 Nov 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-peacock-salt-ai-orderagent-business-central</guid>
 </item>
 <item>
 <title>Shimizu Corporation: eigen Copilot Studio-agents voor bouwplaats en kantoor (Beyont)</title>
