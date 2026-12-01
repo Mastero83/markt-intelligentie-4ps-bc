@@ -5388,5 +5388,79 @@
       }
     ],
     "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "uc-suffolk-ai-termijnstaat-controle",
+    "datum": "2026-11-30",
+    "gemeld_op": "2026-12-01",
+    "onderwerp": "Suffolk: AI controleert termijnstaten vóór indiening, 40+ uur/maand verwacht",
+    "samenvatting": "Probleem: termijnstaten (requisitions) bij een groot project liepen vertraging op door opmerkingen van de opdrachtgever en ontbrekende onderbouwing. Oplossing: Suffolk plaatst AI-engineers in projectteams en bouwde een AI-ondersteund termijnstaatproces, getraind op eerdere feedback van de opdrachtgever, dat waarschijnlijke problemen vóór indiening signaleert en de onderbouwende documenten verzamelt. Resultaat: Suffolk verwacht snellere goedkeuring, snellere betaling aan onderaannemers en meer dan 40 uur per maand tijdwinst voor het projectteam; daarnaast noemt de bron spraakgestuurde planning die meerdaagse planningsupdates terugbrengt tot uren.",
+    "relevantie": "Bij aannemers die termijnen factureren vanuit 4PS of BC: vraag hoe vaak termijnstaten worden afgekeurd of vertraagd en of de onderbouwing nu handmatig wordt verzameld, als opstap naar een agent die termijnen vooraf controleert op basis van eerdere afwijzingen.",
+    "categorie": "use_case",
+    "tags": [
+      "suffolk",
+      "termijnfacturering",
+      "ai-agent",
+      "bouw",
+      "cashflow",
+      "planning"
+    ],
+    "bronnen": [
+      {
+        "titel": "IT Brief: Why construction companies are putting AI engineers on the jobsite",
+        "url": "https://itbrief.news/story/why-construction-companies-are-putting-ai-engineers-on-the-jobsite"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-henny-procore-ai-scope-check-rfi",
+    "datum": "2026-11-26",
+    "gemeld_op": "2026-12-01",
+    "onderwerp": "Henny: Procore AI-agents voor scopecontrole, takenlijsten en specificatieconflicten",
+    "samenvatting": "Probleem: het handmatig vergelijken van compliance-rapporten met offertes van onderaannemers kostte uren en clausules werden gemist; voormannen hielden losse checklists bij en conflicterende specificaties kwamen pas laat aan het licht. Oplossing: drie maanden Procore AI op drie projecten, met de Deep Search Agent (90 pagina's compliance-rapport tegen scope en offerte, sequentiële takenlijsten per voorman) en de RFI Agent (vond tegenstrijdige vloerafwerkingsspecificaties en maakte een concept-RFI aan). Resultaat: scopecontrole van 3 uur naar 30 minuten (83% sneller, inclusief 10 minuten menselijke controle), 57% minder planningsadmin (circa 70 naar 30 minuten) en een specificatieconflict binnen 2 minuten gesignaleerd vóór de inkoop; mensen keuren alles zelf goed.",
+    "relevantie": "Bij bouwbedrijven die inkoop en onderaanneming in 4PS regelen: vraag hoeveel tijd het kost om offertes van onderaannemers tegen het bestek en eisen te toetsen, en of een agent die dat vooraf doet meerwerkdiscussies achteraf kan voorkomen.",
+    "categorie": "use_case",
+    "tags": [
+      "henny",
+      "procore",
+      "ai-agent",
+      "onderaanneming",
+      "inkoop",
+      "rfi",
+      "concurrentie"
+    ],
+    "bronnen": [
+      {
+        "titel": "Procore: Three ways Procore AI is saving Henny time on and off site",
+        "url": "https://www.procore.com/en-au/blog/three-ways-procore-ai-is-saving-henny-time-on-and-off-site"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-nb-aannemer-procore-sage-koppeling-calculatieagent",
+    "datum": "2026-11-25",
+    "gemeld_op": "2026-12-01",
+    "onderwerp": "Aannemer New Brunswick: einde dubbele factuurinvoer en AI-calculatieagent op eigen projecthistorie (Let's Nurture)",
+    "samenvatting": "Probleem: goedgekeurde facturen werden eerst in Procore en daarna handmatig in Sage 300 ingevoerd, en calculatoren zochten voor budgetramingen met de hand in oude projecten. Oplossing: een read-only koppeling die goedgekeurde facturen uit Procore in Sage 300 crediteuren zet, plus een AI-calculatieagent die op basis van projecttype, oppervlakte en locatie vergelijkbare eigen projecten zoekt en per CSI-divisie een bewerkbare Excel-raming maakt. Resultaat: volgens de partner 10 tot 15 uur dubbele invoer per week minder; de administratie controleert in plaats van overtypt.",
+    "relevantie": "Bij aannemers die project- en financiële administratie in aparte systemen hebben of nog vanuit Excel calculeren: vraag waar nu dubbel wordt ingevoerd en of hun nacalculatiedata in 4PS of BC bruikbaar is als basis voor een agent die snel een eerste budgetraming maakt.",
+    "categorie": "use_case",
+    "tags": [
+      "procore",
+      "sage",
+      "koppeling",
+      "calculatie",
+      "ai-agent",
+      "crediteuren",
+      "bouw"
+    ],
+    "bronnen": [
+      {
+        "titel": "Let's Nurture: 10–15 hours a week back for a New Brunswick general contractor",
+        "url": "https://www.letsnurture.ca/blog/portfolio/nb-general-contractor-procore-sage-ai-estimating-case-study.html"
+      }
+    ],
+    "bron_type": "usecase_radar"
   }
 ]
