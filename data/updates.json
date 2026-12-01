@@ -5295,5 +5295,98 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-megabau-network-dimensions-ai-agents-bc",
+    "datum": "2026-11-30",
+    "gemeld_op": "2026-12-01",
+    "onderwerp": "Network Dimensions (MEGABAU, bouw-ERP op BC) zet in op Copilot, AI-agents en Business Skills",
+    "samenvatting": "Network Dimensions, maker van de Oostenrijkse bouw-ERP MEGABAU op Business Central en inmiddels onderdeel van SYSTABUILD Software Group, presenteert AI en agents als integraal onderdeel van BC-processen. Het bedrijf noemt Business Skills en een 'Harness' voor gecontroleerde uitvoering van agents als kernbouwstenen en wil de nieuwe mogelijkheden gericht inzetten voor de bouwpraktijk.",
+    "relevantie": "Directe BC-gebaseerde bouw-ERP-concurrent van 4PS in DACH die publiekelijk positioneert op agentic AI met Business Skills.",
+    "categorie": "concurrentie",
+    "tags": [
+      "megabau",
+      "systabuild",
+      "bouw-erp",
+      "business-skills",
+      "ai-agents",
+      "copilot"
+    ],
+    "bronnen": [
+      {
+        "titel": "OTS – AI und Agents als integraler Bestandteil von Microsoft Business Central",
+        "url": "https://www.ots.at/presseaussendung/OTS_20261130_OTS0046/ai-und-agents-als-integraler-bestandteil-von-microsoft-business-central"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bcapps-14284-edocument-po-matching-model",
+    "datum": "2026-11-27",
+    "gemeld_op": "2026-12-01",
+    "onderwerp": "BC30: Copilot PO-matching voor E-Documenten standaard op nieuwer GPT-model",
+    "samenvatting": "BCApps-PR #14284 laat de legacy E-Document PO Copilot Matching standaard een nieuwere modeldeployment gebruiken, met een optionele Key Vault-override beperkt tot twee toegestane modellen; onbekende waarden vallen terug op de standaard.",
+    "relevantie": "Inkoopfactuur-naar-inkooporder-matching is kernproces voor bouw/installatie; modelwissel kan matchkwaliteit van inkomende facturen in BC beïnvloeden.",
+    "categorie": "ai_features",
+    "tags": [
+      "bcapps",
+      "e-document",
+      "copilot",
+      "po-matching",
+      "bc30"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory – code changes (BCApps #14284)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bcapps-14540-ai-troubleshooting-sessions",
+    "datum": "2026-11-30",
+    "gemeld_op": "2026-12-01",
+    "onderwerp": "BC30: pagina's om opgeslagen AI-troubleshootingsessies terug te zien",
+    "samenvatting": "BCApps-PR #14540 voegt in de System Application alleen-lezen pagina's toe waarmee gebruikers opgeslagen AI-troubleshootingsessies kunnen zoeken en bekijken, gefilterd op status.",
+    "relevantie": "Wijst op een AI-ondersteunde probleemoplossing in BC30 waarvan de sessies traceerbaar worden, relevant voor support en beheer van BC/4PS-omgevingen.",
+    "categorie": "ai_features",
+    "tags": [
+      "bcapps",
+      "troubleshooting",
+      "copilot",
+      "bc30",
+      "system-application"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory – code changes (BCApps #14540)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-acto-ai-agent-calculatie-webinar",
+    "datum": "2026-12-01",
+    "gemeld_op": "2026-12-01",
+    "onderwerp": "Acto demonstreert AI-agent voor calculatie in ActoBusiness (webinar 8 dec)",
+    "samenvatting": "Acto toont op 8 december 2026 in een webinar een AI-agent in ActoBusiness waarmee calculators vragen stellen aan hun eigen calculatiedata, zoals kostprijsopbouw, afwijkingen en risico's. Acto wil stapsgewijs AI-agents voor meer processen in de software beschikbaar maken.",
+    "relevantie": "Nederlandse calculatie-/bouwsoftware die naast of rond 4PS gebruikt wordt, brengt een agent op eigen data: concurrentiesignaal voor AI in calculatie.",
+    "categorie": "concurrentie",
+    "tags": [
+      "acto",
+      "calculatie",
+      "ai-agent",
+      "bouwsoftware",
+      "webinar"
+    ],
+    "bronnen": [
+      {
+        "titel": "Acto – Webinar: Slimmer calculeren met een AI-agent | 8 december 2026",
+        "url": "https://www.acto.nl/actueel/webinar-slimmer-calculeren-met-ai-agent-8-december-2026/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]

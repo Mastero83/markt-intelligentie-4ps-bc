@@ -5,7 +5,37 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Mon, 30 Nov 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>Acto demonstreert AI-agent voor calculatie in ActoBusiness (webinar 8 dec)</title>
+<link>https://www.acto.nl/actueel/webinar-slimmer-calculeren-met-ai-agent-8-december-2026/</link>
+<description>Acto toont op 8 december 2026 in een webinar een AI-agent in ActoBusiness waarmee calculators vragen stellen aan hun eigen calculatiedata, zoals kostprijsopbouw, afwijkingen en risico's. Acto wil stapsgewijs AI-agents voor meer processen in de software beschikbaar maken.
+
+Relevantie: Nederlandse calculatie-/bouwsoftware die naast of rond 4PS gebruikt wordt, brengt een agent op eigen data: concurrentiesignaal voor AI in calculatie.</description>
+<pubDate>Tue, 01 Dec 2026 08:30:00 +0000</pubDate>
+<category>concurrentie</category>
+<guid isPermaLink="false">radar-acto-ai-agent-calculatie-webinar</guid>
+</item>
+<item>
+<title>Network Dimensions (MEGABAU, bouw-ERP op BC) zet in op Copilot, AI-agents en Business Skills</title>
+<link>https://www.ots.at/presseaussendung/OTS_20261130_OTS0046/ai-und-agents-als-integraler-bestandteil-von-microsoft-business-central</link>
+<description>Network Dimensions, maker van de Oostenrijkse bouw-ERP MEGABAU op Business Central en inmiddels onderdeel van SYSTABUILD Software Group, presenteert AI en agents als integraal onderdeel van BC-processen. Het bedrijf noemt Business Skills en een 'Harness' voor gecontroleerde uitvoering van agents als kernbouwstenen en wil de nieuwe mogelijkheden gericht inzetten voor de bouwpraktijk.
+
+Relevantie: Directe BC-gebaseerde bouw-ERP-concurrent van 4PS in DACH die publiekelijk positioneert op agentic AI met Business Skills.</description>
+<pubDate>Mon, 30 Nov 2026 08:30:00 +0000</pubDate>
+<category>concurrentie</category>
+<guid isPermaLink="false">radar-megabau-network-dimensions-ai-agents-bc</guid>
+</item>
+<item>
+<title>BC30: pagina's om opgeslagen AI-troubleshootingsessies terug te zien</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>BCApps-PR #14540 voegt in de System Application alleen-lezen pagina's toe waarmee gebruikers opgeslagen AI-troubleshootingsessies kunnen zoeken en bekijken, gefilterd op status.
+
+Relevantie: Wijst op een AI-ondersteunde probleemoplossing in BC30 waarvan de sessies traceerbaar worden, relevant voor support en beheer van BC/4PS-omgevingen.</description>
+<pubDate>Mon, 30 Nov 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bcapps-14540-ai-troubleshooting-sessions</guid>
+</item>
 <item>
 <title>Industra: Procore AI-agents voor één werkwijze over verspreide projectteams</title>
 <link>https://www.procore.com/casestudies/industra</link>
@@ -45,6 +75,16 @@ Relevantie: Voor onderaannemers en afbouwbedrijven die veel inschrijven: vraag h
 <pubDate>Sat, 28 Nov 2026 08:30:00 +0000</pubDate>
 <category>use_case</category>
 <guid isPermaLink="false">uc-kbi-painting-takeoff-boost-calculatie</guid>
+</item>
+<item>
+<title>BC30: Copilot PO-matching voor E-Documenten standaard op nieuwer GPT-model</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>BCApps-PR #14284 laat de legacy E-Document PO Copilot Matching standaard een nieuwere modeldeployment gebruiken, met een optionele Key Vault-override beperkt tot twee toegestane modellen; onbekende waarden vallen terug op de standaard.
+
+Relevantie: Inkoopfactuur-naar-inkooporder-matching is kernproces voor bouw/installatie; modelwissel kan matchkwaliteit van inkomende facturen in BC beïnvloeden.</description>
+<pubDate>Fri, 27 Nov 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bcapps-14284-edocument-po-matching-model</guid>
 </item>
 <item>
 <title>Buildern MCP: bouwsoftware koppelbaar aan Claude en ChatGPT</title>
