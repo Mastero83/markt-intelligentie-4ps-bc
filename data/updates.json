@@ -5462,5 +5462,55 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-expensify-native-bc-integratie",
+    "datum": "2026-12-01",
+    "gemeld_op": "2026-12-02",
+    "onderwerp": "Expensify lanceert native integratie met Business Central",
+    "samenvatting": "Expensify biedt sinds 1 december 2026 een native tweerichtingskoppeling met Business Central voor Control-workspaces. Grootboekrekeningen, dimensies, leveranciers en btw-tarieven worden geïmporteerd; declaraties gaan als dagboekregels en kaartuitgaven als inkoopfacturen naar BC, met terugschrijven van vergoedingen. Installatie loopt via een Microsoft Marketplace-app en een Entra-app-registratie.",
+    "relevantie": "Directe concurrent van de Expense Agent van BC zelf: bij klanten met declaratievragen ligt de keuze nu tussen de eigen BC-agent (Copilot Credits) en een gespecialiseerde app.",
+    "categorie": "concurrentie",
+    "tags": [
+      "expensify",
+      "declaraties",
+      "expense-agent",
+      "integratie",
+      "appsource"
+    ],
+    "bronnen": [
+      {
+        "titel": "Business Wire: Expensify Launches Native Integration with Microsoft Dynamics 365 Business Central",
+        "url": "https://www.businesswire.com/news/home/20261201741392/en/Expensify-Launches-Native-Integration-with-Microsoft-Dynamics-365-Business-Central"
+      },
+      {
+        "titel": "Expensify Help: Connect to Business Central",
+        "url": "https://help.expensify.com/articles/new-expensify/connections/business-central/Connect-to-Business-Central"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bcapps-14706-expense-agent-evaluatie",
+    "datum": "2026-12-01",
+    "gemeld_op": "2026-12-02",
+    "onderwerp": "Expense Agent-setup verduidelijkt evaluatievoorwaarden (BCApps #14706, BC30)",
+    "samenvatting": "De setupwizard van de Expense Agent vermeldt nu dat de evaluatie experimenteel is en kan wijzigen, dat de gratis evaluatieruimte gedeeld wordt over de hele omgeving en dat de agent niet automatisch boekt.",
+    "relevantie": "Handig voor verwachtingsmanagement bij BC/4PS-klanten die de Expense Agent willen proberen: de gratis ruimte is per omgeving gedeeld en er blijft altijd een menselijke boeking nodig.",
+    "categorie": "ai_features",
+    "tags": [
+      "expense-agent",
+      "bcapps",
+      "bc30",
+      "copilot-credits",
+      "evaluatie"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory: code changes (BCApps #14706)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]
