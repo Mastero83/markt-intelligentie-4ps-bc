@@ -5512,5 +5512,126 @@
       }
     ],
     "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "uc-hofman-bouwbedrijf-hofbot-copilot-agent",
+    "datum": "2026-11-30",
+    "gemeld_op": "2026-12-02",
+    "onderwerp": "Hofman Bouwbedrijf: eigen Copilot-agent 'Hofbot' als digitale bouwassistent voor nieuwe medewerkers",
+    "samenvatting": "Probleem: een junior werkvoorbereider loopt in het begin met veel vragen rond, en niet voor elke vraag is een ervaren collega nodig. Oplossing: het bouwbedrijf bouwde zelf in Microsoft Copilot een agent (Hofbot) die vragen over regelgeving en werkwijzen beantwoordt, waarbij de beheerder bepaalt tot welke informatie de agent toegang heeft; sinds rond de Bouwvak 2026 beschikbaar voor alle medewerkers omdat iedereen al met Copilot werkt. Resultaat: volgens het bedrijf heeft een medewerker binnen een minuut antwoord zonder een collega te benaderen; uitbreiding met HR-vragen op basis van personeelsmappen staat gepland.",
+    "relevantie": "Bij bouw- en installatiebedrijven met krapte en veel instroom van junioren: vraag hoeveel tijd ervaren werkvoorbereiders kwijt zijn aan vragen van nieuwe collega's en of procedures, KAM-documenten en 4PS-werkinstructies al op één plek staan om een kennisagent op te bouwen.",
+    "categorie": "use_case",
+    "tags": [
+      "copilot",
+      "copilot-studio",
+      "kennisagent",
+      "onboarding",
+      "werkvoorbereiding",
+      "bouw",
+      "nederland"
+    ],
+    "bronnen": [
+      {
+        "titel": "Bouwend Nederland: Hofman Bouwbedrijf ontwikkelt AI-tool voor eigen collega's",
+        "url": "https://www.bouwendnederland.nl/nieuws/regio-randstad-zuid/hofbot"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-tso-data-communicationcenter-ai-klantenservice-bc",
+    "datum": "2026-11-30",
+    "gemeld_op": "2026-12-02",
+    "onderwerp": "TSO-DATA CommunicationCenter: AI-agent bereidt klantenservicemails voor in Business Central",
+    "samenvatting": "Probleem: medewerkers klantenservice wisselen per mail tussen Outlook en Business Central om klantgegevens en documenten op te zoeken en een antwoord te schrijven. Oplossing: de AI-uitbreiding van het CommunicationCenter (ISV-app in BC) herkent het verzoek, koppelt het aan de juiste klant en eventuele documenten en maakt een antwoordconcept, bijvoorbeeld voor factuurkopieën, leverstatus, offerteaanvragen en klachten; het serviceteam controleert, past aan en verstuurt. Resultaat: de bron noemt geen cijfers; medewerkers krijgen een voorbereide zaak met de relevante informatie in plaats van alleen de mail.",
+    "relevantie": "Bij BC- of 4PS-klanten met een drukke servicemailbox of binnendienst: vraag welk deel van de mails gaat over factuurkopieën, leverdata of status van een werkbon, want die zijn met data uit het ERP voor te bereiden zonder dat de mens de controle verliest.",
+    "categorie": "use_case",
+    "tags": [
+      "business-central",
+      "isv",
+      "klantenservice",
+      "e-mail",
+      "ai-agent",
+      "human-in-the-loop"
+    ],
+    "bronnen": [
+      {
+        "titel": "TSO-DATA: KI im Kundenservice – E-Mail-Bearbeitung in Business Central",
+        "url": "https://www.tso.de/aktuelles/news/ki-im-kundenservice-wie-tso-data-in-business-central-die-e-mail-bearbeitung-vereinfacht/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-b2b-leverancier-email-naar-order-bc-azure-ai-foundry",
+    "datum": "2026-12-02",
+    "gemeld_op": "2026-12-02",
+    "onderwerp": "Nederlandse B2B-leverancier: orders uit e-mail en bijlagen klaargezet in Business Central via Azure AI Foundry",
+    "samenvatting": "Probleem: orders kwamen per mail binnen als vrije tekst, PDF of Excel en werden één voor één overgetypt in Business Central; mails na kantoortijd bleven tot de volgende dag liggen. Oplossing: een AI-pipeline (Python, Azure Container Apps, Microsoft Graph, een Mistral-model via Azure AI Foundry en de Business Central API) leest elke vijf minuten de ordermailbox, haalt klant, artikelen, aantallen en eenheden eruit en zet de order klaar ter controle; klantspecifieke regels staan in BC zelf, met waardecheck op eenheden en bescherming tegen dubbele orders. Resultaat: live sinds juli 2026 en overgedragen naar de eigen Azure-omgeving van de klant; de bron noemt geen tijdwinstcijfers.",
+    "relevantie": "Bij groothandels en toeleveranciers in bouw en installatie die orders per mail of Excel ontvangen: vraag hoeveel orders de binnendienst dagelijks overtypt en welke fouten (eenheden, dubbele orders) nu het meeste kosten, en laat zien dat dit ook met een eigen Foundry-oplossing naast de standaard Sales Order Agent kan.",
+    "categorie": "use_case",
+    "tags": [
+      "business-central",
+      "azure-ai-foundry",
+      "orderverwerking",
+      "e-mail",
+      "maatwerk",
+      "human-in-the-loop"
+    ],
+    "bronnen": [
+      {
+        "titel": "Mannes Mokkenstorm: Van inbox naar order in Business Central",
+        "url": "https://mokkenstorm.com/projects/email-to-order"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-sinclar-group-truvio-ap-automatisering-bc",
+    "datum": "2026-12-02",
+    "gemeld_op": "2026-12-02",
+    "onderwerp": "Sinclar Group: AI-crediteurenautomatisering over zes entiteiten in Business Central (Truvio)",
+    "samenvatting": "Probleem: bij de migratie van NAV naar Business Central kwamen facturen op meerdere locaties op papier binnen, met per vestiging eigen goedkeuring en codering en weinig zicht op de status. Oplossing: Truvio AP Automation in BC, waarbij het crediteurenteam zelf playbooks en codeerregels traint, inkoopoffertes en -orders digitaal laat goedkeuren (ook mobiel) en three-way matching gebruikt; contracten met kostencodes en budgetten worden tegen binnenkomende facturen gematcht. Resultaat: volgens de bron ongeveer 70% van de facturen zonder menselijke tussenkomst, één crediteurenteam voor zes entiteiten zonder vacatures op te vullen en geen papieren archief meer.",
+    "relevantie": "Bij bouw- en installatiegroepen met meerdere werkmaatschappijen op 4PS of BC: vraag hoe inkoopfacturen nu per vestiging binnenkomen en goedgekeurd worden, en of contracten met onderaannemers al met budgetten in het systeem staan zodat facturen daar automatisch tegen kunnen worden gematcht.",
+    "categorie": "use_case",
+    "tags": [
+      "business-central",
+      "crediteuren",
+      "factuurverwerking",
+      "multi-entiteit",
+      "three-way-matching",
+      "nav-migratie"
+    ],
+    "bronnen": [
+      {
+        "titel": "Truvio: How Sinclar Group Centralized AP Across Six Entities",
+        "url": "https://truvio.com/case-studies/how-sinclar-group-scaled-ap-automation-across-six-entities-within-business-central"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-wattco-ai-monteurshandleiding-werkvoorbereiding",
+    "datum": "2026-12-02",
+    "gemeld_op": "2026-12-02",
+    "onderwerp": "Wattco: AI stelt monteurshandleidingen samen uit plattegronden van de hoofdaannemer (testfase)",
+    "samenvatting": "Probleem: in de werkvoorbereiding van dit installatie- en solarbedrijf werden monteurshandleidingen per bouwnummer handmatig gemaakt door verdiepingen uit bouwtekeningen te screenshotten en samen te voegen. Oplossing: een maatwerk-AI-tool haalt de juiste verdiepingen uit de ontvangen plattegronden en stelt de handleiding per bouwnummer in één keer samen. Resultaat: beoogd van 16 naar 2 uur werkvoorbereiding per project; de partner geeft aan dat het traject nog in de testfase zit en de cijfers nog worden gevalideerd.",
+    "relevantie": "Bij installateurs die als onderaannemer in woningbouwprojecten met veel bouwnummers werken: vraag hoeveel uur de werkvoorbereiding per project kwijt is aan het knippen en plakken van tekeningen voor de monteur, en of die output gekoppeld kan worden aan het project of de werkbon in 4PS.",
+    "categorie": "use_case",
+    "tags": [
+      "installatietechniek",
+      "werkvoorbereiding",
+      "bouwtekeningen",
+      "document-ai",
+      "woningbouw",
+      "nederland"
+    ],
+    "bronnen": [
+      {
+        "titel": "RB AI-Processen: Case Wattco – AI in de werkvoorbereiding",
+        "url": "https://www.ai-processen.nl/cases/wattco"
+      }
+    ],
+    "bron_type": "usecase_radar"
   }
 ]

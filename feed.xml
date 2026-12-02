@@ -7,6 +7,36 @@
 <language>nl-nl</language>
 <lastBuildDate>Wed, 02 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Wattco: AI stelt monteurshandleidingen samen uit plattegronden van de hoofdaannemer (testfase)</title>
+<link>https://www.ai-processen.nl/cases/wattco</link>
+<description>Probleem: in de werkvoorbereiding van dit installatie- en solarbedrijf werden monteurshandleidingen per bouwnummer handmatig gemaakt door verdiepingen uit bouwtekeningen te screenshotten en samen te voegen. Oplossing: een maatwerk-AI-tool haalt de juiste verdiepingen uit de ontvangen plattegronden en stelt de handleiding per bouwnummer in één keer samen. Resultaat: beoogd van 16 naar 2 uur werkvoorbereiding per project; de partner geeft aan dat het traject nog in de testfase zit en de cijfers nog worden gevalideerd.
+
+Relevantie: Bij installateurs die als onderaannemer in woningbouwprojecten met veel bouwnummers werken: vraag hoeveel uur de werkvoorbereiding per project kwijt is aan het knippen en plakken van tekeningen voor de monteur, en of die output gekoppeld kan worden aan het project of de werkbon in 4PS.</description>
+<pubDate>Wed, 02 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-wattco-ai-monteurshandleiding-werkvoorbereiding</guid>
+</item>
+<item>
+<title>Sinclar Group: AI-crediteurenautomatisering over zes entiteiten in Business Central (Truvio)</title>
+<link>https://truvio.com/case-studies/how-sinclar-group-scaled-ap-automation-across-six-entities-within-business-central</link>
+<description>Probleem: bij de migratie van NAV naar Business Central kwamen facturen op meerdere locaties op papier binnen, met per vestiging eigen goedkeuring en codering en weinig zicht op de status. Oplossing: Truvio AP Automation in BC, waarbij het crediteurenteam zelf playbooks en codeerregels traint, inkoopoffertes en -orders digitaal laat goedkeuren (ook mobiel) en three-way matching gebruikt; contracten met kostencodes en budgetten worden tegen binnenkomende facturen gematcht. Resultaat: volgens de bron ongeveer 70% van de facturen zonder menselijke tussenkomst, één crediteurenteam voor zes entiteiten zonder vacatures op te vullen en geen papieren archief meer.
+
+Relevantie: Bij bouw- en installatiegroepen met meerdere werkmaatschappijen op 4PS of BC: vraag hoe inkoopfacturen nu per vestiging binnenkomen en goedgekeurd worden, en of contracten met onderaannemers al met budgetten in het systeem staan zodat facturen daar automatisch tegen kunnen worden gematcht.</description>
+<pubDate>Wed, 02 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-sinclar-group-truvio-ap-automatisering-bc</guid>
+</item>
+<item>
+<title>Nederlandse B2B-leverancier: orders uit e-mail en bijlagen klaargezet in Business Central via Azure AI Foundry</title>
+<link>https://mokkenstorm.com/projects/email-to-order</link>
+<description>Probleem: orders kwamen per mail binnen als vrije tekst, PDF of Excel en werden één voor één overgetypt in Business Central; mails na kantoortijd bleven tot de volgende dag liggen. Oplossing: een AI-pipeline (Python, Azure Container Apps, Microsoft Graph, een Mistral-model via Azure AI Foundry en de Business Central API) leest elke vijf minuten de ordermailbox, haalt klant, artikelen, aantallen en eenheden eruit en zet de order klaar ter controle; klantspecifieke regels staan in BC zelf, met waardecheck op eenheden en bescherming tegen dubbele orders. Resultaat: live sinds juli 2026 en overgedragen naar de eigen Azure-omgeving van de klant; de bron noemt geen tijdwinstcijfers.
+
+Relevantie: Bij groothandels en toeleveranciers in bouw en installatie die orders per mail of Excel ontvangen: vraag hoeveel orders de binnendienst dagelijks overtypt en welke fouten (eenheden, dubbele orders) nu het meeste kosten, en laat zien dat dit ook met een eigen Foundry-oplossing naast de standaard Sales Order Agent kan.</description>
+<pubDate>Wed, 02 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-b2b-leverancier-email-naar-order-bc-azure-ai-foundry</guid>
+</item>
+<item>
 <title>Expensify lanceert native integratie met Business Central</title>
 <link>https://www.businesswire.com/news/home/20261201741392/en/Expensify-Launches-Native-Integration-with-Microsoft-Dynamics-365-Business-Central</link>
 <description>Expensify biedt sinds 1 december 2026 een native tweerichtingskoppeling met Business Central voor Control-workspaces. Grootboekrekeningen, dimensies, leveranciers en btw-tarieven worden geïmporteerd; declaraties gaan als dagboekregels en kaartuitgaven als inkoopfacturen naar BC, met terugschrijven van vergoedingen. Installatie loopt via een Microsoft Marketplace-app en een Entra-app-registratie.
@@ -35,6 +65,26 @@ Relevantie: Nederlandse calculatie-/bouwsoftware die naast of rond 4PS gebruikt 
 <pubDate>Tue, 01 Dec 2026 08:30:00 +0000</pubDate>
 <category>concurrentie</category>
 <guid isPermaLink="false">radar-acto-ai-agent-calculatie-webinar</guid>
+</item>
+<item>
+<title>TSO-DATA CommunicationCenter: AI-agent bereidt klantenservicemails voor in Business Central</title>
+<link>https://www.tso.de/aktuelles/news/ki-im-kundenservice-wie-tso-data-in-business-central-die-e-mail-bearbeitung-vereinfacht/</link>
+<description>Probleem: medewerkers klantenservice wisselen per mail tussen Outlook en Business Central om klantgegevens en documenten op te zoeken en een antwoord te schrijven. Oplossing: de AI-uitbreiding van het CommunicationCenter (ISV-app in BC) herkent het verzoek, koppelt het aan de juiste klant en eventuele documenten en maakt een antwoordconcept, bijvoorbeeld voor factuurkopieën, leverstatus, offerteaanvragen en klachten; het serviceteam controleert, past aan en verstuurt. Resultaat: de bron noemt geen cijfers; medewerkers krijgen een voorbereide zaak met de relevante informatie in plaats van alleen de mail.
+
+Relevantie: Bij BC- of 4PS-klanten met een drukke servicemailbox of binnendienst: vraag welk deel van de mails gaat over factuurkopieën, leverdata of status van een werkbon, want die zijn met data uit het ERP voor te bereiden zonder dat de mens de controle verliest.</description>
+<pubDate>Mon, 30 Nov 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-tso-data-communicationcenter-ai-klantenservice-bc</guid>
+</item>
+<item>
+<title>Hofman Bouwbedrijf: eigen Copilot-agent 'Hofbot' als digitale bouwassistent voor nieuwe medewerkers</title>
+<link>https://www.bouwendnederland.nl/nieuws/regio-randstad-zuid/hofbot</link>
+<description>Probleem: een junior werkvoorbereider loopt in het begin met veel vragen rond, en niet voor elke vraag is een ervaren collega nodig. Oplossing: het bouwbedrijf bouwde zelf in Microsoft Copilot een agent (Hofbot) die vragen over regelgeving en werkwijzen beantwoordt, waarbij de beheerder bepaalt tot welke informatie de agent toegang heeft; sinds rond de Bouwvak 2026 beschikbaar voor alle medewerkers omdat iedereen al met Copilot werkt. Resultaat: volgens het bedrijf heeft een medewerker binnen een minuut antwoord zonder een collega te benaderen; uitbreiding met HR-vragen op basis van personeelsmappen staat gepland.
+
+Relevantie: Bij bouw- en installatiebedrijven met krapte en veel instroom van junioren: vraag hoeveel tijd ervaren werkvoorbereiders kwijt zijn aan vragen van nieuwe collega's en of procedures, KAM-documenten en 4PS-werkinstructies al op één plek staan om een kennisagent op te bouwen.</description>
+<pubDate>Mon, 30 Nov 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-hofman-bouwbedrijf-hofbot-copilot-agent</guid>
 </item>
 <item>
 <title>Suffolk: AI controleert termijnstaten vóór indiening, 40+ uur/maand verwacht</title>
