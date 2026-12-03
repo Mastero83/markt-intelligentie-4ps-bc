@@ -5,7 +5,37 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Wed, 02 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>Nishimatsu Construction: AI-agent maakt aantekeningen van ervaren projectleiders in BIM bruikbaar op andere projecten (EdgeLab)</title>
+<link>https://kensetsu-biz-japan.com/2026/12/03/20261203-1/</link>
+<description>Probleem: bij de Japanse bouwer Nishimatsu legden ervaren projectleiders (bouwplaatshoofden) aandachtspunten vast op de betreffende plek in het BIM-model, maar die kennis bleef binnen het eigen project en jongere technici op andere projecten konden er niet bij. Oplossing: een proef koppelt Autodesk Forma aan de AI-agent 'Takkun AI' van EdgeLab, die de aantekeningen inclusief het waarom als kennis ordent; jongere technici raadplegen die via chat, en bij het inlezen van een uitvoeringsplan komt relevante kennis al in de planfase naar voren, zonder extra invoer voor de projectleiders. Resultaat: nog geen; het effect wordt volgens de bron getoetst op basis van gebruik door jongere technici.
+
+Relevantie: Bij bouw- en infrabedrijven met vergrijzende uitvoerders en veel nieuwe werkvoorbereiders: vraag waar lessen uit afgeronde projecten (faalkosten, meerwerk, aandachtspunten) nu blijven, en of die aan project- en calculatiegegevens in 4PS gekoppeld kunnen worden zodat een agent ze bij een nieuw plan of nieuwe begroting voorlegt.</description>
+<pubDate>Thu, 03 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-nishimatsu-edgelab-ai-kennisoverdracht-uitvoering-bim</guid>
+</item>
+<item>
+<title>L&amp;L Ventures: AI controleert onderaannemersfacturen, verzekeringsbewijs en lien releases vóór betaling (LATO AI)</title>
+<link>https://www.prlog.org/13184722-lato-ai-helps-general-contractors-get-back-to-building.html</link>
+<description>Probleem: bij dit Amerikaanse bedrijf in residentiële bouwprojecten zat de bottleneck in de verwerking van inkoopfacturen van onderaannemers. Oplossing: LATO AI integreerde software met de bestaande systemen die binnenkomende facturen leest, controleert of het verzekeringscertificaat van de onderaannemer nog geldig is en nagaat of de lien releases (afstandsverklaringen van pandrecht) compleet en correct zijn voordat een betaling wordt verwerkt. Resultaat: volgens de bron tijdigere betalingen voor onderaannemers en zekerheid dat aan alle administratieve eisen is voldaan; er worden geen cijfers genoemd.
+
+Relevantie: Bij aannemers die veel met onderaannemers werken op 4PS of BC: vraag welke controles (verzekering, G-rekening/ketenaansprakelijkheid, geleverde documenten) nu handmatig gebeuren voordat een onderaannemersfactuur wordt vrijgegeven, en of een agent die checks vóór de betaalrun kan doen.</description>
+<pubDate>Wed, 02 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-ll-ventures-lato-ai-onderaannemersfacturen-compliance</guid>
+</item>
+<item>
+<title>Franjo Construction: AI volgt uitvraag aan onderaannemers op via e-mail, sms en AI-telefoontjes (LATO AI)</title>
+<link>https://www.prlog.org/13184722-lato-ai-helps-general-contractors-get-back-to-building.html</link>
+<description>Probleem: projectmanagers van deze Amerikaanse aannemer in utiliteits- en industriebouw besteedden veel tijd aan bellen en mailen van onderaannemers om te weten of die op een project zouden inschrijven, zonder garantie dat alle disciplines gedekt waren. Oplossing: een maatwerkoplossing van LATO AI haalt automatisch de lijsten met inschrijvers op en benadert leveranciers via e-mail, sms en AI-gestuurde telefoongesprekken, met opvolging van wie nog niet reageerde. Resultaat: volgens de bron zekerheid over volledige dekking van alle disciplines vóór de start, en onderaannemers weten dat ze de volledige scope hebben ontvangen; er worden geen cijfers genoemd.
+
+Relevantie: Bij aannemers met een eigen calculatie- of inkoopafdeling: vraag hoe de uitvraag aan onderaannemers nu wordt bijgehouden en opgevolgd, en of de onderaannemers- en projectgegevens uit 4PS of BC gebruikt kunnen worden om die opvolging door een agent te laten doen.</description>
+<pubDate>Wed, 02 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-franjo-construction-lato-ai-uitvraag-onderaannemers</guid>
+</item>
 <item>
 <title>Wattco: AI stelt monteurshandleidingen samen uit plattegronden van de hoofdaannemer (testfase)</title>
 <link>https://www.ai-processen.nl/cases/wattco</link>

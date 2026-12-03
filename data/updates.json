@@ -5633,5 +5633,77 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-ll-ventures-lato-ai-onderaannemersfacturen-compliance",
+    "datum": "2026-12-02",
+    "gemeld_op": "2026-12-03",
+    "onderwerp": "L&L Ventures: AI controleert onderaannemersfacturen, verzekeringsbewijs en lien releases vóór betaling (LATO AI)",
+    "samenvatting": "Probleem: bij dit Amerikaanse bedrijf in residentiële bouwprojecten zat de bottleneck in de verwerking van inkoopfacturen van onderaannemers. Oplossing: LATO AI integreerde software met de bestaande systemen die binnenkomende facturen leest, controleert of het verzekeringscertificaat van de onderaannemer nog geldig is en nagaat of de lien releases (afstandsverklaringen van pandrecht) compleet en correct zijn voordat een betaling wordt verwerkt. Resultaat: volgens de bron tijdigere betalingen voor onderaannemers en zekerheid dat aan alle administratieve eisen is voldaan; er worden geen cijfers genoemd.",
+    "relevantie": "Bij aannemers die veel met onderaannemers werken op 4PS of BC: vraag welke controles (verzekering, G-rekening/ketenaansprakelijkheid, geleverde documenten) nu handmatig gebeuren voordat een onderaannemersfactuur wordt vrijgegeven, en of een agent die checks vóór de betaalrun kan doen.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "onderaannemers",
+      "factuurverwerking",
+      "compliance",
+      "crediteuren",
+      "ai-agent"
+    ],
+    "bronnen": [
+      {
+        "titel": "PRLog (LATO AI): LATO AI Helps General Contractors Get Back to Building",
+        "url": "https://www.prlog.org/13184722-lato-ai-helps-general-contractors-get-back-to-building.html"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-franjo-construction-lato-ai-uitvraag-onderaannemers",
+    "datum": "2026-12-02",
+    "gemeld_op": "2026-12-03",
+    "onderwerp": "Franjo Construction: AI volgt uitvraag aan onderaannemers op via e-mail, sms en AI-telefoontjes (LATO AI)",
+    "samenvatting": "Probleem: projectmanagers van deze Amerikaanse aannemer in utiliteits- en industriebouw besteedden veel tijd aan bellen en mailen van onderaannemers om te weten of die op een project zouden inschrijven, zonder garantie dat alle disciplines gedekt waren. Oplossing: een maatwerkoplossing van LATO AI haalt automatisch de lijsten met inschrijvers op en benadert leveranciers via e-mail, sms en AI-gestuurde telefoongesprekken, met opvolging van wie nog niet reageerde. Resultaat: volgens de bron zekerheid over volledige dekking van alle disciplines vóór de start, en onderaannemers weten dat ze de volledige scope hebben ontvangen; er worden geen cijfers genoemd.",
+    "relevantie": "Bij aannemers met een eigen calculatie- of inkoopafdeling: vraag hoe de uitvraag aan onderaannemers nu wordt bijgehouden en opgevolgd, en of de onderaannemers- en projectgegevens uit 4PS of BC gebruikt kunnen worden om die opvolging door een agent te laten doen.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "calculatie",
+      "aanbesteding",
+      "onderaannemers",
+      "inkoop",
+      "ai-agent"
+    ],
+    "bronnen": [
+      {
+        "titel": "PRLog (LATO AI): LATO AI Helps General Contractors Get Back to Building",
+        "url": "https://www.prlog.org/13184722-lato-ai-helps-general-contractors-get-back-to-building.html"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-nishimatsu-edgelab-ai-kennisoverdracht-uitvoering-bim",
+    "datum": "2026-12-03",
+    "gemeld_op": "2026-12-03",
+    "onderwerp": "Nishimatsu Construction: AI-agent maakt aantekeningen van ervaren projectleiders in BIM bruikbaar op andere projecten (EdgeLab)",
+    "samenvatting": "Probleem: bij de Japanse bouwer Nishimatsu legden ervaren projectleiders (bouwplaatshoofden) aandachtspunten vast op de betreffende plek in het BIM-model, maar die kennis bleef binnen het eigen project en jongere technici op andere projecten konden er niet bij. Oplossing: een proef koppelt Autodesk Forma aan de AI-agent 'Takkun AI' van EdgeLab, die de aantekeningen inclusief het waarom als kennis ordent; jongere technici raadplegen die via chat, en bij het inlezen van een uitvoeringsplan komt relevante kennis al in de planfase naar voren, zonder extra invoer voor de projectleiders. Resultaat: nog geen; het effect wordt volgens de bron getoetst op basis van gebruik door jongere technici.",
+    "relevantie": "Bij bouw- en infrabedrijven met vergrijzende uitvoerders en veel nieuwe werkvoorbereiders: vraag waar lessen uit afgeronde projecten (faalkosten, meerwerk, aandachtspunten) nu blijven, en of die aan project- en calculatiegegevens in 4PS gekoppeld kunnen worden zodat een agent ze bij een nieuw plan of nieuwe begroting voorlegt.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "kennisoverdracht",
+      "bim",
+      "werkvoorbereiding",
+      "ai-agent",
+      "japan"
+    ],
+    "bronnen": [
+      {
+        "titel": "Kensetsu Biz Japan (PR TIMES/EdgeLab): Nishimatsu en EdgeLab starten AI-kennisoverdracht vanuit BIM",
+        "url": "https://kensetsu-biz-japan.com/2026/12/03/20261203-1/"
+      }
+    ],
+    "bron_type": "usecase_radar"
   }
 ]
