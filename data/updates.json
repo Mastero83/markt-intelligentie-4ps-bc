@@ -5705,5 +5705,75 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-bc-copilot-artikelvervanging-stopgezet-2026-12-02",
+    "datum": "2026-12-02",
+    "gemeld_op": "2026-12-04",
+    "onderwerp": "Copilot-suggesties voor vervangende artikelen in Business Central stopgezet per 2 december 2026",
+    "samenvatting": "Microsoft heeft de Copilot-functie die vervangende artikelen voorstelt per 2 december 2026 uitgeschakeld. Bestaande vervangingsrecords en handmatig beheer blijven werken; Microsoft verwijst naar 'modern search' op de artikellijst om vervangers te vinden.",
+    "relevantie": "Klanten die deze Copilot-preview gebruikten voor artikelbeheer of inkoop moeten terug naar modern search of handmatig beheer, en het laat zien dat Microsoft preview-Copilotfuncties ook weer schrapt.",
+    "categorie": "product_release",
+    "tags": [
+      "microsoft",
+      "business-central",
+      "copilot",
+      "deprecation",
+      "artikelbeheer"
+    ],
+    "bronnen": [
+      {
+        "titel": "Microsoft Learn: Suggest substitute items with Copilot",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/suggest-item-substitutions-copilot"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bcapps-14739-payables-agent-data-query-tools",
+    "datum": "2026-12-03",
+    "gemeld_op": "2026-12-04",
+    "onderwerp": "Payables Agent krijgt data query tools en bijgestelde promptinstructies (BCApps #14739, BC30)",
+    "samenvatting": "Met de samengevoegde wijziging #14739 in de main-branch (BC30) kan de Payables Agent in Business Central data query tools gebruiken. De promptinstructies van de agent zijn bijgesteld op basis van eerste tests.",
+    "relevantie": "De inkoopfactuur-agent kan straks zelf BC-gegevens opvragen bij het verwerken van facturen, wat relevant is voor de grote stroom inkoopfacturen bij bouw- en installatiebedrijven op BC/4PS.",
+    "categorie": "ai_features",
+    "tags": [
+      "microsoft",
+      "business-central",
+      "payables-agent",
+      "bcapps",
+      "data-query-tools",
+      "bc30"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory: code changes (#14739)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-cloudmagazin-sales-order-agent-payables-agent-duits-credits",
+    "datum": "2026-12-03",
+    "gemeld_op": "2026-12-04",
+    "onderwerp": "Praktijkartikel: Sales Order Agent op gedeelde mailbox, taalondersteuning Payables Agent en Copilot Credits-voorbeeld",
+    "samenvatting": "Cloudmagazin beschrijft dat de Sales Order Agent op een gedeelde verkoopmailbox volledige toegang en 'verzenden als'-rechten nodig heeft. Volgens het artikel is Duitse taalondersteuning voor de Payables Agent onduidelijk omdat Microsofts informatie elkaar tegenspreekt. In Microsofts rekenvoorbeeld kosten 100 inkoopfacturen met elk drie regels 6.500 Copilot Credits.",
+    "relevantie": "Bruikbaar voor de implementatie- en kostenparagraaf bij BC/4PS-klanten: mailboxrechten, taalvereisten en een concreet Credits-voorbeeld voor factuurverwerking.",
+    "categorie": "prijzen_licenties",
+    "tags": [
+      "business-central",
+      "sales-order-agent",
+      "payables-agent",
+      "copilot-credits",
+      "implementatie"
+    ],
+    "bronnen": [
+      {
+        "titel": "Cloudmagazin: Angebote schneller schreiben: KI-Agent in Business Central",
+        "url": "https://www.cloudmagazin.com/2026/12/03/angebote-schneller-schreiben-ki-agent-in-business-central/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]

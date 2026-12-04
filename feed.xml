@@ -5,7 +5,27 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Thu, 03 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>Praktijkartikel: Sales Order Agent op gedeelde mailbox, taalondersteuning Payables Agent en Copilot Credits-voorbeeld</title>
+<link>https://www.cloudmagazin.com/2026/12/03/angebote-schneller-schreiben-ki-agent-in-business-central/</link>
+<description>Cloudmagazin beschrijft dat de Sales Order Agent op een gedeelde verkoopmailbox volledige toegang en 'verzenden als'-rechten nodig heeft. Volgens het artikel is Duitse taalondersteuning voor de Payables Agent onduidelijk omdat Microsofts informatie elkaar tegenspreekt. In Microsofts rekenvoorbeeld kosten 100 inkoopfacturen met elk drie regels 6.500 Copilot Credits.
+
+Relevantie: Bruikbaar voor de implementatie- en kostenparagraaf bij BC/4PS-klanten: mailboxrechten, taalvereisten en een concreet Credits-voorbeeld voor factuurverwerking.</description>
+<pubDate>Thu, 03 Dec 2026 08:30:00 +0000</pubDate>
+<category>prijzen_licenties</category>
+<guid isPermaLink="false">radar-cloudmagazin-sales-order-agent-payables-agent-duits-credits</guid>
+</item>
+<item>
+<title>Payables Agent krijgt data query tools en bijgestelde promptinstructies (BCApps #14739, BC30)</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>Met de samengevoegde wijziging #14739 in de main-branch (BC30) kan de Payables Agent in Business Central data query tools gebruiken. De promptinstructies van de agent zijn bijgesteld op basis van eerste tests.
+
+Relevantie: De inkoopfactuur-agent kan straks zelf BC-gegevens opvragen bij het verwerken van facturen, wat relevant is voor de grote stroom inkoopfacturen bij bouw- en installatiebedrijven op BC/4PS.</description>
+<pubDate>Thu, 03 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bcapps-14739-payables-agent-data-query-tools</guid>
+</item>
 <item>
 <title>Nishimatsu Construction: AI-agent maakt aantekeningen van ervaren projectleiders in BIM bruikbaar op andere projecten (EdgeLab)</title>
 <link>https://kensetsu-biz-japan.com/2026/12/03/20261203-1/</link>
@@ -15,6 +35,16 @@ Relevantie: Bij bouw- en infrabedrijven met vergrijzende uitvoerders en veel nie
 <pubDate>Thu, 03 Dec 2026 08:30:00 +0000</pubDate>
 <category>use_case</category>
 <guid isPermaLink="false">uc-nishimatsu-edgelab-ai-kennisoverdracht-uitvoering-bim</guid>
+</item>
+<item>
+<title>Copilot-suggesties voor vervangende artikelen in Business Central stopgezet per 2 december 2026</title>
+<link>https://learn.microsoft.com/en-us/dynamics365/business-central/suggest-item-substitutions-copilot</link>
+<description>Microsoft heeft de Copilot-functie die vervangende artikelen voorstelt per 2 december 2026 uitgeschakeld. Bestaande vervangingsrecords en handmatig beheer blijven werken; Microsoft verwijst naar 'modern search' op de artikellijst om vervangers te vinden.
+
+Relevantie: Klanten die deze Copilot-preview gebruikten voor artikelbeheer of inkoop moeten terug naar modern search of handmatig beheer, en het laat zien dat Microsoft preview-Copilotfuncties ook weer schrapt.</description>
+<pubDate>Wed, 02 Dec 2026 08:30:00 +0000</pubDate>
+<category>product_release</category>
+<guid isPermaLink="false">radar-bc-copilot-artikelvervanging-stopgezet-2026-12-02</guid>
 </item>
 <item>
 <title>L&amp;L Ventures: AI controleert onderaannemersfacturen, verzekeringsbewijs en lien releases vóór betaling (LATO AI)</title>
