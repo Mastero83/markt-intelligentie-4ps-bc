@@ -7,6 +7,26 @@
 <language>nl-nl</language>
 <lastBuildDate>Fri, 04 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Sportex Group: van losse Sage-systemen naar één BC-financieel platform in drie maanden, met automatiserings- en AI-roadmap (TSG)</title>
+<link>https://www.tsg.com/insights/case-studies/building-a-platform-for-growth-with-microsoft-dynamics-365-business-central</link>
+<description>Probleem: Sportex Group groeide door overnames naar drie divisies en 120 medewerkers, met aparte Sage 50- en Sage 200-systemen op meerdere locaties; managementrapportages vergden data uit verschillende systemen plus handwerk in spreadsheets. Oplossing: partner TSG implementeerde Microsoft Dynamics 365 Business Central als één cloudplatform voor de hele groep, van besluit tot livegang in drie maanden; vervolgfases richten zich op het terugdringen van de papieren informatiestroom tussen bouwplaatsen en kantoor (pre-contract, start werk) en op AI, nu nog beperkt tot Microsoft Copilot voor e-mails. Resultaat volgens de bron: maandafsluiting op één plek scheelt telkens dagen, en board- en weekoverleggen werken met realtime cijfers in plaats van Excel-exports.
+
+Relevantie: Bij groeiende bouw- of installatiegroepen met overnames en meerdere administraties: vraag hoeveel dagen de maandafsluiting en consolidatie nu kost, en of eerst één platform (BC/4PS) leggen de basis is voor de AI-stappen die ze daarna willen zetten.</description>
+<pubDate>Thu, 03 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-sportex-tsg-bc-groepsconsolidatie-ai-roadmap</guid>
+</item>
+<item>
+<title>Mitsubishi Estate Home: ca. 9.000 technische handleidingen 'AI-ready' gemaakt voor een kennisagent in ANDPAD</title>
+<link>https://built.itmedia.co.jp/bt/articles/2612/03/news055.html</link>
+<description>Probleem: bij de Japanse woningbouwer Mitsubishi Estate Home stonden ongeveer 9.000 technische handleidingen en mededelingen verspreid over meerdere interne systemen, waardoor informatie niet snel vindbaar was en kennisoverdracht van ervaren naar jonge medewerkers lastig bleef. Oplossing: een gezamenlijk project met bouwplatform ANDPAD; fase 1 maakt de documenten met AI-OCR, datastructurering en menselijke controle (AI-BPO) doorzoekbaar, fase 2 bouwt een eigen kennisagent waarmee medewerkers in ANDPAD vragen stellen en antwoorden met bronverwijzing krijgen. Resultaat: nog geen; het project is op 30 november 2026 gestart.
+
+Relevantie: Bij bouwers en installateurs met veel werkinstructies, KAM-documenten en handleidingen: vraag waar die nu staan en hoe schoon ze zijn, want 'AI-ready' maken van documenten is vaak stap één voordat een Copilot-agent naast BC of 4PS betrouwbaar antwoord geeft.</description>
+<pubDate>Thu, 03 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-mitsubishi-estate-home-andpad-ai-kennisbank-9000-manuals</guid>
+</item>
+<item>
 <title>Praktijkartikel: Sales Order Agent op gedeelde mailbox, taalondersteuning Payables Agent en Copilot Credits-voorbeeld</title>
 <link>https://www.cloudmagazin.com/2026/12/03/angebote-schneller-schreiben-ki-agent-in-business-central/</link>
 <description>Cloudmagazin beschrijft dat de Sales Order Agent op een gedeelde verkoopmailbox volledige toegang en 'verzenden als'-rechten nodig heeft. Volgens het artikel is Duitse taalondersteuning voor de Payables Agent onduidelijk omdat Microsofts informatie elkaar tegenspreekt. In Microsofts rekenvoorbeeld kosten 100 inkoopfacturen met elk drie regels 6.500 Copilot Credits.
@@ -95,6 +115,16 @@ Relevantie: Bij groothandels en toeleveranciers in bouw en installatie die order
 <pubDate>Wed, 02 Dec 2026 08:30:00 +0000</pubDate>
 <category>use_case</category>
 <guid isPermaLink="false">uc-b2b-leverancier-email-naar-order-bc-azure-ai-foundry</guid>
+</item>
+<item>
+<title>Hitachi Solutions: bouw-AI-agent (ontwikkeld met Kitano Construction) vult uitvoeringsplannen en keuringsformulieren in met bronspoor</title>
+<link>https://www.hitachi-solutions.co.jp/company/press/news/2026/1201.html</link>
+<description>Probleem: bij uitvoeringsplannen en keuringsdocumenten moeten uitvoerders gegevens uit meerdere stukken overnemen in steeds andere formulieren per opdrachtgever, en voor audits moet de herkomst van elke invulling terug te vinden zijn. Oplossing: de AI-agentoplossing voor de bouw van Hitachi Solutions, ontwikkeld samen met Kitano Construction, krijgt een functie die uit geüploade PDF's en foto's de juiste gegevens haalt en invulling in het gewenste formulier voorstelt; aanpassen gaat via chat in gewone taal, en per veld is te zien uit welk brondocument en welke passage het komt. Resultaat: de bron noemt minder overtypwerk en fouten als doel, maar geeft geen cijfers.
+
+Relevantie: Bij infra- en bouwbedrijven die veel opleverdossiers, keuringsrapporten of V&amp;G-plannen maken: vraag hoeveel uur werkvoorbereiders kwijt zijn aan overtypen uit tekeningen, bestekken en projectgegevens in 4PS, en of een agent met bronvermelding voor ze acceptabel zou zijn.</description>
+<pubDate>Tue, 01 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-hitachi-kitano-ai-agent-bouwdocumenten-met-bronspoor</guid>
 </item>
 <item>
 <title>Expensify lanceert native integratie met Business Central</title>
