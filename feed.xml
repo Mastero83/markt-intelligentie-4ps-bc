@@ -5,7 +5,27 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Fri, 04 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>BC30: Expense Agent krijgt goedkeuringsflow voor reisaanvragen (BCApps #14389)</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/bcapps/14389/</link>
+<description>In de BC30-codebase is een goedkeuringsworkflow voor reisaanvragen aan de Expense Agent toegevoegd, inclusief een rapport om goedkeuringsverzoeken te delegeren. Daarnaast kunnen bonnen bij bedrijfscreditcard-uitgaven via de API worden vervangen (#14884) en is het Preview-label uit de setup-wizard gehaald nu de agent GA is (#14804).
+
+Relevantie: Breidt de Expense Agent uit naar reis- en declaratieprocessen, relevant voor bouw- en installatiebedrijven met veel buitendienstmedewerkers op BC/4PS.</description>
+<pubDate>Sun, 06 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bcapps-14389-expense-agent-reisaanvraag-goedkeuring</guid>
+</item>
+<item>
+<title>Microsoft: Copilot Credits voor BC-agents variëren vanaf januari 2027 met taakcomplexiteit</title>
+<link>https://www.microsoft.com/en-us/licensing/news/d365agents-copilot-credits</link>
+<description>Microsoft kondigde op 3 december 2026 aan dat het Copilot Credit-verbruik van Dynamics 365-agents vanaf januari 2027 meeschaalt met de complexiteit van de taak in plaats van een vast aantal per actie; Business Central en Dynamics 365 ERP gaan als eerste over. Geschatte bandbreedtes per taak: Expense Agent 10-30, Sales Order Agent 30-250 en Payables Agent 70-300 credits. MCP-toolaanroepen in Business Central gaan begin 2027 over op usage-based billing tegen vast 0,1 credit per aanroep.
+
+Relevantie: Bepaalt direct de exploitatiekosten van agents en MCP-koppelingen voor BC/4PS-klanten en is nodig voor businesscases en klantadvies over agentgebruik.</description>
+<pubDate>Thu, 03 Dec 2026 08:30:00 +0000</pubDate>
+<category>prijzen_licenties</category>
+<guid isPermaLink="false">radar-d365-agents-copilot-credits-variabel-per-taak-2027</guid>
+</item>
 <item>
 <title>Sportex Group: van losse Sage-systemen naar één BC-financieel platform in drie maanden, met automatiserings- en AI-roadmap (TSG)</title>
 <link>https://www.tsg.com/insights/case-studies/building-a-platform-for-growth-with-microsoft-dynamics-365-business-central</link>

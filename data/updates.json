@@ -5848,5 +5848,53 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-d365-agents-copilot-credits-variabel-per-taak-2027",
+    "datum": "2026-12-03",
+    "gemeld_op": "2026-12-09",
+    "onderwerp": "Microsoft: Copilot Credits voor BC-agents variëren vanaf januari 2027 met taakcomplexiteit",
+    "samenvatting": "Microsoft kondigde op 3 december 2026 aan dat het Copilot Credit-verbruik van Dynamics 365-agents vanaf januari 2027 meeschaalt met de complexiteit van de taak in plaats van een vast aantal per actie; Business Central en Dynamics 365 ERP gaan als eerste over. Geschatte bandbreedtes per taak: Expense Agent 10-30, Sales Order Agent 30-250 en Payables Agent 70-300 credits. MCP-toolaanroepen in Business Central gaan begin 2027 over op usage-based billing tegen vast 0,1 credit per aanroep.",
+    "relevantie": "Bepaalt direct de exploitatiekosten van agents en MCP-koppelingen voor BC/4PS-klanten en is nodig voor businesscases en klantadvies over agentgebruik.",
+    "categorie": "prijzen_licenties",
+    "tags": [
+      "microsoft",
+      "copilot-credits",
+      "payables-agent",
+      "sales-order-agent",
+      "expense-agent",
+      "mcp",
+      "billing"
+    ],
+    "bronnen": [
+      {
+        "titel": "Microsoft Licensing: Dynamics 365 Agents and Tools Billing Update (3 dec 2026)",
+        "url": "https://www.microsoft.com/en-us/licensing/news/d365agents-copilot-credits"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bcapps-14389-expense-agent-reisaanvraag-goedkeuring",
+    "datum": "2026-12-06",
+    "gemeld_op": "2026-12-09",
+    "onderwerp": "BC30: Expense Agent krijgt goedkeuringsflow voor reisaanvragen (BCApps #14389)",
+    "samenvatting": "In de BC30-codebase is een goedkeuringsworkflow voor reisaanvragen aan de Expense Agent toegevoegd, inclusief een rapport om goedkeuringsverzoeken te delegeren. Daarnaast kunnen bonnen bij bedrijfscreditcard-uitgaven via de API worden vervangen (#14884) en is het Preview-label uit de setup-wizard gehaald nu de agent GA is (#14804).",
+    "relevantie": "Breidt de Expense Agent uit naar reis- en declaratieprocessen, relevant voor bouw- en installatiebedrijven met veel buitendienstmedewerkers op BC/4PS.",
+    "categorie": "ai_features",
+    "tags": [
+      "microsoft",
+      "expense-agent",
+      "bc30",
+      "bcapps",
+      "goedkeuring"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory: BCApps #14389 Expense Agent Travel Request Approvals",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/bcapps/14389/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]
