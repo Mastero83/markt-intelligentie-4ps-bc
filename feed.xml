@@ -7,6 +7,36 @@
 <language>nl-nl</language>
 <lastBuildDate>Wed, 09 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Daewoo E&amp;C: eigen AI doorzoekt contractdocumenten van duizenden pagina's in minuten, met brontekst</title>
+<link>https://view.asiae.co.kr/en/article/2026120811170587820</link>
+<description>Probleem: bij tenders en uitvoering van grote binnen- en buitenlandse projecten kostte het zoeken van informatie in contractdocumenten van duizenden pagina's een halve dag. Oplossing: Daewoo E&amp;C ontwikkelde zelf Barodap AI, dat contractstukken doorzoekt en antwoorden geeft samen met de oorspronkelijke ondersteunende tekst om contractrisico's vooraf te zien; daarnaast Baro Letter AI voor zakelijke brieven en vertalingen en Lessons Learned AI dat eerdere projecten doorzoekt; medewerkers bouwen steeds vaker zelf agents, met ondersteuning van een centraal AX Data-team. Resultaat: volgens het hoofd van het AX Data-team is het zoeken teruggebracht van een halve dag naar enkele minuten, Barodap is gevalideerd op onder meer een LNG-project in Mozambique, en Baro Letter AI wordt meer dan 1.000 keer per week gebruikt.
+
+Relevantie: Bij grotere aannemers en infrabedrijven met UAV-GC-, DBFM- of raamcontracten: vraag hoe projectleiders nu contractclausules en risico's terugvinden en of een assistent met bronverwijzing naast de projectgegevens in 4PS hen zou helpen.</description>
+<pubDate>Tue, 08 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-daewoo-barodap-ai-contractdocumenten-doorzoeken</guid>
+</item>
+<item>
+<title>Hycon: Sales Order Agent in Business Central verwerkt nu ca. 50% van de inkomende orders (JCD)</title>
+<link>https://jcd.dk/cases/hycon-faar-hjaelp-til-salgsordrer-af-ai-i-business-central/</link>
+<description>Probleem: de Deense fabrikant van hydraulisch gereedschap Hycon krijgt orders binnen als korte mails, documenten uit klantsystemen, foto's of combinaties daarvan; een kleine orderafdeling moet per order de klant zoeken, artikelnummers invoeren, prijzen en voorraad controleren, bij reserveonderdelen vaak 15 tot 20 regels. Oplossing: samen met partner JCD is Microsofts Sales Order Agent in Business Central stap voor stap van pilot naar productie gebracht; de orderafdeling zet geschikte orders in de mailmap die de agent bewaakt, de agent maakt de order met regels en klantreferentie aan en bewaart de correspondentie, en medewerkers controleren en keuren goed voordat de orderbevestiging uitgaat. Resultaat: volgens de CFO steeg het aandeel orders dat de agent aankan van ongeveer 10% naar ongeveer 50%, en waren de kosten van opstarten en beheer lager dan verwacht.
+
+Relevantie: Bij groothandels, fabrikanten en bouwtoeleveranciers op BC die orders per mail in wisselende formaten krijgen: vraag hoeveel orderregels er per dag handmatig worden overgetypt en of ze willen beginnen met een selectie 'makkelijke' orders in een aparte mailmap, met de mens als laatste controle.</description>
+<pubDate>Mon, 07 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-hycon-jcd-sales-order-agent-bc-50-procent-orders</guid>
+</item>
+<item>
+<title>CONOC en JAPAN AI: agents maken richtprijzen uit eerdere calculaties en prijstabellen uit leveranciersfacturen</title>
+<link>https://ai.info/news/japan-ai-conoc-construction-estimating-materials-agents</link>
+<description>Probleem: renovatie- en installatiebedrijven willen snel een richtprijs geven en hebben weinig overzicht in inkoopprijzen die verspreid staan over leveranciersfacturen met steeds andere omschrijvingen. Oplossing: Japans bouwcloudplatform CONOC biedt sinds 7 december 2026 aan een beperkte groep klanten twee agents op JAPAN AI STUDIO: Mitsumori AI geeft op basis van eerdere calculaties van vergelijkbare klussen een prijsbandbreedte, stelt bij ontbrekende prijsbepalende info tot drie vragen, toont welke eerdere projecten en uitgesloten posten zijn gebruikt en geeft geen bedrag bij minder dan vijf referentieprojecten; Buzai AI leest leveranciersfacturen uit en bouwt een bedrijfseigen prijstabel per artikel, specificatie, hoeveelheid, eenheidsprijs en leverancier, waarbij lastige matches naar een mens gaan. Resultaat: de bron noemt nog geen resultaten; uitkomsten zijn concepten en de gebruiker beslist.
+
+Relevantie: Bij aannemers en installateurs met veel kleine renovatie- of onderhoudsklussen in 4PS: vraag hoe lang een eerste prijsindicatie nu duurt en of hun historische calculaties en inkoopfacturen schoon genoeg zijn om een agent richtprijzen met bronverwijzing te laten voorstellen.</description>
+<pubDate>Mon, 07 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-conoc-japan-ai-calculatie-en-prijstabel-agents-bouw</guid>
+</item>
+<item>
 <title>BC30: Expense Agent krijgt goedkeuringsflow voor reisaanvragen (BCApps #14389)</title>
 <link>https://waldo1001.github.io/waldo.BCObservatory/changes/bcapps/14389/</link>
 <description>In de BC30-codebase is een goedkeuringsworkflow voor reisaanvragen aan de Expense Agent toegevoegd, inclusief een rapport om goedkeuringsverzoeken te delegeren. Daarnaast kunnen bonnen bij bedrijfscreditcard-uitgaven via de API worden vervangen (#14884) en is het Preview-label uit de setup-wizard gehaald nu de agent GA is (#14804).

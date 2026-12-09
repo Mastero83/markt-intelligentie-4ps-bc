@@ -5896,5 +5896,84 @@
       }
     ],
     "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "uc-hycon-jcd-sales-order-agent-bc-50-procent-orders",
+    "datum": "2026-12-07",
+    "gemeld_op": "2026-12-09",
+    "onderwerp": "Hycon: Sales Order Agent in Business Central verwerkt nu ca. 50% van de inkomende orders (JCD)",
+    "samenvatting": "Probleem: de Deense fabrikant van hydraulisch gereedschap Hycon krijgt orders binnen als korte mails, documenten uit klantsystemen, foto's of combinaties daarvan; een kleine orderafdeling moet per order de klant zoeken, artikelnummers invoeren, prijzen en voorraad controleren, bij reserveonderdelen vaak 15 tot 20 regels. Oplossing: samen met partner JCD is Microsofts Sales Order Agent in Business Central stap voor stap van pilot naar productie gebracht; de orderafdeling zet geschikte orders in de mailmap die de agent bewaakt, de agent maakt de order met regels en klantreferentie aan en bewaart de correspondentie, en medewerkers controleren en keuren goed voordat de orderbevestiging uitgaat. Resultaat: volgens de CFO steeg het aandeel orders dat de agent aankan van ongeveer 10% naar ongeveer 50%, en waren de kosten van opstarten en beheer lager dan verwacht.",
+    "relevantie": "Bij groothandels, fabrikanten en bouwtoeleveranciers op BC die orders per mail in wisselende formaten krijgen: vraag hoeveel orderregels er per dag handmatig worden overgetypt en of ze willen beginnen met een selectie 'makkelijke' orders in een aparte mailmap, met de mens als laatste controle.",
+    "categorie": "use_case",
+    "tags": [
+      "business-central",
+      "sales-order-agent",
+      "orderverwerking",
+      "e-mail",
+      "human-in-the-loop",
+      "maakindustrie",
+      "denemarken"
+    ],
+    "bronnen": [
+      {
+        "titel": "JCD klantcase (dec 2026): Hycon får hjælp til salgsordrer af AI i Business Central",
+        "url": "https://jcd.dk/cases/hycon-faar-hjaelp-til-salgsordrer-af-ai-i-business-central/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-conoc-japan-ai-calculatie-en-prijstabel-agents-bouw",
+    "datum": "2026-12-07",
+    "gemeld_op": "2026-12-09",
+    "onderwerp": "CONOC en JAPAN AI: agents maken richtprijzen uit eerdere calculaties en prijstabellen uit leveranciersfacturen",
+    "samenvatting": "Probleem: renovatie- en installatiebedrijven willen snel een richtprijs geven en hebben weinig overzicht in inkoopprijzen die verspreid staan over leveranciersfacturen met steeds andere omschrijvingen. Oplossing: Japans bouwcloudplatform CONOC biedt sinds 7 december 2026 aan een beperkte groep klanten twee agents op JAPAN AI STUDIO: Mitsumori AI geeft op basis van eerdere calculaties van vergelijkbare klussen een prijsbandbreedte, stelt bij ontbrekende prijsbepalende info tot drie vragen, toont welke eerdere projecten en uitgesloten posten zijn gebruikt en geeft geen bedrag bij minder dan vijf referentieprojecten; Buzai AI leest leveranciersfacturen uit en bouwt een bedrijfseigen prijstabel per artikel, specificatie, hoeveelheid, eenheidsprijs en leverancier, waarbij lastige matches naar een mens gaan. Resultaat: de bron noemt nog geen resultaten; uitkomsten zijn concepten en de gebruiker beslist.",
+    "relevantie": "Bij aannemers en installateurs met veel kleine renovatie- of onderhoudsklussen in 4PS: vraag hoe lang een eerste prijsindicatie nu duurt en of hun historische calculaties en inkoopfacturen schoon genoeg zijn om een agent richtprijzen met bronverwijzing te laten voorstellen.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "calculatie",
+      "inkoopprijzen",
+      "factuurverwerking",
+      "ai-agent",
+      "renovatie",
+      "japan"
+    ],
+    "bronnen": [
+      {
+        "titel": "AI.info (7 dec 2026): JAPAN AI and CONOC release construction estimating and materials agents",
+        "url": "https://ai.info/news/japan-ai-conoc-construction-estimating-materials-agents"
+      },
+      {
+        "titel": "JAPAN AI persbericht (7 dec 2026)",
+        "url": "https://japan-ai.co.jp/news/press/2026/12/20261207/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-daewoo-barodap-ai-contractdocumenten-doorzoeken",
+    "datum": "2026-12-08",
+    "gemeld_op": "2026-12-09",
+    "onderwerp": "Daewoo E&C: eigen AI doorzoekt contractdocumenten van duizenden pagina's in minuten, met brontekst",
+    "samenvatting": "Probleem: bij tenders en uitvoering van grote binnen- en buitenlandse projecten kostte het zoeken van informatie in contractdocumenten van duizenden pagina's een halve dag. Oplossing: Daewoo E&C ontwikkelde zelf Barodap AI, dat contractstukken doorzoekt en antwoorden geeft samen met de oorspronkelijke ondersteunende tekst om contractrisico's vooraf te zien; daarnaast Baro Letter AI voor zakelijke brieven en vertalingen en Lessons Learned AI dat eerdere projecten doorzoekt; medewerkers bouwen steeds vaker zelf agents, met ondersteuning van een centraal AX Data-team. Resultaat: volgens het hoofd van het AX Data-team is het zoeken teruggebracht van een halve dag naar enkele minuten, Barodap is gevalideerd op onder meer een LNG-project in Mozambique, en Baro Letter AI wordt meer dan 1.000 keer per week gebruikt.",
+    "relevantie": "Bij grotere aannemers en infrabedrijven met UAV-GC-, DBFM- of raamcontracten: vraag hoe projectleiders nu contractclausules en risico's terugvinden en of een assistent met bronverwijzing naast de projectgegevens in 4PS hen zou helpen.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "contractmanagement",
+      "documentzoeken",
+      "tender",
+      "lessons-learned",
+      "ai-agent",
+      "zuid-korea"
+    ],
+    "bronnen": [
+      {
+        "titel": "The Asia Business Daily (8 dec 2026): Searching Contracts Took Half a Day; AI Cuts It to Minutes",
+        "url": "https://view.asiae.co.kr/en/article/2026120811170587820"
+      }
+    ],
+    "bron_type": "usecase_radar"
   }
 ]
