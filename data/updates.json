@@ -5975,5 +5975,101 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-bc-custom-agents-modellen-gpt56-ceres-gpt6-luna",
+    "datum": "2026-12-10",
+    "gemeld_op": "2026-12-10",
+    "onderwerp": "BC custom agents overgezet op GPT-5.6-Ceres en GPT-6-Luna",
+    "samenvatting": "Volgens Microsoft Learn worden eind november en begin december 2026 de AI-modellen voor de uitvoering van custom agents in Business Central bijgewerkt naar GPT-5.6-Ceres en GPT-6-Luna, met geleidelijke uitrol over alle regio's. Beheerders zien de status via Agents > Related > Agent Models, met beschikbare, uitfaserende en uitgefaseerde modellen.",
+    "relevantie": "Partners en ISV's met eigen agents op BC moeten hun agents na de modelwissel opnieuw testen.",
+    "categorie": "ai_features",
+    "tags": [
+      "microsoft",
+      "business-central",
+      "custom-agents",
+      "ai-modellen",
+      "agent-models"
+    ],
+    "bronnen": [
+      {
+        "titel": "Microsoft Learn: Configure Copilot and agent capabilities",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/enable-ai"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bcapps-15140-soa-business-skills-gids-14817-expense-creditcards",
+    "datum": "2026-12-09",
+    "gemeld_op": "2026-12-10",
+    "onderwerp": "BCApps: Business Skills-aanpassingsgids voor Sales Order Agent en creditcardherkenning per provider in Expense Agent (BC30)",
+    "samenvatting": "BCApps-PR #15140 (9 dec 2026, BC30) voegt aan de Sales Order Agent een gids toe die beheerders helpt aanpassingswensen te vertalen naar Business Skills-instructies, met aanwijzingen over profielen, rechten en stamgegevens. PR #14817 (7 dec 2026) laat de Expense Agent zakelijke creditcards herkennen met providerspecifieke cijferlengtes en nummering.",
+    "relevantie": "Laat zien dat Microsoft agentgedrag via Business Skills configureerbaar maakt in plaats van via code, wat ook voor 4PS-uitbreidingen de aanpak bepaalt.",
+    "categorie": "product_release",
+    "tags": [
+      "microsoft",
+      "business-central",
+      "bcapps",
+      "sales-order-agent",
+      "business-skills",
+      "expense-agent",
+      "bc30"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory: code changes (BCApps #15140, #14817)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-miter-intelligence-ai-bouw-backoffice",
+    "datum": "2026-12-09",
+    "gemeld_op": "2026-12-10",
+    "onderwerp": "Miter Intelligence: AI-assistent voor salaris, uren en projectkosten in de bouw",
+    "samenvatting": "Het Amerikaanse bouwplatform Miter lanceerde op 9 december 2026 Miter Intelligence met Miter AI, dat via chat of spraak vragen beantwoordt en werk uitvoert op salaris-, HR-, uren-, projectkosten- en uitgavendata, waaronder het herstellen van salarisfouten en bulkwijzigingen. Wijzigingen gebeuren pas na goedkeuring van de gebruiker en Miter AI zit zonder meerprijs in elk abonnement.",
+    "relevantie": "Concurrentiesignaal: bouwsoftware biedt een AI-assistent die ook handelingen uitvoert op projectkosten en uren, zonder meerprijs.",
+    "categorie": "concurrentie",
+    "tags": [
+      "bouw",
+      "concurrentie",
+      "ai-assistent",
+      "projectkosten",
+      "urenregistratie",
+      "verenigde-staten"
+    ],
+    "bronnen": [
+      {
+        "titel": "PR Newswire (9 dec 2026): Miter Launches Miter Intelligence",
+        "url": "https://www.prnewswire.com/news-releases/miter-launches-miter-intelligence-ai-that-does-real-work-for-construction-back-offices-302961463.html"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-workyard-ai-agents-uren-planning-rapportage",
+    "datum": "2026-12-07",
+    "gemeld_op": "2026-12-10",
+    "onderwerp": "Workyard lanceert AI-agents voor urenregistratie, planning en rapportage bij aannemers",
+    "samenvatting": "Workyard, een bouwoperatieplatform, lanceerde op 7 december 2026 drie AI-agents: Ask Workyard, de Timekeeping Agent en de Reporting Agent, die het controleren van urenkaarten, het maken van planningen en het samenstellen van rapportages overnemen. Volgens de CEO doen de agents het voorwerk en neemt het team de beslissingen.",
+    "relevantie": "Urenregistratie en projectkosten zijn kernprocessen in 4PS; concurrenten zetten hier nu agents op in.",
+    "categorie": "concurrentie",
+    "tags": [
+      "bouw",
+      "concurrentie",
+      "ai-agent",
+      "urenregistratie",
+      "planning",
+      "verenigde-staten"
+    ],
+    "bronnen": [
+      {
+        "titel": "PHCP Pros (7 dec 2026): Workyard Launches AI Agents",
+        "url": "https://www.phcppros.com/articles/24590-workyard-launches-ai-agents-to-streamline-contractor-operations"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]

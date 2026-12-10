@@ -5,7 +5,37 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Wed, 09 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>BC custom agents overgezet op GPT-5.6-Ceres en GPT-6-Luna</title>
+<link>https://learn.microsoft.com/en-us/dynamics365/business-central/enable-ai</link>
+<description>Volgens Microsoft Learn worden eind november en begin december 2026 de AI-modellen voor de uitvoering van custom agents in Business Central bijgewerkt naar GPT-5.6-Ceres en GPT-6-Luna, met geleidelijke uitrol over alle regio's. Beheerders zien de status via Agents &gt; Related &gt; Agent Models, met beschikbare, uitfaserende en uitgefaseerde modellen.
+
+Relevantie: Partners en ISV's met eigen agents op BC moeten hun agents na de modelwissel opnieuw testen.</description>
+<pubDate>Thu, 10 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bc-custom-agents-modellen-gpt56-ceres-gpt6-luna</guid>
+</item>
+<item>
+<title>Miter Intelligence: AI-assistent voor salaris, uren en projectkosten in de bouw</title>
+<link>https://www.prnewswire.com/news-releases/miter-launches-miter-intelligence-ai-that-does-real-work-for-construction-back-offices-302961463.html</link>
+<description>Het Amerikaanse bouwplatform Miter lanceerde op 9 december 2026 Miter Intelligence met Miter AI, dat via chat of spraak vragen beantwoordt en werk uitvoert op salaris-, HR-, uren-, projectkosten- en uitgavendata, waaronder het herstellen van salarisfouten en bulkwijzigingen. Wijzigingen gebeuren pas na goedkeuring van de gebruiker en Miter AI zit zonder meerprijs in elk abonnement.
+
+Relevantie: Concurrentiesignaal: bouwsoftware biedt een AI-assistent die ook handelingen uitvoert op projectkosten en uren, zonder meerprijs.</description>
+<pubDate>Wed, 09 Dec 2026 08:30:00 +0000</pubDate>
+<category>concurrentie</category>
+<guid isPermaLink="false">radar-miter-intelligence-ai-bouw-backoffice</guid>
+</item>
+<item>
+<title>BCApps: Business Skills-aanpassingsgids voor Sales Order Agent en creditcardherkenning per provider in Expense Agent (BC30)</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>BCApps-PR #15140 (9 dec 2026, BC30) voegt aan de Sales Order Agent een gids toe die beheerders helpt aanpassingswensen te vertalen naar Business Skills-instructies, met aanwijzingen over profielen, rechten en stamgegevens. PR #14817 (7 dec 2026) laat de Expense Agent zakelijke creditcards herkennen met providerspecifieke cijferlengtes en nummering.
+
+Relevantie: Laat zien dat Microsoft agentgedrag via Business Skills configureerbaar maakt in plaats van via code, wat ook voor 4PS-uitbreidingen de aanpak bepaalt.</description>
+<pubDate>Wed, 09 Dec 2026 08:30:00 +0000</pubDate>
+<category>product_release</category>
+<guid isPermaLink="false">radar-bcapps-15140-soa-business-skills-gids-14817-expense-creditcards</guid>
+</item>
 <item>
 <title>Daewoo E&amp;C: eigen AI doorzoekt contractdocumenten van duizenden pagina's in minuten, met brontekst</title>
 <link>https://view.asiae.co.kr/en/article/2026120811170587820</link>
@@ -15,6 +45,16 @@ Relevantie: Bij grotere aannemers en infrabedrijven met UAV-GC-, DBFM- of raamco
 <pubDate>Tue, 08 Dec 2026 08:30:00 +0000</pubDate>
 <category>use_case</category>
 <guid isPermaLink="false">uc-daewoo-barodap-ai-contractdocumenten-doorzoeken</guid>
+</item>
+<item>
+<title>Workyard lanceert AI-agents voor urenregistratie, planning en rapportage bij aannemers</title>
+<link>https://www.phcppros.com/articles/24590-workyard-launches-ai-agents-to-streamline-contractor-operations</link>
+<description>Workyard, een bouwoperatieplatform, lanceerde op 7 december 2026 drie AI-agents: Ask Workyard, de Timekeeping Agent en de Reporting Agent, die het controleren van urenkaarten, het maken van planningen en het samenstellen van rapportages overnemen. Volgens de CEO doen de agents het voorwerk en neemt het team de beslissingen.
+
+Relevantie: Urenregistratie en projectkosten zijn kernprocessen in 4PS; concurrenten zetten hier nu agents op in.</description>
+<pubDate>Mon, 07 Dec 2026 08:30:00 +0000</pubDate>
+<category>concurrentie</category>
+<guid isPermaLink="false">radar-workyard-ai-agents-uren-planning-rapportage</guid>
 </item>
 <item>
 <title>Hycon: Sales Order Agent in Business Central verwerkt nu ca. 50% van de inkomende orders (JCD)</title>
