@@ -6071,5 +6071,107 @@
       }
     ],
     "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "uc-benetics-mcp-chatgpt-claude-bouwplaatsdata",
+    "datum": "2026-12-09",
+    "gemeld_op": "2026-12-10",
+    "onderwerp": "EJH Construction: bouwplaatsdata via MCP direct in ChatGPT en Claude (Benetics AI)",
+    "samenvatting": "Probleem: bouwplaatsinformatie (taken, tekeningen, foto's, rapporten) zat in de bouwapp en moest voor calculaties handmatig naar ChatGPT worden gekopieerd of als pdf worden ingelezen. Oplossing: Benetics AI opende zijn MCP-server voor ChatGPT en Claude, zodat uitvoerders openstaande taken opvragen, opleverpunten uit e-mails als taken op de tekening zetten en regiewerk met uren, materiaal en foto's verzamelen om via het ERP te factureren. Resultaat: volgens een calculator/projectleider van EJH Construction gaat het voorbereiden van calculaties 'een stuk sneller', al controleert hij alles nog zelf.",
+    "relevantie": "Bij aannemers en installateurs met veel regiewerk: vraag hoe uren, materiaal en foto's van meerwerk nu van de bouwplaats in de factuur komen, en laat zien hoe de BC MCP-server hetzelfde patroon mogelijk maakt met projectdata uit BC of 4PS.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "mcp",
+      "chatgpt",
+      "claude",
+      "regiewerk",
+      "meerwerk",
+      "opleverpunten",
+      "verenigde-staten"
+    ],
+    "bronnen": [
+      {
+        "titel": "Business Wire via Yahoo Finance (9 dec 2026): ChatGPT and Claude Get Access to Jobsite Data Through Benetics AI",
+        "url": "https://finance.yahoo.com/technology/ai/articles/chatgpt-claude-access-jobsite-data-142100906.html"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-hoban-ai-agent-wedstrijd-medewerkers",
+    "datum": "2026-12-08",
+    "gemeld_op": "2026-12-10",
+    "onderwerp": "Hoban Group: medewerkers bouwen eigen AI-agents, van IFRS 18-rekeningindeling tot haalbaarheidsstudies",
+    "samenvatting": "Probleem: repetitief werk in boekhoudkundige controles, haalbaarheidsanalyses van ontwikkelprojecten en tekenwerk. Oplossing: het Koreaanse bouw- en vastgoedconcern Hoban Group organiseerde een interne wedstrijd waarin medewerkers van onder meer Hoban Construction ruim 40 AI-agentideeën indienden; winnaars zijn een agent die rekeningen indeelt volgens IFRS 18, een agent voor haalbaarheidsreviews van projecten en automatische 3D-tekeningen. Resultaat: zeven winnende agents worden gedeeld met alle dochterbedrijven; de bron noemt nog geen gemeten besparing en benadrukt dat controle op kostenramingen nodig blijft.",
+    "relevantie": "Bij grotere bouwbedrijven met een eigen finance- of innovatieteam: vraag welke terugkerende controles medewerkers zelf zouden willen automatiseren, en positioneer Agent Designer in BC of Copilot Studio als laagdrempelige manier om zo'n interne 'agentwedstrijd' te starten.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "vastgoed",
+      "ai-agent",
+      "citizen-developer",
+      "finance",
+      "ifrs",
+      "haalbaarheidsstudie",
+      "zuid-korea"
+    ],
+    "bronnen": [
+      {
+        "titel": "Aju Press (8 dec 2026): Hoban Group Expands AI Innovations from Accounting Review to Design Automation",
+        "url": "https://www.ajupress.com/view/20261208091270524"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-buildots-enterprise-portfolio-benchmark",
+    "datum": "2026-12-08",
+    "gemeld_op": "2026-12-10",
+    "onderwerp": "Digital Realty: bouwvoortgang over alle projecten en aannemers op één manier gemeten (Buildots Enterprise)",
+    "samenvatting": "Probleem: voortgangsdata in de bouw is vaak zelf gerapporteerd, verschillend gemeten en per project opgesloten, waardoor kennis verdwijnt als een projectteam uiteengaat. Oplossing: Buildots Enterprise standaardiseert prestatiedata over het hele projectportfolio, zodat werkvoorbereiding planningen kan toetsen aan historische productiecijfers en onderaannemers kan vergelijken; AI-analist Dot beantwoordt vragen als 'welke projecten lopen achter'. Resultaat: volgens Digital Realty wordt elke bouw nu op dezelfde manier gemeten, met één objectief beeld per project; harde besparingscijfers noemt de bron niet.",
+    "relevantie": "Bij aannemers met meerdere lopende projecten: vraag of ze nacalculatie en productienormen uit afgeronde projecten echt gebruiken voor nieuwe calculaties en planningen, en laat zien hoe projectdata uit 4PS/BC (bijvoorbeeld via Fabric) die vergelijkbaar maakt.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "concurrentie",
+      "benchmarking",
+      "nacalculatie",
+      "planning",
+      "onderaannemers",
+      "ai-analist"
+    ],
+    "bronnen": [
+      {
+        "titel": "AEC Magazine (8 dec 2026): Buildots takes construction intelligence enterprise-wide",
+        "url": "https://aecmag.com/construction/buildots-takes-construction-intelligence-enterprise-wide/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-steelworks-sketchdeck-ai-hoeveelheden",
+    "datum": "2026-12-10",
+    "gemeld_op": "2026-12-10",
+    "onderwerp": "Steelworks of the Carolinas: AI-hoeveelheden staalbouw, takeoff van een week naar 1-2 dagen (SketchDeck)",
+    "samenvatting": "Probleem: het driekoppige calculatieteam van deze staalconstructeur telde elk onderdeel op digitale tekeningen nog met de hand en moest bij drukte aanvragen weigeren. Oplossing: SketchDeck.ai, gekozen omdat het koppelt met hun fabricagebeheersysteem, doet de eerste materiaaltakeoff met AI; calculators corrigeren wat gemarkeerd wordt en richten zich op verbindingen en details. Resultaat volgens het team: drie keer zoveel takeoff-capaciteit, de hoofdtakeoff van ongeveer een week naar 1 à 2 dagen, 98-99% nauwkeurig en geen projecten meer weigeren.",
+    "relevantie": "Bij staalbouwers, installateurs en aannemers met een krappe calculatieafdeling: vraag hoeveel aanvragen ze laten liggen door gebrek aan calculators, en bespreek hoe AI-hoeveelheden kunnen aansluiten op de calculatie in 4PS Construct.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "staalbouw",
+      "calculatie",
+      "hoeveelheden",
+      "takeoff",
+      "ai",
+      "verenigde-staten"
+    ],
+    "bronnen": [
+      {
+        "titel": "SketchDeck.ai customer story: Steelworks of the Carolinas tripled its takeoff throughput",
+        "url": "https://sketchdeck.ai/customer-stories/steelworks-of-the-carolinas-tripled-its-takeoff-throughput-and-stopped-turning-bids-away/"
+      }
+    ],
+    "bron_type": "usecase_radar"
   }
 ]

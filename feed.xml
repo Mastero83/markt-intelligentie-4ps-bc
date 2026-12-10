@@ -7,6 +7,16 @@
 <language>nl-nl</language>
 <lastBuildDate>Thu, 10 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Steelworks of the Carolinas: AI-hoeveelheden staalbouw, takeoff van een week naar 1-2 dagen (SketchDeck)</title>
+<link>https://sketchdeck.ai/customer-stories/steelworks-of-the-carolinas-tripled-its-takeoff-throughput-and-stopped-turning-bids-away/</link>
+<description>Probleem: het driekoppige calculatieteam van deze staalconstructeur telde elk onderdeel op digitale tekeningen nog met de hand en moest bij drukte aanvragen weigeren. Oplossing: SketchDeck.ai, gekozen omdat het koppelt met hun fabricagebeheersysteem, doet de eerste materiaaltakeoff met AI; calculators corrigeren wat gemarkeerd wordt en richten zich op verbindingen en details. Resultaat volgens het team: drie keer zoveel takeoff-capaciteit, de hoofdtakeoff van ongeveer een week naar 1 à 2 dagen, 98-99% nauwkeurig en geen projecten meer weigeren.
+
+Relevantie: Bij staalbouwers, installateurs en aannemers met een krappe calculatieafdeling: vraag hoeveel aanvragen ze laten liggen door gebrek aan calculators, en bespreek hoe AI-hoeveelheden kunnen aansluiten op de calculatie in 4PS Construct.</description>
+<pubDate>Thu, 10 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-steelworks-sketchdeck-ai-hoeveelheden</guid>
+</item>
+<item>
 <title>BC custom agents overgezet op GPT-5.6-Ceres en GPT-6-Luna</title>
 <link>https://learn.microsoft.com/en-us/dynamics365/business-central/enable-ai</link>
 <description>Volgens Microsoft Learn worden eind november en begin december 2026 de AI-modellen voor de uitvoering van custom agents in Business Central bijgewerkt naar GPT-5.6-Ceres en GPT-6-Luna, met geleidelijke uitrol over alle regio's. Beheerders zien de status via Agents &gt; Related &gt; Agent Models, met beschikbare, uitfaserende en uitgefaseerde modellen.
@@ -15,6 +25,16 @@ Relevantie: Partners en ISV's met eigen agents op BC moeten hun agents na de mod
 <pubDate>Thu, 10 Dec 2026 08:30:00 +0000</pubDate>
 <category>ai_features</category>
 <guid isPermaLink="false">radar-bc-custom-agents-modellen-gpt56-ceres-gpt6-luna</guid>
+</item>
+<item>
+<title>EJH Construction: bouwplaatsdata via MCP direct in ChatGPT en Claude (Benetics AI)</title>
+<link>https://finance.yahoo.com/technology/ai/articles/chatgpt-claude-access-jobsite-data-142100906.html</link>
+<description>Probleem: bouwplaatsinformatie (taken, tekeningen, foto's, rapporten) zat in de bouwapp en moest voor calculaties handmatig naar ChatGPT worden gekopieerd of als pdf worden ingelezen. Oplossing: Benetics AI opende zijn MCP-server voor ChatGPT en Claude, zodat uitvoerders openstaande taken opvragen, opleverpunten uit e-mails als taken op de tekening zetten en regiewerk met uren, materiaal en foto's verzamelen om via het ERP te factureren. Resultaat: volgens een calculator/projectleider van EJH Construction gaat het voorbereiden van calculaties 'een stuk sneller', al controleert hij alles nog zelf.
+
+Relevantie: Bij aannemers en installateurs met veel regiewerk: vraag hoe uren, materiaal en foto's van meerwerk nu van de bouwplaats in de factuur komen, en laat zien hoe de BC MCP-server hetzelfde patroon mogelijk maakt met projectdata uit BC of 4PS.</description>
+<pubDate>Wed, 09 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-benetics-mcp-chatgpt-claude-bouwplaatsdata</guid>
 </item>
 <item>
 <title>Miter Intelligence: AI-assistent voor salaris, uren en projectkosten in de bouw</title>
@@ -35,6 +55,26 @@ Relevantie: Laat zien dat Microsoft agentgedrag via Business Skills configureerb
 <pubDate>Wed, 09 Dec 2026 08:30:00 +0000</pubDate>
 <category>product_release</category>
 <guid isPermaLink="false">radar-bcapps-15140-soa-business-skills-gids-14817-expense-creditcards</guid>
+</item>
+<item>
+<title>Hoban Group: medewerkers bouwen eigen AI-agents, van IFRS 18-rekeningindeling tot haalbaarheidsstudies</title>
+<link>https://www.ajupress.com/view/20261208091270524</link>
+<description>Probleem: repetitief werk in boekhoudkundige controles, haalbaarheidsanalyses van ontwikkelprojecten en tekenwerk. Oplossing: het Koreaanse bouw- en vastgoedconcern Hoban Group organiseerde een interne wedstrijd waarin medewerkers van onder meer Hoban Construction ruim 40 AI-agentideeën indienden; winnaars zijn een agent die rekeningen indeelt volgens IFRS 18, een agent voor haalbaarheidsreviews van projecten en automatische 3D-tekeningen. Resultaat: zeven winnende agents worden gedeeld met alle dochterbedrijven; de bron noemt nog geen gemeten besparing en benadrukt dat controle op kostenramingen nodig blijft.
+
+Relevantie: Bij grotere bouwbedrijven met een eigen finance- of innovatieteam: vraag welke terugkerende controles medewerkers zelf zouden willen automatiseren, en positioneer Agent Designer in BC of Copilot Studio als laagdrempelige manier om zo'n interne 'agentwedstrijd' te starten.</description>
+<pubDate>Tue, 08 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-hoban-ai-agent-wedstrijd-medewerkers</guid>
+</item>
+<item>
+<title>Digital Realty: bouwvoortgang over alle projecten en aannemers op één manier gemeten (Buildots Enterprise)</title>
+<link>https://aecmag.com/construction/buildots-takes-construction-intelligence-enterprise-wide/</link>
+<description>Probleem: voortgangsdata in de bouw is vaak zelf gerapporteerd, verschillend gemeten en per project opgesloten, waardoor kennis verdwijnt als een projectteam uiteengaat. Oplossing: Buildots Enterprise standaardiseert prestatiedata over het hele projectportfolio, zodat werkvoorbereiding planningen kan toetsen aan historische productiecijfers en onderaannemers kan vergelijken; AI-analist Dot beantwoordt vragen als 'welke projecten lopen achter'. Resultaat: volgens Digital Realty wordt elke bouw nu op dezelfde manier gemeten, met één objectief beeld per project; harde besparingscijfers noemt de bron niet.
+
+Relevantie: Bij aannemers met meerdere lopende projecten: vraag of ze nacalculatie en productienormen uit afgeronde projecten echt gebruiken voor nieuwe calculaties en planningen, en laat zien hoe projectdata uit 4PS/BC (bijvoorbeeld via Fabric) die vergelijkbaar maakt.</description>
+<pubDate>Tue, 08 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-buildots-enterprise-portfolio-benchmark</guid>
 </item>
 <item>
 <title>Daewoo E&amp;C: eigen AI doorzoekt contractdocumenten van duizenden pagina's in minuten, met brontekst</title>
