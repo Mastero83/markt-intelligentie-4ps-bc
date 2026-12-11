@@ -6220,5 +6220,57 @@
       }
     ],
     "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "uc-skanska-metriks-ai-benchmarking",
+    "datum": "2026-12-10",
+    "gemeld_op": "2026-12-11",
+    "onderwerp": "Skanska Metriks: eigen projectdata als AI-benchmark, staalaanname ziekenhuis vroeg gecorrigeerd",
+    "samenvatting": "Probleem: kennis over prestaties van onderaannemers en kentallen zat per projectteam versnipperd. Oplossing: Skanska bouwde van ruim tien jaar eigen projectdata een agentische AI-suite, Skanska Metriks (Benchmarking, Cost Modeling, Scheduling, Trades en Project View), met kostendata van 400 projecten, planningsinzicht uit 350 projecten en prestatiehistorie van meer dan 7.400 onderaannemers. Resultaat volgens de bron: bij een uitbreiding van een medisch centrum (circa 104.000 sq ft) liet de benchmark zien dat de aangenomen hoeveelheid constructiestaal (circa 8,9 lb/sq ft) ver onder het historische kental (14,4 lb) lag; de raming werd vroeg bijgesteld en de uiteindelijke hoeveelheid lag dicht bij de benchmark.",
+    "relevantie": "Bij middelgrote en grote aannemers met jaren aan nacalculatiedata in 4PS Construct: vraag of ze hun eigen kentallen en onderaannemersbeoordelingen nu al gebruiken bij nieuwe calculaties, en bespreek hoe AI op die historische 4PS-data een vroegtijdige plausibiliteitscheck kan geven.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "calculatie",
+      "benchmarking",
+      "nacalculatie",
+      "onderaannemers",
+      "agentic-ai",
+      "projectdata",
+      "verenigde-staten"
+    ],
+    "bronnen": [
+      {
+        "titel": "ENR: Skanska's Project Data Fuels Metriks AI Benchmarking Tool",
+        "url": "https://www.enr.com/articles/64522-skanskas-project-data-fuels-metriks-ai-benchmarking-tool"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-trimble-ai-punchwalk-opleverronde",
+    "datum": "2026-12-09",
+    "gemeld_op": "2026-12-11",
+    "onderwerp": "Trimble AI Punchwalk: opleverpunten fotograferen en inspreken, opleverronde tot 2x sneller (Digibouw)",
+    "samenvatting": "Probleem: het vastleggen van opleverpunten tijdens opleverrondes is veel handwerk en projectdata staat vaak verspreid over losse systemen. Oplossing: met Trimble AI Punchwalk fotograferen aannemers opleverpunten en spreken ze commentaar in op hun smartphone, waarna AI de informatie automatisch verwerkt; met 360 Capture komen foto's in de juiste projectmappen en zijn ze te koppelen aan tekening of 3D-model, en in Trimble Connect kunnen punten aan medewerkers worden toegewezen. Resultaat volgens Trimble: een complete opleverronde kan tot twee keer zo snel worden vastgelegd (leveranciersclaim, getoond op Digibouw).",
+    "relevantie": "Bij woningbouwers en aannemers met veel opleverpunten: vraag hoe hun uitvoerders nu opleverpunten vastleggen en hoe die terugkomen in de administratie, en bespreek of inspreken plus AI-verwerking gekoppeld aan het project in 4PS Construct (bijvoorbeeld via een Power Platform-app) de opleverronde kan versnellen.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "oplevering",
+      "opleverpunten",
+      "spraak",
+      "ai",
+      "trimble",
+      "concurrentie",
+      "nederland"
+    ],
+    "bronnen": [
+      {
+        "titel": "Aannemer: AI versnelt opleverronde en maakt modelleren eenvoudiger",
+        "url": "https://www.aannemervak.nl/bouwpraktijk/bouwtrends/datagedreven-bouwen/ai-versnelt-opleverronde-en-maakt-modelleren-eenvoudiger/"
+      }
+    ],
+    "bron_type": "usecase_radar"
   }
 ]
