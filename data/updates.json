@@ -6173,5 +6173,52 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-isolutions-ipayments-ai-email-assistant",
+    "datum": "2026-12-07",
+    "gemeld_op": "2026-12-11",
+    "onderwerp": "iSolutions iPayments: AI Email Assistant (Draft with Copilot) in Business Central",
+    "samenvatting": "iSolutions lanceerde in de december-release van iPayments, een debiteuren- en betaal-app voor Business Central, een AI Email Assistant die met één klik e-mails over facturen, betaalherinneringen en achterstallige saldi opstelt in een gekozen toon. Gevoelige gegevens zoals kaartgegevens worden vóór AI-verwerking verwijderd; iSolutions noemt dit de eerste van een reeks AI-agents voor iPayments.",
+    "relevantie": "Voorbeeld van een BC-ISV die Copilot-functionaliteit in debiteurenbeheer inbouwt, een proces dat ook bij bouwbedrijven op 4PS veel handwerk kost.",
+    "categorie": "partners",
+    "tags": [
+      "isv",
+      "appsource",
+      "copilot",
+      "debiteurenbeheer",
+      "e-mail"
+    ],
+    "bronnen": [
+      {
+        "titel": "iSolutions Introduces AI Email Assistant for iPayments in Microsoft Dynamics 365 Business Central (EIN Presswire)",
+        "url": "https://www.einpresswire.com/article/961136968/isolutions-introduces-ai-email-assistant-for-ipayments-in-microsoft-dynamics-365-business-central"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bcapps-15161-gpt6-ai-sdk-mcp-billing-notice",
+    "datum": "2026-12-10",
+    "gemeld_op": "2026-12-11",
+    "onderwerp": "BC30: GPT-6 in de AI SDK, eenvoudiger MCP-billingmelding en SOA op nieuw AI-verbruiksmodel",
+    "samenvatting": "In de BCApps-code voor BC30 (gemerged 10 dec) biedt de System Application AI SDK nu getters voor GPT-6-chatdeployments en bestandsinhoud in berichten bij GPT-6-preview (#15161). De MCP-configuratie toont Copilot Credit-kosten voortaan als eenvoudige melding zonder 'Billable'-labels (#14936), en de Sales Order Agent controleert het AI-quotum via het nieuwe verbruiksmodel en gebruikt de gedeelde pagina Agent AI Consumption (#14723).",
+    "relevantie": "Partners die eigen Copilot-extensies of agents bouwen (zoals voor 4PS) kunnen straks GPT-6 aanspreken, en het verbruik van agents en MCP wordt eenduidiger zichtbaar richting de nieuwe creditfacturering in 2027.",
+    "categorie": "ai_features",
+    "tags": [
+      "bc30",
+      "ai-sdk",
+      "gpt-6",
+      "mcp",
+      "copilot-credits",
+      "sales-order-agent"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory: code changes (BCApps #15161, #14936, #14723)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]

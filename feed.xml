@@ -5,7 +5,17 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Thu, 10 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>BC30: GPT-6 in de AI SDK, eenvoudiger MCP-billingmelding en SOA op nieuw AI-verbruiksmodel</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>In de BCApps-code voor BC30 (gemerged 10 dec) biedt de System Application AI SDK nu getters voor GPT-6-chatdeployments en bestandsinhoud in berichten bij GPT-6-preview (#15161). De MCP-configuratie toont Copilot Credit-kosten voortaan als eenvoudige melding zonder 'Billable'-labels (#14936), en de Sales Order Agent controleert het AI-quotum via het nieuwe verbruiksmodel en gebruikt de gedeelde pagina Agent AI Consumption (#14723).
+
+Relevantie: Partners die eigen Copilot-extensies of agents bouwen (zoals voor 4PS) kunnen straks GPT-6 aanspreken, en het verbruik van agents en MCP wordt eenduidiger zichtbaar richting de nieuwe creditfacturering in 2027.</description>
+<pubDate>Thu, 10 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bcapps-15161-gpt6-ai-sdk-mcp-billing-notice</guid>
+</item>
 <item>
 <title>Steelworks of the Carolinas: AI-hoeveelheden staalbouw, takeoff van een week naar 1-2 dagen (SketchDeck)</title>
 <link>https://sketchdeck.ai/customer-stories/steelworks-of-the-carolinas-tripled-its-takeoff-throughput-and-stopped-turning-bids-away/</link>
@@ -85,6 +95,16 @@ Relevantie: Bij grotere aannemers en infrabedrijven met UAV-GC-, DBFM- of raamco
 <pubDate>Tue, 08 Dec 2026 08:30:00 +0000</pubDate>
 <category>use_case</category>
 <guid isPermaLink="false">uc-daewoo-barodap-ai-contractdocumenten-doorzoeken</guid>
+</item>
+<item>
+<title>iSolutions iPayments: AI Email Assistant (Draft with Copilot) in Business Central</title>
+<link>https://www.einpresswire.com/article/961136968/isolutions-introduces-ai-email-assistant-for-ipayments-in-microsoft-dynamics-365-business-central</link>
+<description>iSolutions lanceerde in de december-release van iPayments, een debiteuren- en betaal-app voor Business Central, een AI Email Assistant die met één klik e-mails over facturen, betaalherinneringen en achterstallige saldi opstelt in een gekozen toon. Gevoelige gegevens zoals kaartgegevens worden vóór AI-verwerking verwijderd; iSolutions noemt dit de eerste van een reeks AI-agents voor iPayments.
+
+Relevantie: Voorbeeld van een BC-ISV die Copilot-functionaliteit in debiteurenbeheer inbouwt, een proces dat ook bij bouwbedrijven op 4PS veel handwerk kost.</description>
+<pubDate>Mon, 07 Dec 2026 08:30:00 +0000</pubDate>
+<category>partners</category>
+<guid isPermaLink="false">radar-isolutions-ipayments-ai-email-assistant</guid>
 </item>
 <item>
 <title>Workyard lanceert AI-agents voor urenregistratie, planning en rapportage bij aannemers</title>
