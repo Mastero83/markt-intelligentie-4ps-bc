@@ -6272,5 +6272,78 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-bc-update-29-2-expense-agent-vervangende-goedkeurders",
+    "datum": "2026-12-11",
+    "gemeld_op": "2026-12-14",
+    "onderwerp": "BC update 29.2 uitgebracht: Expense Agent met vervangende/gedelegeerde goedkeurders",
+    "samenvatting": "Microsoft heeft op 11 december 2026 update 29.2 van Business Central 2026 release wave 2 vrijgegeven in de BCApps-repository. De release bevat onder meer alternatieve goedkeurders (gedelegeerd/vervangend) voor de Expense Agent, naast diverse functionele fixes.",
+    "relevantie": "Klanten en partners op BC29 krijgen hiermee een volwassener goedkeuringsproces rond AI-gestuurde declaraties, relevant voor bouwbedrijven met veel medewerkers in het veld.",
+    "categorie": "product_release",
+    "tags": [
+      "business-central",
+      "bc29",
+      "expense-agent",
+      "goedkeuring",
+      "release"
+    ],
+    "bronnen": [
+      {
+        "titel": "GitHub microsoft/BCApps: Update 29.2 for Dynamics 365 Business Central 2026 Release Wave 2",
+        "url": "https://github.com/microsoft/BCApps/releases"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bcapps-15100-microsoft-copilot-ga-gate",
+    "datum": "2026-12-11",
+    "gemeld_op": "2026-12-14",
+    "onderwerp": "BCApps #15100: Chat-capability wordt 'Microsoft Copilot' achter GA-featuregate",
+    "samenvatting": "Een op 11 december 2026 gemergde wijziging in BCApps hernoemt de systeem-capability 'Chat' naar 'Microsoft Copilot' zodra de featuregate MicrosoftCopilotGA is ingeschakeld. Microsoft Copilot chat in BC staat nu in public preview; partners noemen januari 2027 als GA-moment.",
+    "relevantie": "Een concreet signaal dat de algemene beschikbaarheid van Copilot chat in BC dichtbij is, wat de adoptie bij BC- en 4PS-klanten kan versnellen.",
+    "categorie": "ai_features",
+    "tags": [
+      "business-central",
+      "copilot",
+      "copilot-chat",
+      "bc30",
+      "general-availability"
+    ],
+    "bronnen": [
+      {
+        "titel": "GitHub microsoft/BCApps PR #15100: Rename the Chat capability to Microsoft Copilot",
+        "url": "https://github.com/microsoft/BCApps/pull/15100"
+      },
+      {
+        "titel": "Deltanexx: Directions EMEA 2026, 6 Business Central announcements",
+        "url": "https://deltanexx.com/blog/directions-emea-2026-business-central-announcements/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bcapps-14128-14409-expense-agent-wijzigingslog-tussentijdse-goedkeurder",
+    "datum": "2026-12-11",
+    "gemeld_op": "2026-12-14",
+    "onderwerp": "BCApps #14128/#14409: Expense Agent laat boekhouder wijzigen zonder nieuwe goedkeuring + tussentijdse goedkeurder (BC30)",
+    "samenvatting": "Volgens BC Observatory kunnen boekhouders in BC30 eenvoudige zaken op een declaratie, zoals dimensies of grootboekrekening, aanpassen zonder dat de hele goedkeuringsflow opnieuw moet; een nieuwe change log-tabel, pagina en API leggen die wijzigingen vast (#14128). Daarnaast ondersteunt de Expense Agent-workflow per gebruiker configureerbare tussentijdse goedkeurders, gelabeld januari '27 (#14409), en geeft de agent duidelijkere foutmeldingen bij mislukte registratie (#14946).",
+    "relevantie": "Neemt een praktisch bezwaar tegen AI-declaratieverwerking weg (opnieuw goedkeuren bij kleine correcties) en sluit aan op meerlaagse goedkeuring zoals die bij aannemers gebruikelijk is.",
+    "categorie": "ai_features",
+    "tags": [
+      "business-central",
+      "bc30",
+      "expense-agent",
+      "goedkeuring",
+      "audit-trail"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory: code changes",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]

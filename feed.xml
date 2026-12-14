@@ -5,7 +5,37 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>BCApps #15100: Chat-capability wordt 'Microsoft Copilot' achter GA-featuregate</title>
+<link>https://github.com/microsoft/BCApps/pull/15100</link>
+<description>Een op 11 december 2026 gemergde wijziging in BCApps hernoemt de systeem-capability 'Chat' naar 'Microsoft Copilot' zodra de featuregate MicrosoftCopilotGA is ingeschakeld. Microsoft Copilot chat in BC staat nu in public preview; partners noemen januari 2027 als GA-moment.
+
+Relevantie: Een concreet signaal dat de algemene beschikbaarheid van Copilot chat in BC dichtbij is, wat de adoptie bij BC- en 4PS-klanten kan versnellen.</description>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bcapps-15100-microsoft-copilot-ga-gate</guid>
+</item>
+<item>
+<title>BCApps #14128/#14409: Expense Agent laat boekhouder wijzigen zonder nieuwe goedkeuring + tussentijdse goedkeurder (BC30)</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>Volgens BC Observatory kunnen boekhouders in BC30 eenvoudige zaken op een declaratie, zoals dimensies of grootboekrekening, aanpassen zonder dat de hele goedkeuringsflow opnieuw moet; een nieuwe change log-tabel, pagina en API leggen die wijzigingen vast (#14128). Daarnaast ondersteunt de Expense Agent-workflow per gebruiker configureerbare tussentijdse goedkeurders, gelabeld januari '27 (#14409), en geeft de agent duidelijkere foutmeldingen bij mislukte registratie (#14946).
+
+Relevantie: Neemt een praktisch bezwaar tegen AI-declaratieverwerking weg (opnieuw goedkeuren bij kleine correcties) en sluit aan op meerlaagse goedkeuring zoals die bij aannemers gebruikelijk is.</description>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bcapps-14128-14409-expense-agent-wijzigingslog-tussentijdse-goedkeurder</guid>
+</item>
+<item>
+<title>BC update 29.2 uitgebracht: Expense Agent met vervangende/gedelegeerde goedkeurders</title>
+<link>https://github.com/microsoft/BCApps/releases</link>
+<description>Microsoft heeft op 11 december 2026 update 29.2 van Business Central 2026 release wave 2 vrijgegeven in de BCApps-repository. De release bevat onder meer alternatieve goedkeurders (gedelegeerd/vervangend) voor de Expense Agent, naast diverse functionele fixes.
+
+Relevantie: Klanten en partners op BC29 krijgen hiermee een volwassener goedkeuringsproces rond AI-gestuurde declaraties, relevant voor bouwbedrijven met veel medewerkers in het veld.</description>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0000</pubDate>
+<category>product_release</category>
+<guid isPermaLink="false">radar-bc-update-29-2-expense-agent-vervangende-goedkeurders</guid>
+</item>
 <item>
 <title>Skanska Metriks: eigen projectdata als AI-benchmark, staalaanname ziekenhuis vroeg gecorrigeerd</title>
 <link>https://www.enr.com/articles/64522-skanskas-project-data-fuels-metriks-ai-benchmarking-tool</link>
