@@ -7,6 +7,26 @@
 <language>nl-nl</language>
 <lastBuildDate>Mon, 14 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>West Coast Construction Group: Claude gekoppeld aan Simpro, SharePoint en Xero, onboarding onderaannemer van 2-8 uur naar 10 minuten (Epic IT)</title>
+<link>https://www.epicit.com.au/transformations/claude-ai-west-coast-construction/</link>
+<description>Probleem: de Australische bouwer had veel compliancewerk: veiligheidsbeleid, prekwalificaties, ISO-documentbeheer, tenders, en het inwerken van een nieuwe onderaannemer kostte 2 tot 8 uur. Oplossing: IT-partner Epic IT koppelde Claude aan de bestaande systemen (Simpro, SharePoint, Outlook, GeoTab en Xero); onderaannemers uploaden via een link hun documenten en tekenen het beleid, Claude controleert de inzending op compliance en maakt het contractantdossier direct aan in Simpro, waarna het team een korte eindcontrole doet. Resultaat volgens de eigen cijfers van het bedrijf: onboarding van een onderaannemer van 2-8 uur naar circa 10 minuten eindcontrole, en een instructiepresentatie die eerder circa 5.000 dollar en twee weken kostte, in minder dan 15 minuten.
+
+Relevantie: Bij aannemers die met veel onderaannemers werken: vraag hoeveel tijd het verzamelen en controleren van VCA-, verzekerings- en G-rekeninggegevens per onderaannemer kost, en bespreek een agent die documenten controleert en de relatie in 4PS Construct of BC klaarzet voor een eindcontrole.</description>
+<pubDate>Mon, 14 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-west-coast-construction-claude-onderaannemers</guid>
+</item>
+<item>
+<title>Sada Construction: Copilot Studio-agent doorzoekt 20 jaar opleverrapporten, eigen medewerkers bouwen 7 AI-toepassingen (Finet)</title>
+<link>https://www.finetlab.jp/works/sada-ai.html</link>
+<description>Probleem: bij de Japanse aannemer Sada Construction lagen circa 20 jaar aan opleverrapporten (626 stuks) op papier en waren ze niet te doorzoeken; ook calculatie en werkplannen kostten veel handwerk. Oplossing: een afdelingsoverstijgend pilotteam van 11 medewerkers (GWW, bouw, financiën, IT) zette de rapporten via OCR in SharePoint en bouwde met Microsoft Copilot Studio een zoekagent; daarnaast gebruiken ze AI voor hoeveelheden uit tekeningen en eerste versies van uitvoeringsplannen, met als regel dat mensen de AI-uitvoer altijd controleren. Resultaat volgens de bron: zoeken naar projectervaring van 30 naar 3 minuten, hoeveelheden berekenen van 60 naar 6 minuten (afwijking onder 3% op alle geteste posten) en een concept-uitvoeringsplan van 40 naar 2 uur.
+
+Relevantie: Bij aannemers met veel kennis in oude projectdossiers: vraag hoe een calculator of werkvoorbereider nu terugzoekt hoe een vergelijkbaar project eerder is aangepakt, en stel een Copilot Studio-agent voor over SharePoint- en 4PS-projectdata als eerste, laagdrempelige stap.</description>
+<pubDate>Mon, 14 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-sada-kensetsu-copilot-studio-projectkennis</guid>
+</item>
+<item>
 <title>BCApps #15100: Chat-capability wordt 'Microsoft Copilot' achter GA-featuregate</title>
 <link>https://github.com/microsoft/BCApps/pull/15100</link>
 <description>Een op 11 december 2026 gemergde wijziging in BCApps hernoemt de systeem-capability 'Chat' naar 'Microsoft Copilot' zodra de featuregate MicrosoftCopilotGA is ingeschakeld. Microsoft Copilot chat in BC staat nu in public preview; partners noemen januari 2027 als GA-moment.
@@ -35,6 +55,16 @@ Relevantie: Klanten en partners op BC29 krijgen hiermee een volwassener goedkeur
 <pubDate>Fri, 11 Dec 2026 08:30:00 +0000</pubDate>
 <category>product_release</category>
 <guid isPermaLink="false">radar-bc-update-29-2-expense-agent-vervangende-goedkeurders</guid>
+</item>
+<item>
+<title>Takenaka/DATAFLUCT: AI-agent maakt maandelijkse energierapportage uit gebouwdata, van 8 uur naar 5 minuten</title>
+<link>https://built.itmedia.co.jp/bt/articles/2612/10/news096.html</link>
+<description>Probleem: in kantoorbeheer kosten het verzamelen en analyseren van gegevens voor wettelijke energierapportages en het evalueren van vergaderruimtegebruik veel tijd. Oplossing: bouwbedrijf Takenaka en DATAFLUCT verzamelden in Takenaka's Tokiose kantoor van juni tot december 2026 circa 35.000 meetpunten (verlichting, klimaat, aanwezigheid, stroom) via het gebouwplatform 'Billcomi'; samenwerkende AI-agents (Airlake Copilot Agents) maken daaruit automatisch rapporten, en beheerders stellen via chat vragen, controleren en keuren goed. Resultaat volgens de bron: de maandelijkse energierapportage van circa 8 uur naar circa 5 minuten, en zichtbaar werd dat in oktober 578 reserveringen (circa 10% van de vergaderingen) zonder gebruik automatisch vervielen; de use cases zijn als sjabloon vastgelegd om naar andere gebouwen uit te rollen.
+
+Relevantie: Bij bouwers met een service- of vastgoedonderhoudstak: vraag welke rapportages ze voor hun beheerklanten nog handmatig maken uit meet- of installatiedata, en bespreek een agent die die data combineert met de onderhouds- en servicegegevens in 4PS Construct.</description>
+<pubDate>Thu, 10 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-takenaka-dataflukt-ai-agent-gebouwbeheer</guid>
 </item>
 <item>
 <title>Skanska Metriks: eigen projectdata als AI-benchmark, staalaanname ziekenhuis vroeg gecorrigeerd</title>
@@ -75,6 +105,16 @@ Relevantie: Partners en ISV's met eigen agents op BC moeten hun agents na de mod
 <pubDate>Thu, 10 Dec 2026 08:30:00 +0000</pubDate>
 <category>ai_features</category>
 <guid isPermaLink="false">radar-bc-custom-agents-modellen-gpt56-ceres-gpt6-luna</guid>
+</item>
+<item>
+<title>CloudFronts: Claude via de BC MCP-server voor implementatiewerk en datamigratie</title>
+<link>https://www.cloudfronts.com/blog/how-we-connected-claude-to-dynamics-365-business-central-using-mcp-to-accelerate-implementations/</link>
+<description>Probleem: bij elke Business Central-implementatie gaat veel consultanttijd naar setups, stamgegevens en het opschonen, mappen en inlezen van klantbestanden, en AI kon tot nu toe alleen adviseren zonder in BC te kunnen controleren of vastleggen. Oplossing: Microsoft-partner CloudFronts koppelde Claude Desktop via een lokale proxy aan de standaard Business Central MCP-server in een sandbox; Claude werkt alleen via API-pagina's, onder de rechten van de ingelogde gebruiker en binnen een MCP-configuratie, en BC valideert elk record zelf. Resultaat: Claude las live klantdata en signaleerde zelf datakwaliteitsproblemen (een dubbele klant, een ontbrekend adres, ontbrekende kredietlimieten); een import-engine voor rekeningschema, klanten, leveranciers, artikelen en bankrekeningen wordt nog in de sandbox getest. De partner noemt de gebruikte proxy experimenteel en niet voor productie.
+
+Relevantie: Bij klanten die van een ander pakket naar BC of 4PS Construct overstappen: vraag hoeveel tijd de datamigratie en het opschonen van stamgegevens vorige keer kostte, en laat zien hoe een AI-assistent via de BC MCP-server binnen de eigen rechten duplicaten en ontbrekende velden kan vinden vóór de livegang.</description>
+<pubDate>Wed, 09 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-cloudfronts-claude-bc-mcp-implementatie</guid>
 </item>
 <item>
 <title>Trimble AI Punchwalk: opleverpunten fotograferen en inspreken, opleverronde tot 2x sneller (Digibouw)</title>
