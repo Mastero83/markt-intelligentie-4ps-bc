@@ -6517,5 +6517,102 @@
    }
   ],
   "bron_type": "dagelijkse_radar"
+ },
+ {
+  "id": "uc-kroo-context-studio-barton-malow",
+  "datum": "2026-12-10",
+  "gemeld_op": "2026-12-15",
+  "onderwerp": "Kroo Context Studio: bouwdata uit ERP en projectsystemen gebundeld voor eigen AI-agents (o.a. Barton Malow)",
+  "samenvatting": "Probleem: bij aannemers staat kritieke informatie verspreid over systemen met elk eigen definities en toegangsrechten, waardoor AI er weinig mee kan. Oplossing: Kroo brengt data uit ERP, projectmanagement, calculatie, planning, CRM en veiligheid samen in een eigen of door Kroo beheerd datawarehouse, voegt bouwspecifieke datamodellen, bedrijfscontext en rechten toe, en ontsluit dat via de agent Kris, AI-dashboards en een MCP-koppeling voor eigen AI-tools. Resultaat volgens de bron: bij Barton Malow zegt de Director of Data & Automation dat het ontsluiten van alle data maanden werk zou zijn geweest en met Kroo een kwestie van dagen was; Context Studio komt in januari 2027 beschikbaar voor Kroo-klanten.",
+  "relevantie": "Bij grotere aannemers die naast 4PS Construct of Business Central nog losse planning-, calculatie- of veiligheidssystemen hebben: vraag waar ze nu cijfers uit verschillende systemen handmatig naast elkaar leggen, en bespreek een gedeelde datalaag (bijv. Fabric) met MCP als basis voor agents.",
+  "tags": [
+   "bouw",
+   "data-integratie",
+   "datawarehouse",
+   "mcp",
+   "agents",
+   "erp"
+  ],
+  "bronnen": [
+   {
+    "titel": "Informed Infrastructure: Kroo Launches Context Studio",
+    "url": "https://informedinfrastructure.com/post/kroo-launches-context-studio-enabling-contractors-to-own-context-rich-data-and-build-agentic-tooling"
+   }
+  ],
+  "categorie": "use_case",
+  "bron_type": "usecase_radar"
+ },
+ {
+  "id": "uc-clearstory-meerwerk-tm-tag-cor-agent",
+  "datum": "2026-12-07",
+  "gemeld_op": "2026-12-15",
+  "onderwerp": "Clearstory: AI-agents maken van een spraakbericht een regiebon en een geprijsde meerwerkofferte",
+  "samenvatting": "Probleem: meerwerk gaat vaak verloren in de overdracht van bouwplaats naar kantoor; uitvoerders schrijven regiebonnen aan het eind van de dag, papieren bonnen raken kwijt en kantoor moet alles opnieuw overtikken in een meerwerkofferte (COR). Oplossing: de T&M Tag Agent maakt van een spraakbericht met foto's, of een foto van een papieren bon, een regiebon met arbeid, materiaal en materieel tegen de projecttarieven (ook vanuit Spaans) en vraagt door als iets ontbreekt; de COR Pricing Agent maakt uit getekende bonnen, bestanden en spraakberichten een geprijsd concept. Niets wordt aangemaakt zonder controle door de gebruiker. Resultaat: de bron noemt geen meetbare resultaten; de agents zijn uit bèta en beschikbaar voor alle Clearstory AI-gebruikers.",
+  "relevantie": "Bij onderaannemers en installateurs met veel meer- en minderwerk: vraag hoeveel regiewerk ze schatten dat nooit gefactureerd wordt, en laat zien hoe een agent spraak en foto's van de uitvoerder omzet in een meerwerkregistratie in 4PS Construct of Business Central.",
+  "tags": [
+   "bouw",
+   "meerwerk",
+   "regiewerk",
+   "spraak",
+   "agents",
+   "onderaannemers"
+  ],
+  "bronnen": [
+   {
+    "titel": "Clearstory: T&M Tag and COR Pricing Agents Are Out of Beta",
+    "url": "https://www.clearstory.build/construction-blog/tm-tag-agent-and-cor-pricing-agent-now-available"
+   }
+  ],
+  "categorie": "use_case",
+  "bron_type": "usecase_radar"
+ },
+ {
+  "id": "uc-hyphen-dash-signalering-leveringen-inkooporders",
+  "datum": "2026-12-11",
+  "gemeld_op": "2026-12-15",
+  "onderwerp": "Hyphen Dash: AI-assistent signaleert vertraagde leveringen en openstaande inkooporders in woningbouw",
+  "samenvatting": "Probleem: in de woningbouw kan een vertraagde levering, planningswijziging of openstaande inkooporder meerdere partijen tegelijk raken, terwijl de informatie verstopt zit in rapporten en honderden updates en meldingen. Oplossing: Hyphen Solutions bouwde de AI-assistent Dash in zijn software voor bouwers en leveranciers (o.a. BuildPro en SupplyPro GM); gebruikers stellen vragen in gewone taal en Dash houdt wijzigingen in de gaten, zoals een project dat achterloopt of een leveranciersafspraak die aandacht vraagt, en toont de onderliggende records. Resultaat: de bron noemt nog geen resultaten; Hyphen geeft aan dat zijn netwerk 565 bouwers en ruim 18.000 leveranciers omvat.",
+  "relevantie": "Bij bouwers en toeleveranciers met veel afroeporders: vraag hoe ze nu merken dat een levering of inkooporder de planning gaat raken, en bespreek een agent die inkoop- en planningsdata in Business Central of 4PS bewaakt en afwijkingen met bronrecords meldt.",
+  "tags": [
+   "bouw",
+   "woningbouw",
+   "inkoop",
+   "leveringen",
+   "planning",
+   "signalering",
+   "ai-assistent"
+  ],
+  "bronnen": [
+   {
+    "titel": "Hyphen Solutions Introduces Dash",
+    "url": "https://info.hyphensolutions.com/blog/hyphen-solutions-introduces-dash-ai/"
+   }
+  ],
+  "categorie": "use_case",
+  "bron_type": "usecase_radar"
+ },
+ {
+  "id": "uc-veebar-ai-medewerker-offertes-vergelijken",
+  "datum": "2026-12-11",
+  "gemeld_op": "2026-12-15",
+  "onderwerp": "Veebar Tech: AI-medewerker voor aannemers vergelijkt offertes van leveranciers en onderaannemers",
+  "samenvatting": "Probleem: kleinere aannemers zonder IT-afdeling hebben geen tijd om AI zelf in te richten, terwijl kantoorwerk zoals aanbestedingen volgen en offertes opstellen blijft liggen. Oplossing: Veebar Tech bouwt en beheert 'AI Employees' binnen de tools die een aannemer al gebruikt (Microsoft- en Google-apps, boekhoudsoftware, Procore), die onder meer elke ochtend passende aanbestedingen selecteren, gemiste offerteaanvragen signaleren, offertes opstellen op basis van eerder gewonnen inschrijvingen, offertes van leveranciers en onderaannemers vergelijken op wat ontbreekt, en vergunningen, verzekeringen en certificaten bewaken. Resultaat: het betreft een bedrijfsaankondiging zonder klantresultaten.",
+  "relevantie": "Bij middelgrote aannemers en installateurs: vraag hoe ze nu offertes van onderaannemers en leveranciers naast elkaar leggen en certificaten bewaken, en bespreek een agent die dat op de inkoop- en onderaannemersdata in 4PS Construct of Business Central doet.",
+  "tags": [
+   "bouw",
+   "inkoop",
+   "offertes",
+   "onderaannemers",
+   "aanbestedingen",
+   "agents"
+  ],
+  "bronnen": [
+   {
+    "titel": "EIN Presswire: Veebar Tech Brings AI Employees to Construction Companies",
+    "url": "https://www.einpresswire.com/article/957355641/veebar-tech-brings-ai-employees-to-construction-companies-with-no-new-software-to-learn"
+   }
+  ],
+  "categorie": "use_case",
+  "bron_type": "usecase_radar"
  }
 ]
