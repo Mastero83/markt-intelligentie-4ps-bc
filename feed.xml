@@ -5,7 +5,27 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Mon, 14 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>BC MCP-server: agentbeschrijvingen zichtbaar bij configuratie en selectie (BC30)</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>BCApps-wijziging #14720 (BC30) toont agentbeschrijvingen in alleen-lezen kolommen op de MCP-configuratiepagina's (Available Agents en Select Agents), zodat agents met vergelijkbare namen te onderscheiden zijn bij het blootstellen via de MCP-server.
+
+Relevantie: Wie meerdere (eigen of ISV-)agents via de BC MCP-server aan Copilot Studio of andere clients koppelt, zoals 4PS-partners, krijgt overzichtelijker beheer.</description>
+<pubDate>Mon, 14 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bcapps-14720-mcp-agent-beschrijvingen</guid>
+</item>
+<item>
+<title>BC update 29.2: Expense Agent grotendeels GA, Auto paste in preview, BC30 early access</title>
+<link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-2</link>
+<description>Volgens de Microsoft Learn-pagina 'What's new in update 29.2' (bijgewerkt 14-12-2026) worden diverse Expense Agent-functies algemeen beschikbaar, waaronder AI-Driven Approvals, tussentijdse goedkeurder, btw op basis van declaraties, automatische declaraties per reis en betere duplicaatpreventie; de mobiele app volgt later in december. Autofill - Auto paste (Copilot vult velden uit gekopieerde tekst) is in public preview, en BC versie 30 is beschikbaar als early access preview.
+
+Relevantie: Declaraties, AI-goedkeuringen en Auto paste zijn direct bruikbaar voor bouwbedrijven op BC/4PS met veel buitendienstpersoneel en handmatige invoer vanuit e-mail.</description>
+<pubDate>Mon, 14 Dec 2026 08:30:00 +0000</pubDate>
+<category>product_release</category>
+<guid isPermaLink="false">radar-bc-29-2-whatsnew-expense-agent-ga-autopaste</guid>
+</item>
 <item>
 <title>West Coast Construction Group: Claude gekoppeld aan Simpro, SharePoint en Xero, onboarding onderaannemer van 2-8 uur naar 10 minuten (Epic IT)</title>
 <link>https://www.epicit.com.au/transformations/claude-ai-west-coast-construction/</link>
@@ -25,6 +45,16 @@ Relevantie: Bij aannemers met veel kennis in oude projectdossiers: vraag hoe een
 <pubDate>Mon, 14 Dec 2026 08:30:00 +0000</pubDate>
 <category>use_case</category>
 <guid isPermaLink="false">uc-sada-kensetsu-copilot-studio-projectkennis</guid>
+</item>
+<item>
+<title>ProjectTeam.com: bouwprojectbeheer beschikbaar in Microsoft 365 Copilot</title>
+<link>https://www.einpresswire.com/article/960709532/projectteam-inc-extends-ai-powered-construction-management-to-microsoft-365-copilot</link>
+<description>ProjectTeam, Inc. maakt zijn bouwprojectbeheerplatform via Microsoft Marketplace beschikbaar in Microsoft 365 Copilot: gebruikers kunnen vanuit Copilot hun projecten opvragen, toegewezen actiepunten bekijken en een nieuwe RFI starten op basis van live projectgegevens; eerder waren er al koppelingen met ChatGPT, Claude en Gemini.
+
+Relevantie: Laat zien dat bouwsoftware-concurrenten hun projectdata direct in Microsoft 365 Copilot ontsluiten, een richting die ook voor 4PS Construct-gebruikers in het Microsoft-ecosysteem relevant is.</description>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0000</pubDate>
+<category>concurrentie</category>
+<guid isPermaLink="false">radar-projectteam-m365-copilot-bouwprojectbeheer</guid>
 </item>
 <item>
 <title>BCApps #15100: Chat-capability wordt 'Microsoft Copilot' achter GA-featuregate</title>
