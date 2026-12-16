@@ -7,6 +7,36 @@
 <language>nl-nl</language>
 <lastBuildDate>Wed, 16 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Wipfli Job Insights Agent: vragen over projectmarge en kosten-tot-gereed in gewone taal (Sage Intacct + Procore)</title>
+<link>https://www.wipfli.com/news/2026/wipfli-advances-ai-innovation-for-construction-with-job-insights-agent-for-sage-intacct</link>
+<description>Probleem: bij bouw- en projectbedrijven staat financiële en projectdata verspreid over meerdere systemen, waardoor teams wachten op statische rapporten of spreadsheets handmatig moeten afstemmen voordat ze zien hoe een project ervoor staat. Oplossing: Wipfli bracht een AI-agent uit die via Sage Copilot in Sage Intacct werkt en data uit Intacct en, waar beschikbaar, Procore combineert om vragen te beantwoorden over projectwinstgevendheid, kosten tot gereed, facturatie en earned value; de agent kan kosten en facturatie tussen beide systemen afstemmen, ook als ze niet direct gekoppeld zijn. Resultaat: het gaat om een productlancering; de bron noemt geen klantresultaten of cijfers.
+
+Relevantie: Voor aannemers met 4PS of BC naast een apart projectplatform: vraag hoe lang het duurt voordat een projectleider een betrouwbaar beeld heeft van marge en kosten tot gereed, en laat zien dat hetzelfde idee kan met Copilot/een agent via de BC MCP-server of Power Platform op projectdata.</description>
+<pubDate>Tue, 15 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-wipfli-job-insights-agent-bouw-projectmarge-2026-12-15</guid>
+</item>
+<item>
+<title>Touchplan Plan Assistant: planningstaken inspreken vanaf de bouwplaats</title>
+<link>https://www.businesswire.com/news/home/20261215971509/en/Touchplan-Launches-AI-Powered-Plan-Assistant-for-Voice-Enabled-Ticket-Creation</link>
+<description>Probleem: handmatig formulieren invullen om taken in de gezamenlijke (lean) bouwplanning te zetten kost uitvoerders in het veld tijd. Oplossing: Touchplan lanceerde Plan Assistant, waarmee ploegen een taak in gewone taal inspreken; de AI stelt de taakgegevens op, zoals omschrijving, startdatum, duur en verantwoordelijke partij, die de gebruiker controleert en opslaat in de gedeelde planning, op desktop en mobiel. Resultaat: het gaat om een productlancering; de bron noemt geen klantresultaten.
+
+Relevantie: Voor aannemers die met 4PS-planning of BC Projects werken: vraag hoe uitvoerders nu wijzigingen vanaf de bouwplaats doorgeven, en laat zien hoe een Copilot-/Power Apps-flow ingesproken input omzet in een conceptwijziging ter goedkeuring.</description>
+<pubDate>Tue, 15 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-touchplan-spraak-naar-planningstaak-2026-12-15</guid>
+</item>
+<item>
+<title>Payables Agent in BC: wanneer past hij wel en wanneer loop je tegen grenzen aan</title>
+<link>https://erpsoftwareblog.com/2026/12/where-the-business-central-payables-agent-fits-and-when-it-stops/</link>
+<description>Probleem: crediteurenteams willen inkoopfacturen uit de mailbox sneller verwerken, maar niet elke situatie past bij de standaardagent. Oplossing: de Payables Agent in Business Central leest PDF-facturen en creditnota's uit een Microsoft 365-mailbox en maakt concept-inkoopfacturen ter controle; volgens het artikel werkt dit goed voor kleine teams met een vaste leveranciersbasis en beperkt volume, maar boekt de agent niets zelf, heeft hij geen eigen goedkeuringsworkflow, slaat de ordermatching o.a. Charge (Item)- en vooruitbetalingsregels over en wordt hij per factuur en factuurregel in Copilot Credits afgerekend. Resultaat: geen klantresultaten; het stuk is een praktische afbakening, geschreven door ISV Fidesic, die zelf een AP-oplossing verkoopt.
+
+Relevantie: Voor BC-klanten die de Payables Agent overwegen: vraag naar factuurvolume, aantal entiteiten en goedkeuringsniveaus en positioneer de agent als intake-laag, met een vooraf doorgerekende prijs per factuur bij normaal en piekvolume.</description>
+<pubDate>Tue, 15 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-bc-payables-agent-waar-past-hij-2026-12-15</guid>
+</item>
+<item>
 <title>Business Central-plugin voor Copilot Cowork in early access preview (partnersandboxes)</title>
 <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/early-preview/early-access-preview-bc-plugin-for-cowork</link>
 <description>Microsoft publiceerde documentatie voor de Business Central-plugin voor Copilot Cowork, als early access preview voor partnersandboxes (US, GB, DE). Via de BC MCP-server kan Cowork records lezen en, als de configuratie het toestaat, wijzigen en acties uitvoeren, data opvragen en BC-agents taken geven, steeds met de BC-rechten van de ingelogde gebruiker.
@@ -15,6 +45,16 @@ Relevantie: Hiermee wordt BC (en dus ook een 4PS Construct-omgeving op BC) aanst
 <pubDate>Tue, 15 Dec 2026 08:30:00 +0000</pubDate>
 <category>ai_features</category>
 <guid isPermaLink="false">radar-bc-plugin-copilot-cowork-early-access</guid>
+</item>
+<item>
+<title>BuildOps Service Agents: onbefactureerd servicewerk en blijven liggende offertes opsporen</title>
+<link>https://www.smacna.org/news/products-and-services-updates/article/2026/12/14/ai-agents-built-for-commercial-service-work</link>
+<description>Probleem: in servicewerk glipt omzet weg doordat gemelde problemen niet worden opgevolgd, jobs blijven hangen op één ontbrekend onderdeel en gebruikte onderdelen niet op de factuur komen. Oplossing: BuildOps (platform voor commerciële installateurs, o.a. HVAC) zet agents in binnen het eigen platform: een Revenue Agent zoekt niet-opgevolgde meldingen, nooit geoffreerde jobs en stilgevallen offertes en stelt de follow-up op; een Service Coordinator Agent leest monteursnotities, vindt vastgelopen jobs en factureerbaar werk dat in notities verstopt zit; een Billing Agent past per klant de factuurregels toe en bouwt de factuur. Elke bevinding toont het bewijs en niets gaat naar de klant zonder menselijke goedkeuring. Resultaat: de bron (een partnerbericht van BuildOps) noemt geen cijfers.
+
+Relevantie: Voor installatie- en onderhoudsbedrijven met 4PS of BC Service: vraag hoeveel meerwerk of verbruikt materiaal uit werkbonnen nooit gefactureerd wordt, en schets een agent die werkbonnotities naloopt en concept-meerwerk of -facturen ter goedkeuring klaarzet.</description>
+<pubDate>Mon, 14 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-buildops-service-agents-onbefactureerd-werk-2026-12-14</guid>
 </item>
 <item>
 <title>Bluefort ARVO Environment Check: build-AI controleert de echte BC-omgeving via de MCP-server</title>
