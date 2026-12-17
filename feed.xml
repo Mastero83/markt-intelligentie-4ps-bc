@@ -5,7 +5,27 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Wed, 16 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>Planera Pulse: AI-intelligentielaag en planningsagents voor bouwplanning</title>
+<link>https://www.planera.io/post/planera-pulse-ai-construction-scheduling-agents</link>
+<description>Planera introduceert Pulse, een AI-laag die zijn assistent, agents en MCP-connector baseert op de eigen CPM-planningsengine. Agents voor bouwbaarheid, planningsupdates en het opbouwen van een nieuwe masterplanning uit een eerder project zijn direct beschikbaar.
+
+Relevantie: Laat zien hoe bouwsoftware AI-agents op domeinlogica (kritieke pad, float) laat rekenen in plaats van te gokken; relevant als concurrentie- en inspiratiesignaal voor planningsfunctionaliteit rond 4PS Construct.</description>
+<pubDate>Tue, 15 Dec 2026 08:30:00 +0000</pubDate>
+<category>concurrentie</category>
+<guid isPermaLink="false">radar-planera-pulse-scheduling-agents-2026-12-15</guid>
+</item>
+<item>
+<title>BC30: Bankreconciliatie met Copilot standaard op GPT-6</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>In BCApps-PR #15401 (BC30) ondersteunt Bank Account Reconciliation with Copilot het GPT-6-chatmodel en gebruikt het dit als standaard in plaats van GPT-4.1.
+
+Relevantie: Een kernfinanciele Copilot-functie in BC krijgt een nieuwer model, wat de kwaliteit van automatische bankafletteringen kan beinvloeden; nuttig om na de BC30-upgrade te testen.</description>
+<pubDate>Tue, 15 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bcapps-15401-bankrec-copilot-gpt6-2026-12-15</guid>
+</item>
 <item>
 <title>Wipfli Job Insights Agent: vragen over projectmarge en kosten-tot-gereed in gewone taal (Sage Intacct + Procore)</title>
 <link>https://www.wipfli.com/news/2026/wipfli-advances-ai-innovation-for-construction-with-job-insights-agent-for-sage-intacct</link>

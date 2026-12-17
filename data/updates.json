@@ -6758,5 +6758,51 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-planera-pulse-scheduling-agents-2026-12-15",
+    "datum": "2026-12-15",
+    "gemeld_op": "2026-12-17",
+    "onderwerp": "Planera Pulse: AI-intelligentielaag en planningsagents voor bouwplanning",
+    "samenvatting": "Planera introduceert Pulse, een AI-laag die zijn assistent, agents en MCP-connector baseert op de eigen CPM-planningsengine. Agents voor bouwbaarheid, planningsupdates en het opbouwen van een nieuwe masterplanning uit een eerder project zijn direct beschikbaar.",
+    "relevantie": "Laat zien hoe bouwsoftware AI-agents op domeinlogica (kritieke pad, float) laat rekenen in plaats van te gokken; relevant als concurrentie- en inspiratiesignaal voor planningsfunctionaliteit rond 4PS Construct.",
+    "categorie": "concurrentie",
+    "tags": [
+      "planera",
+      "bouwplanning",
+      "ai-agents",
+      "mcp",
+      "cpm"
+    ],
+    "bronnen": [
+      {
+        "titel": "Planera Introduces Pulse and dedicated scheduling agents",
+        "url": "https://www.planera.io/post/planera-pulse-ai-construction-scheduling-agents"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bcapps-15401-bankrec-copilot-gpt6-2026-12-15",
+    "datum": "2026-12-15",
+    "gemeld_op": "2026-12-17",
+    "onderwerp": "BC30: Bankreconciliatie met Copilot standaard op GPT-6",
+    "samenvatting": "In BCApps-PR #15401 (BC30) ondersteunt Bank Account Reconciliation with Copilot het GPT-6-chatmodel en gebruikt het dit als standaard in plaats van GPT-4.1.",
+    "relevantie": "Een kernfinanciele Copilot-functie in BC krijgt een nieuwer model, wat de kwaliteit van automatische bankafletteringen kan beinvloeden; nuttig om na de BC30-upgrade te testen.",
+    "categorie": "ai_features",
+    "tags": [
+      "business-central",
+      "copilot",
+      "bankreconciliatie",
+      "gpt-6",
+      "bc30"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory: code changes BCApps",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]
