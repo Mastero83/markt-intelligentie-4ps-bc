@@ -7,6 +7,46 @@
 <language>nl-nl</language>
 <lastBuildDate>Thu, 17 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Woub: AI-assistent zet projectgesprekken om in verslag en voorgestelde taken</title>
+<link>https://www.bouwendnederland.nl/nieuws/financiele-ledenvoordelen-digitalisering/bellen-met-woub-al-je-projectafspraken-direct-vastgelegd</link>
+<description>Probleem: afspraken uit snelle belletjes met collega's, onderaannemers of opdrachtgevers gaan verloren of worden niet vastgelegd. Oplossing: in de bouwsamenwerkingsapp Woub start je een (video)gesprek vanuit de projectchat; AI-assistent Wouby maakt na afloop automatisch een verslag, herkent actiepunten en zet die klaar als voorgestelde taken, gekoppeld aan het juiste project. Resultaat: de bron noemt geen cijfers, alleen minder miscommunicatie en geen handmatige notulen.
+
+Relevantie: Voor projectleiders en uitvoerders die veel bellen: vraag waar afspraken met onderaannemers nu landen en laat zien dat hetzelfde kan met Teams/Copilot-verslagen die als taak of meerwerksignaal bij het project in 4PS/BC terechtkomen.</description>
+<pubDate>Thu, 17 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-woub-gesprekken-naar-actiepunten-project-2026-12-17</guid>
+</item>
+<item>
+<title>STA AI: gebrek en ruimte herkennen uit één foto bij inspectie en oplevering</title>
+<link>https://bouwenaanvlaanderen.be/themas/software/ai-tool-maakt-inspecties-op-de-werf-sneller-en-terugkerende-gebreken-eerder-zichtbaar/</link>
+<description>Probleem: inspecteurs typen bij elke werffoto zelf het gebrek in, iedereen op zijn eigen manier, waardoor terugkerende fouten pas laat (soms pas bij oplevering) zichtbaar worden. Oplossing: STA Software (Pro4all) lanceert STA AI in Vlaanderen; de AI herkent op basis van één foto het gebrek en de ruimte, stelt een omschrijving en categorie voor uit een bibliotheek van 3.600 vaststellingen en koppelt het punt automatisch aan de verantwoordelijke. Resultaat: volgens de leverancier snellere registratie en consistente data, zodat projectleiders terugkerende gebreken eerder zien en woningen in aanbouw gericht kunnen controleren; er worden geen cijfers genoemd.
+
+Relevantie: Voor woningbouwers en aannemers met veel opleverpunten: vraag hoe ze gebreken nu registreren en of ze faalkosten per gebrekstype terugzien in hun projectadministratie (4PS/BC), want daar ligt de koppeling naar nazorg en faalkostenanalyse.</description>
+<pubDate>Wed, 16 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-sta-ai-gebreken-herkennen-uit-foto-2026-12-16</guid>
+</item>
+<item>
+<title>Rochdale en Wortell: AI-agent Vastgoed Kompas rekent onderhouds- en verduurzamingsscenario's door</title>
+<link>https://www.computable.nl/2026/12/16/zo-zet-rochdale-ai-in-voor-slimmer-onderhoud-van-vastgoed/</link>
+<description>Probleem: woningcorporatie Rochdale (bijna 40.000 woningen, ca. 50.000 reparaties per jaar) had relevante data verspreid over ERP, beheerapplicaties, NEN 2767-conditiemetingen, meerjarenonderhoudsplannen, projectdossiers en spreadsheets, waardoor vastgoedplannen tijdrovend waren. Oplossing: met Microsoft-partner Wortell bouwde Rochdale Vastgoed Kompas op het Microsoft-gebaseerde Maia-platform: een RAG-agent die vragen in gewone taal beantwoordt met bronverwijzingen, plus een rekenmodel voor scenario's (isoleren, onderhoud uitstellen, renovatie vs. nieuwbouw) tot na 2050; de agent respecteert de bestaande Microsoft 365/Azure-autorisaties. Resultaat: de bron noemt geen cijfers; de aandacht verschuift volgens Rochdale van handmatig rekenen naar het afwegen van alternatieven.
+
+Relevantie: Interessant voor bouwers en onderhoudspartijen met corporaties als opdrachtgever en voor 4PS-gebruikers met service en onderhoud: vraag hoe ze nu MJOP-, conditie- en ERP-data combineren voor een onderhoudsadvies en of ze die data al schoon genoeg hebben voor een agent.</description>
+<pubDate>Wed, 16 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-rochdale-wortell-vastgoed-kompas-ai-2026-12-16</guid>
+</item>
+<item>
+<title>Asfalt- en betonherstelbedrijf (VS): van papieren administratie naar BC met projectkosten en facturatie (Advaiya)</title>
+<link>https://advaiya.com/customer-stories/modernizing-financial-management-and-job-costing-with-microsoft-dynamics-365-business-central-for-a-leading-us-construction-company</link>
+<description>Probleem: een Amerikaans asfalt- en betonherstelbedrijf (201-500 medewerkers) werkte met papieren administratie en dubbele invoer, had weinig zicht op projectwinstgevendheid en moeizame betalingsopvolging. Oplossing: Advaiya implementeerde Business Central met jobs (projectkosten), koppelde werkorders uit Dynamics CRM aan BC-projecten voor inkoop, resourcekosten en facturatie, en zette Power BI in voor btw-rapportage plus bankafletteren. Resultaat volgens Advaiya: 99% nauwkeurigheid projectfinanciën, 90% minder tijd tot factuur en 75% minder datafouten.
+
+Relevantie: Goed voor kleinere aannemers of infra-/onderhoudsbedrijven die nog op losse systemen of Excel draaien: vraag hoe lang het nu duurt van uitgevoerde werkorder tot verstuurde factuur en waar ze projectmarge vandaan halen.</description>
+<pubDate>Tue, 15 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-advaiya-bc-job-costing-asfaltbedrijf-2026-12-15</guid>
+</item>
+<item>
 <title>Planera Pulse: AI-intelligentielaag en planningsagents voor bouwplanning</title>
 <link>https://www.planera.io/post/planera-pulse-ai-construction-scheduling-agents</link>
 <description>Planera introduceert Pulse, een AI-laag die zijn assistent, agents en MCP-connector baseert op de eigen CPM-planningsengine. Agents voor bouwbaarheid, planningsupdates en het opbouwen van een nieuwe masterplanning uit een eerder project zijn direct beschikbaar.
