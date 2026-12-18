@@ -5,7 +5,7 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Thu, 17 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
 <title>Woub: AI-assistent zet projectgesprekken om in verslag en voorgestelde taken</title>
 <link>https://www.bouwendnederland.nl/nieuws/financiele-ledenvoordelen-digitalisering/bellen-met-woub-al-je-projectafspraken-direct-vastgelegd</link>
@@ -15,6 +15,16 @@ Relevantie: Voor projectleiders en uitvoerders die veel bellen: vraag waar afspr
 <pubDate>Thu, 17 Dec 2026 08:30:00 +0000</pubDate>
 <category>use_case</category>
 <guid isPermaLink="false">uc-woub-gesprekken-naar-actiepunten-project-2026-12-17</guid>
+</item>
+<item>
+<title>Expense Agent in Business Central officieel wereldwijd GA, incl. mobiele apps en Copilot Cowork-roadmap</title>
+<link>https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent/</link>
+<description>Microsoft heeft op 16 december officieel de wereldwijde algemene beschikbaarheid (GA) van de Expense Agent in Dynamics 365 Business Central aangekondigd, inclusief de mobiele apps voor iPhone en Android met offline bonnen scannen, herkenning van meerdere en handgeschreven bonnen, reisaanvragen vooraf, Outlook-agendakoppeling voor deelnemers, beleid in natuurlijke taal en automatische creditcardreconciliatie. Medewerkers hebben geen Business Central-licentie nodig om declaraties in te dienen (verbruik via Copilot Credits, vanaf januari 2027 10 tot 30 credits per bon), en Microsoft werkt aan integratie in Microsoft 365 Copilot en Copilot Cowork.
+
+Relevantie: Direct inzetbaar voor bouw- en installatiebedrijven op 4PS Construct: buitendienstmedewerkers en uitvoerders kunnen nu offline via mobiel bonnen indienen zonder eigen BC-licentie, gekoppeld aan de financiële administratie en goedkeuringsworkflows.</description>
+<pubDate>Wed, 16 Dec 2026 08:30:00 +0000</pubDate>
+<category>product_release</category>
+<guid isPermaLink="false">radar-bc-expense-agent-ga-officieel-mobiele-apps</guid>
 </item>
 <item>
 <title>STA AI: gebrek en ruimte herkennen uit één foto bij inspectie en oplevering</title>
