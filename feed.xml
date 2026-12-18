@@ -7,6 +7,16 @@
 <language>nl-nl</language>
 <lastBuildDate>Fri, 18 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Business Central Expense Agent (GA): mobiel en offline bonnen declareren zonder BC-licentie</title>
+<link>https://msdynamicsworld.com/story/expense-agent-dynamics-365-business-central-reaches-ga-new-pricing</link>
+<description>Probleem: losse bonnetjes van medewerkers onderweg, handmatige beleidscontrole, btw-herkenning en creditcardaflettering kosten veel administratietijd, terwijl buitendienstmedewerkers vaak geen eigen ERP-licentie hebben. Oplossing: de Expense Agent in Dynamics 365 Business Central is nu algemeen beschikbaar (GA) met mobiele en webapps (ook offline bonnen fotograferen, meerdere bonnen op één foto en handgeschreven gegevens lezen), koppeling met de Outlook-agenda (deelnemers toevoegen aan een dinerdeclaratie), beleidsregels in gewone taal met bronvermelding bij afwijzing, automatische creditcardaflettering en herkenning van terugvorderbare btw; indieners hebben geen BC-licentie nodig (afrekening via Copilot Credits, vanaf januari 2027 10 tot 30 credits per bon). Resultaat: het gaat om een algemene beschikbaarstelling (GA); de bron noemt geen klantcijfers.
+
+Relevantie: Voor bouw- en installatiebedrijven met uitvoerders, monteurs of projectleiders zonder BC-/4PS-licentie: vraag hoeveel tijd de financiële administratie nu kwijt is aan losse bonnen en creditcardafschriften, en of declareren zonder extra ERP-licentie een laagdrempelige eerste AI-agent in BC is.</description>
+<pubDate>Thu, 17 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-bc-expense-agent-ga-declaraties-buitendienst-2026-12-17</guid>
+</item>
+<item>
 <title>Woub: AI-assistent zet projectgesprekken om in verslag en voorgestelde taken</title>
 <link>https://www.bouwendnederland.nl/nieuws/financiele-ledenvoordelen-digitalisering/bellen-met-woub-al-je-projectafspraken-direct-vastgelegd</link>
 <description>Probleem: afspraken uit snelle belletjes met collega's, onderaannemers of opdrachtgevers gaan verloren of worden niet vastgelegd. Oplossing: in de bouwsamenwerkingsapp Woub start je een (video)gesprek vanuit de projectchat; AI-assistent Wouby maakt na afloop automatisch een verslag, herkent actiepunten en zet die klaar als voorgestelde taken, gekoppeld aan het juiste project. Resultaat: de bron noemt geen cijfers, alleen minder miscommunicatie en geen handmatige notulen.
@@ -15,6 +25,36 @@ Relevantie: Voor projectleiders en uitvoerders die veel bellen: vraag waar afspr
 <pubDate>Thu, 17 Dec 2026 08:30:00 +0000</pubDate>
 <category>use_case</category>
 <guid isPermaLink="false">uc-woub-gesprekken-naar-actiepunten-project-2026-12-17</guid>
+</item>
+<item>
+<title>Raken MCP-server: bouwplaatsdata (dagrapporten, urenstaten, checklists) koppelen aan eigen AI-agents</title>
+<link>https://www.prnewswire.com/news-releases/raken-delivers-ai-driven-intelligence-based-on-industry-leading-field-data-302969850.html</link>
+<description>Probleem: dagrapporten, urenstaten en checklists worden wel op de bouwplaats vastgelegd, maar het samenvatten van voortgang, valideren van urenstaten en opsporen van veiligheids- of kwaliteitstrends kost op kantoor veel handwerk. Oplossing: bouwplatform Raken lanceerde een MCP-server waarmee aannemers hun velddata koppelen aan AI-agents zoals Microsoft Copilot, Claude en ChatGPT; klanten zetten dit volgens Raken in om voortgangsupdates samen te vatten, audits te doen op terugkerende veiligheids- en kwaliteitsissues, urenstaten te controleren op ontbrekende gegevens en projecten aan te maken of te bemensen met menselijke controle. Resultaat: volgens Raken bespaart dit handwerk en verhoogt het de efficiëntie; de bron noemt geen concrete klantcijfers.
+
+Relevantie: Voor aannemers met 4PS Construct of Business Central die veldregistratie en backoffice beter willen verbinden: vraag welk terugkerend controlewerk op kantoor (zoals urenvalidatie of weekrapportages) ze direct zouden willen uitvragen via de BC MCP-server en Copilot Studio.</description>
+<pubDate>Wed, 16 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-raken-mcp-bouwplaatsdata-ai-agents-2026-12-16</guid>
+</item>
+<item>
+<title>Procore AI: herbruikbare Skills, geplande Automations en Evaluations voor AI-agents in de bouw</title>
+<link>https://hetnationaalbimplatform.nl/procore-bundelt-beheer-en-testen-van-ai-agents-in-procore-ai/</link>
+<description>Probleem: bouwbedrijven die meerdere AI-agents inzetten op projectdocumenten moesten werkwijzen dubbel vastleggen, beheer deels in een aparte app (Datagrid) uitvoeren en wilden de betrouwbaarheid en kosten van agents vooraf kunnen bewaken. Oplossing: Procore bundelt dit nu in Procore AI (met Magpie 3.0) via AI Studio en Control Tower: gebruikers leggen met Skills een werkwijze één keer vast voor meerdere agents, zetten met Automations terugkerend werk klaar (zoals een wekelijks overzicht van openstaande RFI's), testen agents met Evaluations op vragen waarvan het juiste antwoord al bekend is en bewaken creditverbruik en budgetten in Control Tower. Resultaat: het gaat om een productupdate; de bron noemt geen klantcijfers.
+
+Relevantie: Voor middelgrote en grote bouwers op BC/4PS die twijfelen over de betrouwbaarheid en beheersbaarheid van AI-agents: vraag welke terugkerende projectcontroles (zoals openstaande vragen of meerwerk) ze met een vaste testset willen valideren, en laat zien hoe dat ook in Copilot Studio en de BC Agent Designer op te zetten is.</description>
+<pubDate>Wed, 16 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-procore-ai-skills-automations-evaluations-2026-12-16</guid>
+</item>
+<item>
+<title>Cintoo MCP-connector en AI Studio: in gewone taal vragen stellen aan 3D-laserscans en BIM-modellen</title>
+<link>https://hetnationaalbimplatform.nl/cintoo-koppelt-ai-assistenten-aan-3d-scandata/</link>
+<description>Probleem: bouworganisaties en eigenaren van industriële installaties hebben 3D-laserscans, 360-gradenbeelden en BIM-/CAD-modellen, maar AI-assistenten konden die data niet inzien waardoor medewerkers scans handmatig moesten openen en doorzoeken. Oplossing: Cintoo introduceerde een MCP-connector (o.a. voor Copilot en Claude) waarmee gebruikers in gewone taal vragen stellen over assets, scans en issues en kwaliteitscontroles of scan-to-BIM automatiseren; met AI Studio bouwen ze via een codeeragent eigen deelbare apps (zoals kwaliteitscontroles en BCF-issue-exports) die na het bouwen geen tokens meer verbruiken. Resultaat: het gaat om een productintroductie; de bron noemt geen klantcijfers.
+
+Relevantie: Voor utiliteitsbouwers, renovatiepartijen en installateurs op 4PS/BC die met BIM of 3D-scans werken: vraag hoe bevindingen uit scans nu in hun project- of serviceadministratie belanden, en verken hoe MCP-koppelingen op zowel BIM- als ERP-data dat gat kunnen dichten.</description>
+<pubDate>Wed, 16 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-cintoo-mcp-3d-scans-bim-ai-studio-2026-12-16</guid>
 </item>
 <item>
 <title>Expense Agent in Business Central officieel wereldwijd GA, incl. mobiele apps en Copilot Cowork-roadmap</title>
