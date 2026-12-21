@@ -7,6 +7,36 @@
 <language>nl-nl</language>
 <lastBuildDate>Mon, 21 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Sealy &amp; Smith Foundation: complexe grond-, haven- en erfpachtcontracten automatiseren in Business Central met Binary Stream PLM</title>
+<link>https://binarystream.com/sealy-smith-bills-complex-leases-with-plm/</link>
+<description>Probleem: Sealy &amp; Smith beheerde over vier (feitelijk vijf) entiteiten ruim 100 grond-, vastgoed- en havencontracten (soms 20 tot 50 regels per contract) en 500 tot 600 zakelijke rechten op een verouderde, sterk aangepaste Dynamics GP-omgeving; einddata en indexaties stonden buiten het systeem, 20–25% van de grondpachten werd maandelijks handmatig gefactureerd, honderden rechten werden niet gevolgd en meerjarige vooruitbetalingen vereisten jaarlijkse handmatige correcties door de accountant. Oplossing: samen met partner Dynamics Southwest Inc. (DSWI) migreerde de organisatie naar Microsoft Dynamics 365 Business Central (één rekeningschema met dimensies en BC-projecten voor subsidieverplichtingen) aangevuld met Binary Stream Property &amp; Lease Management (PLM) voor automatische indexaties (vaste percentages, CPI-U en tarieftabellen), automatische meerjarige periodisering tot 10 jaar en centrale vastlegging van contractdata en documenten. Resultaat: bij het inlezen van een havencontract kwam jarenlange onderfacturatie aan het licht die alsnog door de huurder is betaald, handmatige maandfacturatie is verdwenen, aflopende contracten en rechten worden proactief gesignaleerd en meerjarige omzetverdeling verloopt automatisch zonder jaarlijkse accountantscorrecties.
+
+Relevantie: Voor vastgoed-, beheer-, GWW- of bouwbedrijven op Business Central of 4PS met grondposities, opstalrechten of verhuurcontracten: vraag hoe zij huurindexaties (zoals CPI), einddata en meerjarige vooruitfacturatie nu bewaken, en of er mogelijk gemiste indexaties of handmatig Excel-werk in hun portefeuille zitten.</description>
+<pubDate>Fri, 18 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-sealy-smith-bc-binary-stream-plm-2026-12-18</guid>
+</item>
+<item>
+<title>Ferrovial: Claude AI inzetten voor complexe engineering, hoeveelheden uittrekken en 2D-naar-3D BIM</title>
+<link>https://digitalconstructionplus.com/how-ferrovial-is-using-claude-ai-in-design/</link>
+<description>Probleem: infrabouwer Ferrovial heeft een grote werkvoorraad en kan ondanks intensieve werving niet snel genoeg voldoende ervaren ontwerpingenieurs aannemen en opleiden, terwijl tijdrovend werk zoals hoeveelheden uittrekken uit tekeningen (material take-off) en meerdere coördinatierondes de doorlooptijd onder druk zetten. Oplossing: Ferrovial gaf ervaren ontwerpingenieurs licenties voor Claude (Claude Fable 5) om complexe berekeningen te ondersteunen, technische tekeningen te interpreteren, hoeveelheden voor materiaalramingen uit tekeningen te halen (met menselijke controle en bijsturing bij fouten) en gestempelde 2D-tekeningen met minimale handmatige inspanning om te zetten in 3D BIM-modellen. Resultaat: volgens CTO Ángel Sánchez Bartolomé is de nauwkeurigheid bij het uittrekken van hoeveelheden merkbaar verbeterd (al controleert het team de meeste aantallen nog) en maakt sneller werken meer ontwerpiteraties mogelijk binnen krappe planningen; de bron noemt geen concrete tijd- of kostenpercentages.
+
+Relevantie: Voor middelgrote en grote bouw- en infrabedrijven met capaciteitskrapte bij calculatie en werkvoorbereiding: vraag waar tekeninganalyse en uittrekstaten nu vertragen voordat een begroting in 4PS Construct of Business Central staat, en verken een afgebakende pilot met AI-ondersteunde take-off en menselijke eindcontrole.</description>
+<pubDate>Fri, 18 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-ferrovial-claude-tekeningen-takeoff-bim-2026-12-18</guid>
+</item>
+<item>
+<title>AI Champion (Tampere University &amp; installatiepartners): AI-agents voor BIM-uittrekstaten (84–92% match) en slimme ventilatiesturing</title>
+<link>https://www.tuni.fi/en/tau/news-and-events/ai-champions-first-year-delivers-promising-results-and-new-ai-agents</link>
+<description>Probleem: in de installatietechniek en bouw blijft projectdata versnipperd over partijen en systemen, waardoor het handmatig uittrekken van hoeveelheden uit grote BIM-modellen en het energiezuinig aansturen van gebouwinstallaties veel specialistische tijd kosten. Oplossing: in het Finse AI Champion-project (Tampere University met bouw- en installatiebedrijven zoals Granlund, Fira, Koja, KONE en Nimlas) zijn in het eerste jaar circa 50 AI-agents en 12 use cases ontwikkeld en samengebracht in een gedeelde agent-bibliotheek, waaronder een AI-agent die installatiecomponenten in een BIM-model herkent om uittrekstaten op te stellen en een AI-systeem met Koja voor slimme sturing van ventilatieventilatoren. Resultaat: in een pilot op een gebouw met meer dan 23.000 installatiecomponenten leverde de AI-uittrekstaat aanzienlijke tijdwinst op en behaalde bij ventilatiesystemen een overeenkomst van 84–92% met de uittrekstaat van een expert; de slimme ventilatiesturing werd acht dagen in een echte gebouwomgeving getest met een geschatte daling van het elektriciteitsverbruik van de ventilatoren van circa 12% op basis van een rekenkundige vergelijking.
+
+Relevantie: Voor installatiebedrijven en utiliteitsbouwers op 4PS Construct of Business Central die met BIM en service/beheer werken: vraag hoeveel uur calculatoren nu kwijt zijn aan uittrekstaten uit grote BIM-modellen, en bespreek hoe een AI-voorzet met menselijke controle kan aansluiten op hun artikel- en calculatiestructuur in ERP.</description>
+<pubDate>Fri, 18 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-ai-champion-installatietechniek-bim-takeoff-ventilatie-2026-12-18</guid>
+</item>
+<item>
 <title>BCApps #15389 (BC30): Expense Agent verbetert beheer en validatie van zakelijke creditcards</title>
 <link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
 <description>In de main-branch van BCApps (BC30) is een uitbreiding doorgevoerd voor het opzetten en beheren van zakelijke creditcards in de Expense Agent (13 objecten). De wijziging voegt navigatiesnelkoppelingen, een betere kaart-ID-weergave, automatische nummering en strengere geldigheidsdatumcontrole toe zodat ongeldige kaarten worden uitgesloten bij het verwerken van declaraties.
@@ -25,6 +55,16 @@ Relevantie: Laat zien hoe BC-partners bovenop standaard Business Central eigen f
 <pubDate>Fri, 18 Dec 2026 08:30:00 +0000</pubDate>
 <category>partners</category>
 <guid isPermaLink="false">radar-arggo-dynamics-intelligence-unit-bc-agents-2026-12-18</guid>
+</item>
+<item>
+<title>Esri ArcGIS MCP-server (GA): GWW- en infrabouwers laten AI-assistenten direct kaart- en leidingdata bevragen</title>
+<link>https://constructionaibrief.com/posts/2026-12-20-esri-arcgis-mcp-ga-ai-agents-query-gis-maps-same-permissions-construction-gc-ops-audit-sharing-before-enabling</link>
+<description>Probleem: bij civiele aannemers, nutsaannemers en grondverzetbedrijven zit actuele kaart-, perceel- en leidinginformatie in ArcGIS Enterprise, maar projectleiders en uitvoerders moeten daarvoor nu steeds een GIS-specialist inschakelen of zelf ArcGIS Pro openen. Oplossing: Esri stelde MCP-ondersteuning algemeen beschikbaar (GA) voor ArcGIS Enterprise (versie 11.1–12.2, voorlopig alleen-lezen) en ArcGIS Location Platform, zodat externe AI-assistenten zoals Microsoft Copilot Studio, Claude en ChatGPT direct kaartlagen kunnen doorzoeken, attributen opvragen, kaarten maken en geoprocessing of routes/geocodering kunnen aanroepen. Belangrijke randvoorwaarde uit de bron: de toegang staat in Enterprise 12.2 standaard uit en volgt de bestaande gebruikersrechten, waardoor bedrijven eerst hun deelrechten moeten opschonen en antwoorden moeten blijven verifiëren (geen vervanging voor officiële graafmeldingen of revisietekeningen). Resultaat: het gaat om een algemene productbeschikbaarheid zonder klantcijfers; de bron noemt concrete eerste toepassingen bij voorbereiding (overlap met water- of overstromingszones), kabel- en leidingbeheer, veldvragen en rit-/routeplanning.
+
+Relevantie: Voor GWW-, infra- en nutsaannemers op 4PS Construct of Business Central die ook ArcGIS gebruiken: vraag welke kaart- of leidingvragen nu blijven hangen bij één GIS-specialist, en bespreek hoe je via MCP (op zowel ArcGIS als BC) een Copilot Studio-agent kunt voeden met vooraf opgeschoonde gebruikersrechten.</description>
+<pubDate>Thu, 17 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-esri-arcgis-mcp-ga-infra-kaartdata-2026-12-17</guid>
 </item>
 <item>
 <title>Business Central Expense Agent (GA): mobiel en offline bonnen declareren zonder BC-licentie</title>
