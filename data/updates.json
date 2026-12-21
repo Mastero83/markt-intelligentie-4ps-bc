@@ -7027,5 +7027,60 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-arggo-dynamics-intelligence-unit-bc-agents-2026-12-18",
+    "datum": "2026-12-18",
+    "gemeld_op": "2026-12-21",
+    "onderwerp": "Arggo Dynamics Intelligence Unit: zes financiële AI-agents voor Business Central (startend met Match)",
+    "samenvatting": "BC-partner Arggo presenteert de Arggo Dynamics Intelligence Unit, een reeks van zes gespecialiseerde AI-agents voor Dynamics 365 Business Central rond betalingsmatching, saldocontroles, audit, periodeafsluiting, factuurverwerking en voorraadbewaking. De eerste uitgelichte agent, Match, stelt koppelingen voor tussen inkomende betalingen, facturen en creditnota's (inclusief deelbetalingen, valutaverschillen en debiteur/crediteur-verrekeningen) met betrouwbaarheidsscores en uitleg, terwijl de gebruiker het boeken goedkeurt.",
+    "relevantie": "Laat zien hoe BC-partners bovenop standaard Business Central eigen financiële AI-agents bouwen met menselijke goedkeuring, relevant als inspiratie en benchmark voor AI-ondersteuning in de financiële en projectadministratie rond 4PS/BC.",
+    "categorie": "partners",
+    "tags": [
+      "business-central",
+      "ai-agents",
+      "partners",
+      "financieel",
+      "betalingsmatching",
+      "arggo"
+    ],
+    "bronnen": [
+      {
+        "titel": "ARGGO op LinkedIn: Arggo Dynamics Intelligence Unit (6 AI-agents voor Business Central)",
+        "url": "https://ro.linkedin.com/posts/arggo-consulting_arggoai-ai-agents-activity-7538563684441288705-9d85"
+      },
+      {
+        "titel": "ARGGO op LinkedIn: Match AI-agent voor betalingsmatching in Business Central",
+        "url": "https://ro.linkedin.com/posts/arggo-consulting_arggoai-ai-agents-activity-7538900463962849280-Mohm"
+      },
+      {
+        "titel": "ARGGO op X: Meet Match, the Applications AI Agent for Business Central (18 dec 2026)",
+        "url": "https://x.com/i/status/2133917961651962118"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bcapps-15389-expense-agent-corporate-card-bc30-2026-12-18",
+    "datum": "2026-12-18",
+    "gemeld_op": "2026-12-21",
+    "onderwerp": "BCApps #15389 (BC30): Expense Agent verbetert beheer en validatie van zakelijke creditcards",
+    "samenvatting": "In de main-branch van BCApps (BC30) is een uitbreiding doorgevoerd voor het opzetten en beheren van zakelijke creditcards in de Expense Agent (13 objecten). De wijziging voegt navigatiesnelkoppelingen, een betere kaart-ID-weergave, automatische nummering en strengere geldigheidsdatumcontrole toe zodat ongeldige kaarten worden uitgesloten bij het verwerken van declaraties.",
+    "relevantie": "Voor bouw- en installatiebedrijven op 4PS/BC met veel uitvoerders en monteurs met zakelijke tank- en bouwmarktpassen maakt dit het kaartbeheer en de automatische bonnenkoppeling in de Expense Agent betrouwbaarder.",
+    "categorie": "ai_features",
+    "tags": [
+      "microsoft",
+      "business-central",
+      "bc30",
+      "expense-agent",
+      "creditcards"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory: Code changes — BCApps #15389 [Expense Agent] Fix corporate card navigation, creation, and validity (18 dec 2026)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]

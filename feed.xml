@@ -5,7 +5,27 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Fri, 18 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>BCApps #15389 (BC30): Expense Agent verbetert beheer en validatie van zakelijke creditcards</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>In de main-branch van BCApps (BC30) is een uitbreiding doorgevoerd voor het opzetten en beheren van zakelijke creditcards in de Expense Agent (13 objecten). De wijziging voegt navigatiesnelkoppelingen, een betere kaart-ID-weergave, automatische nummering en strengere geldigheidsdatumcontrole toe zodat ongeldige kaarten worden uitgesloten bij het verwerken van declaraties.
+
+Relevantie: Voor bouw- en installatiebedrijven op 4PS/BC met veel uitvoerders en monteurs met zakelijke tank- en bouwmarktpassen maakt dit het kaartbeheer en de automatische bonnenkoppeling in de Expense Agent betrouwbaarder.</description>
+<pubDate>Fri, 18 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bcapps-15389-expense-agent-corporate-card-bc30-2026-12-18</guid>
+</item>
+<item>
+<title>Arggo Dynamics Intelligence Unit: zes financiële AI-agents voor Business Central (startend met Match)</title>
+<link>https://ro.linkedin.com/posts/arggo-consulting_arggoai-ai-agents-activity-7538563684441288705-9d85</link>
+<description>BC-partner Arggo presenteert de Arggo Dynamics Intelligence Unit, een reeks van zes gespecialiseerde AI-agents voor Dynamics 365 Business Central rond betalingsmatching, saldocontroles, audit, periodeafsluiting, factuurverwerking en voorraadbewaking. De eerste uitgelichte agent, Match, stelt koppelingen voor tussen inkomende betalingen, facturen en creditnota's (inclusief deelbetalingen, valutaverschillen en debiteur/crediteur-verrekeningen) met betrouwbaarheidsscores en uitleg, terwijl de gebruiker het boeken goedkeurt.
+
+Relevantie: Laat zien hoe BC-partners bovenop standaard Business Central eigen financiële AI-agents bouwen met menselijke goedkeuring, relevant als inspiratie en benchmark voor AI-ondersteuning in de financiële en projectadministratie rond 4PS/BC.</description>
+<pubDate>Fri, 18 Dec 2026 08:30:00 +0000</pubDate>
+<category>partners</category>
+<guid isPermaLink="false">radar-arggo-dynamics-intelligence-unit-bc-agents-2026-12-18</guid>
+</item>
 <item>
 <title>Business Central Expense Agent (GA): mobiel en offline bonnen declareren zonder BC-licentie</title>
 <link>https://msdynamicsworld.com/story/expense-agent-dynamics-365-business-central-reaches-ga-new-pricing</link>
