@@ -5,7 +5,47 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Mon, 21 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>Skills over MCP (SEP-2640): bedrijfsregels meeleveren aan BC AI-agents</title>
+<link>https://demiliani.com/2026/12/21/skills-over-mcp-shipping-agent-know-how-with-your-tools/</link>
+<description>Microsoft MVP Stefano Demiliani beschrijft de nieuwe MCP-specificatie SEP-2640 (Skills over MCP), waarmee MCP-servers naast tools ook herbruikbare Agent Skills (SKILL.md-instructies) kunnen aanbieden via skills/list en skills/get. Hij werkt dit uit voor Business Central, zodat een agent naast ERP-tools ook bedrijfsspecifieke werkwijzen en controleregels meekrijgt.
+
+Relevantie: Relevant voor BC- en 4PS-klanten en partners die MCP-koppelingen bouwen: naast datatoegang kunnen voortaan ook vaste proces- en controleregels centraal via de MCP-server worden gedistribueerd.</description>
+<pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-demiliani-skills-over-mcp-sep2640-bc</guid>
+</item>
+<item>
+<title>Constrafor (AI-native bouw-ERP) sluit tot $100 mln kredietfaciliteit voor Early Pay</title>
+<link>https://www.constrafor.com/the-build-up/constrafor-closes-a-credit-facility-of-up-to-100-million-to-expand-early-pay</link>
+<description>Constrafor, een Amerikaans AI-native bouw-ERP met geïntegreerde betalingen voor onderaannemers, heeft een kredietfaciliteit met Revere Capital afgesloten (initieel $25 mln, uitbreidbaar tot $100 mln) om zijn Early Pay Program uit te breiden. Volgens Constrafor maakt risicobeoordeling op basis van het AI-native ERP-platform snelle uitbetaling van goedgekeurde facturen tegen lagere kosten mogelijk.
+
+Relevantie: Toont hoe nieuwe AI-native bouw-ERP-spelers AI-data inzetten om geïntegreerde financiering en factuurversnelling voor onderaannemers direct in het ERP-platform te verankeren.</description>
+<pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
+<category>concurrentie</category>
+<guid isPermaLink="false">radar-constrafor-100m-credit-facility-ai-erp</guid>
+</item>
+<item>
+<title>BC30: tenant-brede AI Consumption-overzichtspagina (incl. MCP en agents)</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>Microsoft heeft voor Business Central 30 (BCApps #15472) een nieuwe overzichtspagina voor AI-verbruik gemerged. De pagina toont al het AI-verbruik op tenantniveau op één plek, inclusief MCP-requests en agentverbruik, met filters op bedrijf, maand en resourcetype.
+
+Relevantie: Sluit direct aan op de gebruiksafhankelijke Copilot Credit-afrekening vanaf januari 2027 en geeft BC- en 4PS-beheerders centraal zicht op AI- en MCP-verbruik per administratie.</description>
+<pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
+<category>product_release</category>
+<guid isPermaLink="false">radar-bc30-tenant-ai-consumption-page-15472</guid>
+</item>
+<item>
+<title>BC30: Sales Order Agent pauzeert automatisch in inactieve bedrijven</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>In Business Central 30 (BCApps #13055) controleert een dagelijkse check of een bedrijf onbeheerd is: als er 14 dagen geen gebruiker is ingelogd (of bij actieve e-mailmonitoring 14 dagen geen setup is opgeslagen noch artikelbeschikbaarheid is gecontroleerd), wordt de Sales Order Agent automatisch gedeactiveerd en worden geplande taken verwijderd met een melding op de setup-pagina.
+
+Relevantie: Voorkomt onnodig Copilot Credit-verbruik door doorlopende AI-agents in test-, demo- of inactieve administraties binnen BC- en 4PS-tenants.</description>
+<pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bc30-soa-auto-pause-unattended-13055</guid>
+</item>
 <item>
 <title>Sealy &amp; Smith Foundation: complexe grond-, haven- en erfpachtcontracten automatiseren in Business Central met Binary Stream PLM</title>
 <link>https://binarystream.com/sealy-smith-bills-complex-leases-with-plm/</link>

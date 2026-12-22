@@ -7183,5 +7183,100 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-bc30-tenant-ai-consumption-page-15472",
+    "datum": "2026-12-21",
+    "gemeld_op": "2026-12-22",
+    "onderwerp": "BC30: tenant-brede AI Consumption-overzichtspagina (incl. MCP en agents)",
+    "samenvatting": "Microsoft heeft voor Business Central 30 (BCApps #15472) een nieuwe overzichtspagina voor AI-verbruik gemerged. De pagina toont al het AI-verbruik op tenantniveau op één plek, inclusief MCP-requests en agentverbruik, met filters op bedrijf, maand en resourcetype.",
+    "relevantie": "Sluit direct aan op de gebruiksafhankelijke Copilot Credit-afrekening vanaf januari 2027 en geeft BC- en 4PS-beheerders centraal zicht op AI- en MCP-verbruik per administratie.",
+    "categorie": "product_release",
+    "tags": [
+      "microsoft",
+      "business-central",
+      "bc30",
+      "ai-consumption",
+      "mcp",
+      "agents",
+      "copilot-credits"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory (waldo): BCApps #15472 Add AI consumption overview page for all tenant AI consumption",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bc30-soa-auto-pause-unattended-13055",
+    "datum": "2026-12-21",
+    "gemeld_op": "2026-12-22",
+    "onderwerp": "BC30: Sales Order Agent pauzeert automatisch in inactieve bedrijven",
+    "samenvatting": "In Business Central 30 (BCApps #13055) controleert een dagelijkse check of een bedrijf onbeheerd is: als er 14 dagen geen gebruiker is ingelogd (of bij actieve e-mailmonitoring 14 dagen geen setup is opgeslagen noch artikelbeschikbaarheid is gecontroleerd), wordt de Sales Order Agent automatisch gedeactiveerd en worden geplande taken verwijderd met een melding op de setup-pagina.",
+    "relevantie": "Voorkomt onnodig Copilot Credit-verbruik door doorlopende AI-agents in test-, demo- of inactieve administraties binnen BC- en 4PS-tenants.",
+    "categorie": "ai_features",
+    "tags": [
+      "microsoft",
+      "business-central",
+      "bc30",
+      "sales-order-agent",
+      "ai-agents",
+      "kostenbeheer"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory (waldo): BCApps #13055 Pause the Sales Order Agent automatically in unattended companies",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-demiliani-skills-over-mcp-sep2640-bc",
+    "datum": "2026-12-21",
+    "gemeld_op": "2026-12-22",
+    "onderwerp": "Skills over MCP (SEP-2640): bedrijfsregels meeleveren aan BC AI-agents",
+    "samenvatting": "Microsoft MVP Stefano Demiliani beschrijft de nieuwe MCP-specificatie SEP-2640 (Skills over MCP), waarmee MCP-servers naast tools ook herbruikbare Agent Skills (SKILL.md-instructies) kunnen aanbieden via skills/list en skills/get. Hij werkt dit uit voor Business Central, zodat een agent naast ERP-tools ook bedrijfsspecifieke werkwijzen en controleregels meekrijgt.",
+    "relevantie": "Relevant voor BC- en 4PS-klanten en partners die MCP-koppelingen bouwen: naast datatoegang kunnen voortaan ook vaste proces- en controleregels centraal via de MCP-server worden gedistribueerd.",
+    "categorie": "ai_features",
+    "tags": [
+      "mcp",
+      "agent-skills",
+      "sep-2640",
+      "business-central",
+      "ai-agents"
+    ],
+    "bronnen": [
+      {
+        "titel": "Stefano Demiliani: Skills over MCP: shipping agent know-how with your tools",
+        "url": "https://demiliani.com/2026/12/21/skills-over-mcp-shipping-agent-know-how-with-your-tools/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-constrafor-100m-credit-facility-ai-erp",
+    "datum": "2026-12-21",
+    "gemeld_op": "2026-12-22",
+    "onderwerp": "Constrafor (AI-native bouw-ERP) sluit tot $100 mln kredietfaciliteit voor Early Pay",
+    "samenvatting": "Constrafor, een Amerikaans AI-native bouw-ERP met geïntegreerde betalingen voor onderaannemers, heeft een kredietfaciliteit met Revere Capital afgesloten (initieel $25 mln, uitbreidbaar tot $100 mln) om zijn Early Pay Program uit te breiden. Volgens Constrafor maakt risicobeoordeling op basis van het AI-native ERP-platform snelle uitbetaling van goedgekeurde facturen tegen lagere kosten mogelijk.",
+    "relevantie": "Toont hoe nieuwe AI-native bouw-ERP-spelers AI-data inzetten om geïntegreerde financiering en factuurversnelling voor onderaannemers direct in het ERP-platform te verankeren.",
+    "categorie": "concurrentie",
+    "tags": [
+      "constrafor",
+      "bouw-erp",
+      "ai-native",
+      "fintech",
+      "onderaannemers"
+    ],
+    "bronnen": [
+      {
+        "titel": "Constrafor: Constrafor Closes Senior Secured Credit Facility of Up to $100 Million with Revere Capital",
+        "url": "https://www.constrafor.com/the-build-up/constrafor-closes-a-credit-facility-of-up-to-100-million-to-expand-early-pay"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]
