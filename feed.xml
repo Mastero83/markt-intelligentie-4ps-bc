@@ -7,6 +7,36 @@
 <language>nl-nl</language>
 <lastBuildDate>Tue, 22 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Kwadraat Bouw (NL): van losse systemen en Excel naar één bouw-ERP met kopersportaal en certificaten-workflow</title>
+<link>https://irixs.nl/kennisbank/klantcase-kwadraat-bouw</link>
+<description>Probleem: aannemer Kwadraat Bouw (regio Leerdam, bijna 50 vakmensen) werkte met losse systemen voor HR, boekhouding, calculatie en projectbewaking en hield Keurhout-certificeringen en leveranciersbeoordelingen bij in één grote Excel; daarnaast konden onderaannemers contracten niet zonder inlog of 06-nummer digitaal ondertekenen. Oplossing: samen met partner Irixs stapte het bedrijf over op één centraal ERP-platform (AFAS, concurrent van BC/4PS), startend met een digitaal kopersportaal (OutSite) voor meerwerk, documenten en keuzelijsten, gevolgd door HRM, financieel en mobiele toegang op de bouwplaats (Pocket app). Keurhout-certificeringen en leveranciersbeoordelingen zijn omgezet in een workflow met automatische verloopmeldingen, en via Documizers (DocuFlow) werd laagdrempelig digitaal ondertekenen voor onderaannemers toegevoegd. Resultaat: inkoopfacturen worden sneller geboekt, de administratieve druk nam af en een audit was binnen 30 minuten afgerond doordat alle gegevens direct op het scherm stonden.
+
+Relevantie: Voor mkb-aannemers (30–100 medewerkers) die nog werken met losse pakketten en Excel voor certificaten, kopersbegeleiding of onderaannemerscontracten: vraag waar bij hen de audit- of certificeringsadministratie (zoals Keurhout, VCA of Wkb) en het digitaal tekenen met onderaannemers nu nog buiten 4PS Construct of Business Central om gaan.</description>
+<pubDate>Tue, 22 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-kwadraat-bouw-afas-kopersportaal-workflows-2026-12-22</guid>
+</item>
+<item>
+<title>Rudolf Fritz GmbH (Monco): AI telt 71.073 installatie-elementen en meet 85 km kabelgoten uit PDF-tekeningen</title>
+<link>https://www.openpr.com/news/4721612/ai-powered-quantity-takeoffs-monco-automates-building</link>
+<description>Probleem: bij het voorbereiden van aanbestedingen in de gebouwgebonden installatietechniek (elektro, HVAC en sanitair) kost het handmatig tellen van symbolen, opmeten van leiding- en kanaallengtes en vergelijken met het bestek (BoQ) op technische bouwtekeningen veel tijd. Oplossing: de AI-software van Monco analyseert zowel vector- als gescande PDF-tekeningen, herkent symbolen (zoals stopcontacten, schakelaars, verlichting, radiatoren en sanitair) en meet kabelgoten, leidingen en luchtkanalen op schaal. Calculatoren controleren en corrigeren de herkende elementen direct op de tekening, vergelijken ze met het bestek en exporteren de goedgekeurde data als Excel of GAEB XML naar bestaande calculatiesoftware. Resultaat: in een praktijkvoorbeeld met installatiebedrijf Rudolf Fritz GmbH zijn in vijf maanden tijd 18 projecten met 364 tekeningen verwerkt, waarbij 71.073 elementen zijn herkend en geteld en 85 kilometer aan kabelgoten is opgemeten; de bron noemt geen tijdsbesparingspercentage.
+
+Relevantie: Voor elektro-, W- en totaalinstallateurs op 4PS Construct of Business Central die veel aanbestedingen uit 2D-PDF-tekeningen calculeren: vraag hoeveel tijd calculatoren kwijt zijn aan handmatig tellen en meten wanneer er geen BIM-model is, en bespreek hoe een AI-uittrekstaat met Excel-export sneller de calculatie in 4PS of BC kan voeden.</description>
+<pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-monco-rudolf-fritz-ai-uittrekstaten-installatietekeningen-2026-12-21</guid>
+</item>
+<item>
+<title>Benetics AI MCP-koppeling: bouwplaatsdata (taken, tekeningen, foto's en regiewerk) direct in ChatGPT en Claude</title>
+<link>https://itbrief.news/story/benetics-ai-links-chatgpt-claude-to-jobsite-data</link>
+<description>Probleem: bouwplaatsregistraties (spraaknotities, foto's, gebreken, uren en materiaal) staan vaak los van AI-assistenten op kantoor; bij EJH Construction moest calculator en projectleider Wade Beason projectscopes handmatig kopiëren en plakken of als PDF exporteren om ze in ChatGPT te gebruiken. Oplossing: Benetics AI (gebruikt door ruim 5.000 bouwteams voor spraakgestuurde bouwplaatsdocumentatie) koppelde zijn app via het Model Context Protocol (MCP) aan ChatGPT en Claude, met behoud van bestaande gebruikersrechten en concept-goedkeuring voor elke wijziging. Projectleiders kunnen daarmee openstaande taken en foto's opvragen, gebrekenmails met foto's omzetten in concept-taken op de juiste tekeninglocatie, besteksregels omzetten in werkpakketten en regiewerk (uren, materiaal, foto's) bundelen voor facturatie in een ERP-systeem. Resultaat: het betreft een productlancering zonder harde tijdspercentages; gebruiker Wade Beason (EJH Construction) geeft aan dat directe toegang merkbaar sneller werkt dan alles zelf doorlopen en vanaf nul opbouwen, met behoud van handmatige eindcontrole.
+
+Relevantie: Voor aannemers en onderhoudsbedrijven op 4PS Construct of Business Central die spraak- of bouwplaatsapps naast hun ERP gebruiken: vraag hoeveel knip-en-plakwerk er nog zit tussen opnames buiten (meerwerk, regie, opleverpunten) en de facturatie of werkvoorbereiding in BC/4PS, en wijs op MCP met concept-goedkeuring als veilige koppellaag.</description>
+<pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-benetics-ai-mcp-bouwplaatsdata-chatgpt-claude-2026-12-21</guid>
+</item>
+<item>
 <title>Skills over MCP (SEP-2640): bedrijfsregels meeleveren aan BC AI-agents</title>
 <link>https://demiliani.com/2026/12/21/skills-over-mcp-shipping-agent-know-how-with-your-tools/</link>
 <description>Microsoft MVP Stefano Demiliani beschrijft de nieuwe MCP-specificatie SEP-2640 (Skills over MCP), waarmee MCP-servers naast tools ook herbruikbare Agent Skills (SKILL.md-instructies) kunnen aanbieden via skills/list en skills/get. Hij werkt dit uit voor Business Central, zodat een agent naast ERP-tools ook bedrijfsspecifieke werkwijzen en controleregels meekrijgt.
@@ -45,6 +75,26 @@ Relevantie: Voorkomt onnodig Copilot Credit-verbruik door doorlopende AI-agents 
 <pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
 <category>ai_features</category>
 <guid isPermaLink="false">radar-bc30-soa-auto-pause-unattended-13055</guid>
+</item>
+<item>
+<title>Workyard AI-agents: GPS-uren automatisch op project en kostenplaats boeken met menselijke goedkeuring</title>
+<link>https://blog.tradesmenup.com/p/workyard-launches-ai-agents-that-code-crew-hours-to-jobs-by-gps</link>
+<description>Probleem: bij aannemers kost het wekelijks controleren van urenstaten, rijtijd, pauzeregels en project- of kostenplaatscodering vóór de loonverwerking en nacalculatie veel kantoortijd, zowel bij kleinere aannemers als bij grotere bedrijven met tientallen lopende projecten. Oplossing: bouwsoftwareleverancier Workyard bracht drie AI-agents uit (Timekeeping Agent, Ask Workyard en Reporting Agent) die ploegen via GPS in- en uitklokken, uren inclusief rijtijd en bedrijfsregels voor pauzes automatisch aan het juiste project en de juiste kostenplaats toewijzen, afwijkingen vóór verloning signaleren en rapportages uit bestaande Excel- of PDF-templates vullen. Elke wijziging blijft staan tot een medewerker deze goedkeurt, waarna goedgekeurde uren zonder overtypen doorstromen naar loon-, boekhoud- en ERP-systemen. Resultaat: Workyard claimt dat klanten de wekelijkse loonvoorbereiding terugbrengen van ruim 12 uur naar minder dan 30 minuten; de bron merkt expliciet op dat dit Workyards eigen claim is zonder genoemde klantnamen of meetmethode.
+
+Relevantie: Voor bouw-, GWW- en installatiebedrijven op 4PS Construct of Business Central waar uitvoerders en administratie wekelijks uren en rijtijd nazoeken op projectcodes: vraag hoeveel uur er op vrijdag of maandag gaat zitten in het corrigeren van urenstaten vóór verloning en projectboeking, en verken geautomatiseerde urenvalidatie met een vaste goedkeuringsstap.</description>
+<pubDate>Sat, 19 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-workyard-ai-agents-gps-uren-projectcodering-2026-12-19</guid>
+</item>
+<item>
+<title>EFC Gases &amp; Advanced Materials: 10.000+ herbruikbare cilinders en verhuurfacturatie automatiseren in Business Central met COSMO Rental</title>
+<link>https://www.olofsimren.com/business-central-case-study-scaling-specialty-chemical-manufacturing-at-efc-gases-advanced-materials/</link>
+<description>Probleem: EFC Gases &amp; Advanced Materials groeide van circa 25 naar 120 medewerkers (bijna 60 ERP-gebruikers) op on-premises Dynamics NAV, waarbij ruim 10.000 individueel genummerde herbruikbare gascilinders los werden bijgehouden met veel handmatig Excel-werk voor verhuurberekeningen en -facturatie; daarnaast kostte het handmatig controleren en boeken van een productiejournaal circa 5 minuten per order bij zo'n 100 productieorders per week. Oplossing: samen met partner Naviona migreerde EFC naar Microsoft Dynamics 365 Business Central in de cloud met COSMO Rental (verhuurfacturatie, locatie-, keurings- en servicehistorie per cilinder), werkvloerscanners voor realtime productie- en voorraadboekingen, een koppeling met kwaliteitsmanagementsoftware voor lot-traceerbaarheid, en COSMO Advanced Manufacturing Pack, COSMO Quality Assurance en Jet Reports. Resultaat: het cilinder- en verhuurproces wordt nu door één persoon in Business Central beheerd in plaats van een heel team bij handmatig werk, het controleren en boeken van productiejournalen daalde van circa 5 minuten naar 30 seconden tot 1 minuut en de leverbetrouwbaarheid (on-time shipping) steeg naar meer dan 90%.
+
+Relevantie: Voor bouw-, GWW- en installatiebedrijven met eigen materieelverhuur, gekeurd gereedschap of retourmiddelen (zoals containers, steigers of gasflessen) die nog op NAV of losse Excel-lijsten zitten: vraag hoeveel tijd het nu kost om per klant of project bij te houden wat waar staat, wanneer een keuring verloopt en wat er doorbelast moet worden.</description>
+<pubDate>Fri, 18 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-efc-gases-bc-cosmo-rental-materieel-2026-12-18</guid>
 </item>
 <item>
 <title>Sealy &amp; Smith Foundation: complexe grond-, haven- en erfpachtcontracten automatiseren in Business Central met Binary Stream PLM</title>
