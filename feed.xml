@@ -5,7 +5,27 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Tue, 22 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>BC30: Payables Agent krijgt feedbackacties op inkoopdocumenten, V2-cues en review-instructies</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>In Business Central (BC30, BCApps #15321) tonen de pagina's voor inkoopfacturen en inkoopcreditnota's nu feedbackacties voor documenten die door de Payables Agent zijn aangemaakt, voor zowel V1- als V2-documenten. Daarnaast voegt de wijziging V2-cues en review-instructies toe, waarbij de zichtbaarheid van feedback wordt gestuurd door tenantinstellingen en de agentsessiestatus.
+
+Relevantie: Relevant voor financiële teams bij bouw- en installatiebedrijven op BC/4PS die grote aantallen leveranciers- en onderaannemersfacturen met de Payables Agent verwerken en agentvoorstellen direct in het document willen beoordelen.</description>
+<pubDate>Tue, 22 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bc30-payables-agent-review-parity-15321</guid>
+</item>
+<item>
+<title>BC30: Custom Agent en Sales Order Agent stappen over op standaard callback voor Business Skills</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>In Business Central (BC30, BCApps #15695) migreren de Custom Agent en Sales Order Agent van de experimentele BusinessIQ opt-in naar de standaard IAgentTaskExecution-callback om het activeren van business skills per agent aan te sturen.
+
+Relevantie: Geeft BC-partners en ISV's zoals 4PS een gestandaardiseerde manier om domeinspecifieke business skills per AI-agent (zoals bouw- of projectregels) in te schakelen zonder experimentele opt-ins.</description>
+<pubDate>Tue, 22 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bc30-agents-business-skills-callback-15695</guid>
+</item>
 <item>
 <title>Kwadraat Bouw (NL): van losse systemen en Excel naar één bouw-ERP met kopersportaal en certificaten-workflow</title>
 <link>https://irixs.nl/kennisbank/klantcase-kwadraat-bouw</link>
@@ -15,6 +35,16 @@ Relevantie: Voor mkb-aannemers (30–100 medewerkers) die nog werken met losse p
 <pubDate>Tue, 22 Dec 2026 08:30:00 +0000</pubDate>
 <category>use_case</category>
 <guid isPermaLink="false">uc-kwadraat-bouw-afas-kopersportaal-workflows-2026-12-22</guid>
+</item>
+<item>
+<title>BC30: Expense Agent krijgt tussenliggende goedkeurder (interim approver) in workflow</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>Microsoft werkt in Business Central (BC30, BCApps #15633) aan een tussenliggende goedkeurder (interim approver) in de goedkeuringsworkflow van de Expense Agent, met januari 2027 als richtdatum. De wijziging raakt het goedkeuringsbeheer, de capabilities-provider en de pagina's en instellingen voor onkostendeclaraties.
+
+Relevantie: Praktisch voor bouw- en installatiebedrijven met meertrapsgoedkeuring voor project- en buitendienstdeclaraties (zoals projectleider vóór financiële administratie) binnen de onlangs GA geworden Expense Agent.</description>
+<pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bc30-expense-agent-interim-approver-15633</guid>
 </item>
 <item>
 <title>Rudolf Fritz GmbH (Monco): AI telt 71.073 installatie-elementen en meet 85 km kabelgoten uit PDF-tekeningen</title>

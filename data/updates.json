@@ -7401,5 +7401,78 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-bc30-payables-agent-review-parity-15321",
+    "datum": "2026-12-22",
+    "gemeld_op": "2026-12-23",
+    "onderwerp": "BC30: Payables Agent krijgt feedbackacties op inkoopdocumenten, V2-cues en review-instructies",
+    "samenvatting": "In Business Central (BC30, BCApps #15321) tonen de pagina's voor inkoopfacturen en inkoopcreditnota's nu feedbackacties voor documenten die door de Payables Agent zijn aangemaakt, voor zowel V1- als V2-documenten. Daarnaast voegt de wijziging V2-cues en review-instructies toe, waarbij de zichtbaarheid van feedback wordt gestuurd door tenantinstellingen en de agentsessiestatus.",
+    "relevantie": "Relevant voor financiële teams bij bouw- en installatiebedrijven op BC/4PS die grote aantallen leveranciers- en onderaannemersfacturen met de Payables Agent verwerken en agentvoorstellen direct in het document willen beoordelen.",
+    "categorie": "ai_features",
+    "tags": [
+      "business-central",
+      "bc30",
+      "payables-agent",
+      "ai-agents",
+      "inkoopfacturen",
+      "microsoft"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory — BCApps #15321 (22 dec 2026)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bc30-agents-business-skills-callback-15695",
+    "datum": "2026-12-22",
+    "gemeld_op": "2026-12-23",
+    "onderwerp": "BC30: Custom Agent en Sales Order Agent stappen over op standaard callback voor Business Skills",
+    "samenvatting": "In Business Central (BC30, BCApps #15695) migreren de Custom Agent en Sales Order Agent van de experimentele BusinessIQ opt-in naar de standaard IAgentTaskExecution-callback om het activeren van business skills per agent aan te sturen.",
+    "relevantie": "Geeft BC-partners en ISV's zoals 4PS een gestandaardiseerde manier om domeinspecifieke business skills per AI-agent (zoals bouw- of projectregels) in te schakelen zonder experimentele opt-ins.",
+    "categorie": "ai_features",
+    "tags": [
+      "business-central",
+      "bc30",
+      "ai-agents",
+      "custom-agent",
+      "sales-order-agent",
+      "business-skills",
+      "microsoft"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory — BCApps #15695 (22 dec 2026)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-bc30-expense-agent-interim-approver-15633",
+    "datum": "2026-12-21",
+    "gemeld_op": "2026-12-23",
+    "onderwerp": "BC30: Expense Agent krijgt tussenliggende goedkeurder (interim approver) in workflow",
+    "samenvatting": "Microsoft werkt in Business Central (BC30, BCApps #15633) aan een tussenliggende goedkeurder (interim approver) in de goedkeuringsworkflow van de Expense Agent, met januari 2027 als richtdatum. De wijziging raakt het goedkeuringsbeheer, de capabilities-provider en de pagina's en instellingen voor onkostendeclaraties.",
+    "relevantie": "Praktisch voor bouw- en installatiebedrijven met meertrapsgoedkeuring voor project- en buitendienstdeclaraties (zoals projectleider vóór financiële administratie) binnen de onlangs GA geworden Expense Agent.",
+    "categorie": "ai_features",
+    "tags": [
+      "business-central",
+      "bc30",
+      "expense-agent",
+      "goedkeuringsworkflow",
+      "ai-agents",
+      "microsoft"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory — BCApps #15633 (21 dec 2026)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]
