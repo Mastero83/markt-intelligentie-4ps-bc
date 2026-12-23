@@ -7474,5 +7474,130 @@
       }
     ],
     "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "uc-bc-databasics-project-declaratiegoedkeuring-2026-12-22",
+    "datum": "2026-12-22",
+    "gemeld_op": "2026-12-23",
+    "onderwerp": "Business Central & DATABASICS: projectgebonden declaratiegoedkeuring scheiden van beleidsuitzonderingen",
+    "samenvatting": "Probleem: in standaard Business Central Expense Management keurt een fiatteur per medewerker het hele declaratieoverzicht goed of af (en met de Expense Agent is er één tussentijdse beoordelaar), waardoor projectorganisaties voor twee aparte vragen — hoort deze kost bij het klantproject en voldoet een afwijkende bon aan het bedrijfsbeleid — vaak uitwijken naar losse e-mails of Teams-berichten. Oplossing: door de goedkeuringsflow in Business Central uit te breiden (zoals met ISV-oplossing DATABASICS) wordt een declaratie automatisch gerouteerd naar de projectverantwoordelijke voor projecttoerekening, terwijl een beleidsafwijking apart naar een aangewezen beleidsbeoordelaar gaat; na akkoord boekt de declaratie door naar Business Central. Resultaat: beide besluiten en de toelichting op uitzonderingen worden aantoonbaar in één proces vastgelegd zonder losse e-mailketens; de bron illustreert dit met een fictief rekenvoorbeeld en noemt geen gemeten klantcijfers.",
+    "relevantie": "Voor bouw-, installatie- en projectbedrijven die naar Business Central Expense Management of de nieuwe Expense Agent kijken: vraag hoe zij nu bonnen afhandelen die op een project geboekt of doorbelast moeten worden maar tegelijk afwijken van het standaard declaratiebeleid.",
+    "categorie": "use_case",
+    "tags": [
+      "business-central",
+      "expense-agent",
+      "declaraties",
+      "projectkosten",
+      "workflow",
+      "isv",
+      "databasics"
+    ],
+    "bronnen": [
+      {
+        "titel": "ERP Software Blog / DATABASICS: How to Manage Expense Approvals in Microsoft Business Central for Professional Services (22 dec 2026)",
+        "url": "https://erpsoftwareblog.com/2026/12/business-central-expense-management-approvals/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-sledge-ai-bouw-os-bid-to-paid-2026-12-21",
+    "datum": "2026-12-21",
+    "gemeld_op": "2026-12-23",
+    "onderwerp": "Sledge: AI-native bouwplatform bundelt aanvraag, calculatie, dagrapport en facturatie met menselijke goedkeuring",
+    "samenvatting": "Probleem: kleinere en middelgrote aannemers en onderaannemers werken met losse apps voor aanvragen, calculatie, uitvoering en boekhouding en zijn in de avonduren veel tijd kwijt aan het opvolgen van tenders, uittrekken van hoeveelheden, bijwerken van planningen en factureren. Oplossing: Sledge opende op 21 december zijn open beta voor een AI-native bouwsysteem ('From Bid, to Build, to Paid') dat aanvragen uit e-mail en tenderportalen verzamelt, tekeningen leest voor takeoff, begroting en offertevergelijking met onderaannemers, een gewonnen offerte direct omzet in budget, planning en contract, dagrapporten maakt uit foto's of spraak en inkoopfacturen codeert op kostenplaats met synchronisatie naar de boekhouding — telkens met een goedkeuringsstap door de aannemer voordat iets de deur uitgaat. Resultaat: ruim 100 commerciële en woningbouwaannemers en specialisten namen deel aan de private beta; concrete tijd- of margecijfers uit klantimplementaties zijn in het persbericht niet gepubliceerd.",
+    "relevantie": "Voor mkb-aannemers en 4PS/BC-klanten die kampen met losse tools tussen werkvoorbereiding, bouwplaats en administratie: vraag waar in de keten van offerte tot factuur nu het meeste handmatige overtypen zit en welke overdracht zij als eerste via Copilot of agents willen automatiseren.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "concurrentie",
+      "ai-agent",
+      "calculatie",
+      "dagrapportage",
+      "facturatie",
+      "sledge"
+    ],
+    "bronnen": [
+      {
+        "titel": "Construction Dive (PR): Sledge Launches Free Construction AI Open Beta After 100+ Companies Join Private Beta (21 dec 2026)",
+        "url": "https://www.constructiondive.com/press-release/20261220-sledge-launches-free-construction-ai-open-beta-after-100-companies-join-pr/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-arent-genba-dock-ai-calculatie-fotodossier-2026-12-22",
+    "datum": "2026-12-22",
+    "gemeld_op": "2026-12-23",
+    "onderwerp": "Arent GENBA Dock: AI bereidt bouwcalculaties en werffoto-dossiers voor met menselijke goedkeuring",
+    "samenvatting": "Probleem: bij bouwcalculaties kost het regel-voor-regel aanpassen van eenheidsprijzen in Excel (op basis van regio, periode en eerdere begrotingen) veel handwerk, terwijl uitvoerders op civiele en bouwkundige projecten veel tijd kwijt zijn aan het sorteren van werffoto's en het handmatig opmaken van fotoboeken en opleverdossiers. Oplossing: Arent bracht op 22 december de webversies uit van twee AI-modules op platform GENBA Dock volgens het principe 'mens beslist, AI doet het werk': een calculatiemodule waarin AI op basis van instructies en eerdere begrotingen voorstellen doet voor eenheidsprijzen en offerteopbouw, en een fotobeheermodule die vanuit het bestek een fotolijst opstelt, werffoto's met digitaal bouwbord verzamelt, met AI helpt sorteren en uitvoert als PDF-dossier of XML. Resultaat: het platform groeit hiermee naar 6 gekoppelde bouwmodules en biedt naast SaaS ook inrichting op eigen Azure- of AWS-omgevingen voor systeemkoppeling; gemeten tijdsbesparingen zijn nog niet gepubliceerd.",
+    "relevantie": "Voor aannemers en GWW-bedrijven op 4PS Construct of Business Central met veel Excel-calculaties en Wkb-fotodossiers: vraag welke vaste stappen in prijsbepaling en fotodossiervorming zij door AI zouden willen laten voorbereiden terwijl de calculator of uitvoerder eindverantwoordelijk blijft.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "gww",
+      "calculatie",
+      "kwaliteitsborging",
+      "ai",
+      "arent",
+      "genba-dock"
+    ],
+    "bronnen": [
+      {
+        "titel": "BuildApp News / PR TIMES: Arent lanceert webversies GENBA Dock bouwcalculatie en civiel fotobeheer (23 dec 2026)",
+        "url": "https://news.build-app.jp/article/44759"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-nemetschek-max-ai-tekeningenreview-bim-2026-12-21",
+    "datum": "2026-12-21",
+    "gemeld_op": "2026-12-23",
+    "onderwerp": "Nemetschek Max-suite (Bluebeam, Archicad, Allplan): AI voor tekeningenreview, revisieverschillen en BIM-assistentie",
+    "samenvatting": "Probleem: bij ontwerp, werkvoorbereiding en uitvoering kost het handmatig controleren van tekeningen op inconsistenties, het zichtbaar maken van revisiewijzigingen en het uitvoeren van routinematige markeringen veel tijd, terwijl gemiste fouten laat in het bouwproces duur uitpakken. Oplossing: de Nemetschek Group bundelt zijn AI-functionaliteit op het gedeelde Nemetschek Intelligence Platform in nieuwe Max-abonnementen (richting BAU 2027), met Bluebeam Max (Smart Review, Smart Overlay en Magic Markups voor automatische tekeningenreview en revisievergelijking), Archicad Max (agentic AI Assistant in beta) en Allplan Max 2027, naast Nevaris voor calculatie/facturatie en Solibri voor regelgebaseerde openBIM-controles. Resultaat: het persbericht noemt geen concrete klantcijfers, maar toont hoe gevestigde bouwsoftwareleveranciers AI direct in bestaande PDF-, CAD- en BIM-workflows verankeren.",
+    "relevantie": "Voor bouw- en installatiebedrijven die naast 4PS Construct of Business Central werken met Bluebeam, Archicad of Allplan: vraag hoe tekeningrevisies en afwijkingen nu worden doorgezet naar calculatie, inkoop en meerwerk in het ERP, en waar automatische tekeningenreview faalkosten kan beperken.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "concurrentie",
+      "bim",
+      "tekeningenreview",
+      "ai",
+      "nemetschek",
+      "bluebeam"
+    ],
+    "bronnen": [
+      {
+        "titel": "PBC Today: Nemetschek Group brings AI to life across the entire building lifecycle at BAU 2027 (21 dec 2026)",
+        "url": "https://www.pbctoday.co.uk/news/digital-construction-news/construction-technology-news/nemetschek-group-brings-ai-to-life-across-the-entire-building-lifecycle-at-bau-2027/168616/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-illoca-plamo-agentic-3d-engineering-bouw-2026-12-22",
+    "datum": "2026-12-22",
+    "gemeld_op": "2026-12-23",
+    "onderwerp": "Illoca Plamo: AI-agents verwerken ontwerpwijzigingen automatisch door 3D-modellen en bouwtekeningen",
+    "samenvatting": "Probleem: bij complexe bouw- en infraprojecten (zoals fabrieken en datacenters) kan één ontwerpwijziging — zoals het verplaatsen van een kolom — doorwerken in duizenden tekeningen en modellen die teams nu handmatig bijwerken en opnieuw invoeren tussen engineering, werkvoorbereiding en bouwplaats, terwijl het tekort aan constructeurs en MEP-engineers oploopt. Oplossing: startup Illoca (opgericht door onder meer Tesla's voormalige BIM-lead en een oud-Autodesk-onderzoeker) bouwde Plamo, een multidisciplinaire agentic 3D-werkomgeving waarin AI-agents op basis van natuurlijke taal, schetsen of projectdata 3D-modellen en tekeningen opzetten, toetsen aan projectregels en automatisch bijwerken zodra er iets verandert. Resultaat: Plamo ging in augustus 2026 live na een seed-ronde van 13 miljoen dollar; concrete klantresultaten of tijdsbesparingen zijn in het artikel niet vermeld.",
+    "relevantie": "Voor grotere aannemers en technisch installateurs (utiliteit, industrie, MEP) met schaarse werkvoorbereiders en engineers: vraag hoe vaak late ontwerpwijzigingen nu handmatig moeten worden doorgevoerd naar hoeveelheden, inkoop en projectplanning in 4PS of Business Central.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "engineering",
+      "mep",
+      "bim",
+      "ai-agent",
+      "illoca",
+      "plamo"
+    ],
+    "bronnen": [
+      {
+        "titel": "TechCrunch: Chiaowei Yu sees a role for AI agents in construction's engineering gap (22 dec 2026)",
+        "url": "https://techcrunch.com/contributor-content/chiaowei-yu-sees-a-role-for-ai-agents-in-constructions-engineering-gap/"
+      }
+    ],
+    "bron_type": "usecase_radar"
   }
 ]
