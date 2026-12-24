@@ -7599,5 +7599,30 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-bcapps-15516-expense-agent-v2-consumption-billing",
+    "datum": "2026-12-23",
+    "gemeld_op": "2026-12-24",
+    "onderwerp": "BC30: Expense Agent ondersteunt V2 AI-verbruik, facturatieoverzicht en principal-specifieke Copilot Quota-API's (BCApps #15516)",
+    "samenvatting": "In de Business Central 30-codebase (BCApps PR #15516, 10 objecten) heeft Microsoft ondersteuning voor V2 AI-verbruik en een uitgebreid facturatieoverzicht toegevoegd aan de Expense Agent. De wijziging introduceert nieuwe Copilot Quota-API's voor principal-specifieke quotacontroles en toont zowel V1- als V2-verbruik in het facturatieoverzicht.",
+    "relevantie": "Met de recente algemene beschikbaarheid van de Expense Agent en de aankomende Copilot Credits-afrekening vanaf januari 2027 biedt dit 4PS- en BC-beheerders direct beter inzicht en fijnmazige quotacontrole op agentkosten.",
+    "categorie": "ai_features",
+    "tags": [
+      "microsoft",
+      "business-central",
+      "bc30",
+      "expense-agent",
+      "ai-consumption",
+      "copilot-credits",
+      "quota-api"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory (waldo): BCApps #15516 Add Expense Agent V2 consumption and billing overview support",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]
