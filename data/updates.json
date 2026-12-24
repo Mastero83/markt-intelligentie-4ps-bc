@@ -7624,5 +7624,105 @@
       }
     ],
     "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "uc-bc-agent-designer-year-end-checker-2026-12-20",
+    "datum": "2026-12-20",
+    "gemeld_op": "2026-12-24",
+    "onderwerp": "Business Central Agent Designer: read-only AI-agent controleert gereedheid voor jaarafsluiting",
+    "samenvatting": "Probleem: vóór een boekjaarafsluiting in Business Central moeten medewerkers handmatig meerdere controles doorlopen, zoals of het volgende boekjaar bestaat, of boekingsdata zijn vergrendeld, of er nog niet-geboekte dagboekregels openstaan, of voorraadperiodes zijn gesloten en of artikelkosten zijn aangepast. Oplossing: met de Business Central Agent Designer (preview) bouwde BC-specialist Aziz Skhiri een read-only 'Year-End Checker'-agent met alleen D365 READ-rechten en een op maat gemaakt rolcentrum met zes gerichte paginalinks, waaronder een overzichtspagina met alle dagboekbatches (pagina 251) zodat de agent geen enkele batch mist en niets wijzigt. Resultaat: in de CRONUS-sandbox rondde de agent na vier testrondes en het aanscherpen van rolcentrum en instructies alle zes controles zelfstandig af in 14 stappen met een volledig gereedheidsrapport, zonder één record te wijzigen terwijl een mens de afsluiting uitvoert.",
+    "relevantie": "Voor financieel directeuren en controllers op Business Central of 4PS Construct: vraag welke terugkerende maand- of jaarafsluitingschecks zij eerst door een read-only agent zouden laten controleren voordat een medewerker op 'sluiten' klikt.",
+    "categorie": "use_case",
+    "tags": [
+      "business-central",
+      "agent-designer",
+      "ai-agent",
+      "finance",
+      "jaarafsluiting",
+      "governance"
+    ],
+    "bronnen": [
+      {
+        "titel": "LinkedIn (Aziz Skhiri): I built an AI agent for the year-end close in Business Central (20 dec 2026)",
+        "url": "https://www.linkedin.com/pulse/i-built-ai-agent-year-end-close-business-central-aziz-skhiri-7nmde"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-canzone-construction-ai-scope-gap-offertes-2026-12-23",
+    "datum": "2026-12-23",
+    "gemeld_op": "2026-12-24",
+    "onderwerp": "Canzone Construction: zelfgebouwde AI-tool spoort scope-gaten op in offertes van onderaannemers",
+    "samenvatting": "Probleem: bij complexe aanbestedingen misten onderaannemers regelmatig onderdelen in hun offertes — vooral op raakvlakken tussen werktuigbouw, elektra en bouwkunde — wat in de laatste uren voor sluitingstijd leidde tot hoge tijdsdruk, hogere onvoorzien-opslagen, meerwerk en geschillen. Oplossing: zonder eigen programmeerervaring ontwikkelde Canzone Construction stap voor stap een eigen AI-applicatie voor tender scope-gap-analyse die aanbestedingsstukken, tekeningen en bestekken doorneemt, de scope per discipline toewijst en ingekomen offertes van onderaannemers daartegen toetst, waarbij calculators de eindbeoordeling houden. Resultaat: volgens het artikel verkortte Canzone de doorlooptijd voor scope-reviews met 23 procent en verlaagde het de onvoorzien-opslag voor onbekende risico's met gemiddeld 5 procent.",
+    "relevantie": "Voor bouw- en installatiebedrijven die inschrijven op complexe aanbestedingen: vraag hoeveel tijd calculators vlak voor een deadline kwijt zijn aan het vergelijken van onderaannemersoffertes met bestekken, en hoe een AI-check gekoppeld aan de calculatie- of inkoopstructuur in 4PS of Business Central margeverlies kan voorkomen.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "calculatie",
+      "aanbesteding",
+      "onderaannemers",
+      "scope-gap",
+      "ai",
+      "canzone"
+    ],
+    "bronnen": [
+      {
+        "titel": "Daily Commercial News (ConstructConnect): Canzone Construction's in-house AI tool helps sharpen construction bids (23 dec 2026)",
+        "url": "https://canada.constructconnect.com/dcn/news/technology/2026/12/canzone-constructions-in-house-ai-tool-helps-sharpen-construction-bids"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-planera-pulse-ai-agents-cpm-planning-mcp-2026-12-22",
+    "datum": "2026-12-22",
+    "gemeld_op": "2026-12-24",
+    "onderwerp": "Planera Pulse: AI-agents toetsen bouwvolgorde, maken CPM-hoofdplanningen en koppelen Procore-RFI's aan het kritieke pad",
+    "samenvatting": "Probleem: planners, uitvoerders en projectleiders besteden veel handwerk aan het controleren van uitvoeringsvolgordes in CPM-planningen, het opzetten van nieuwe hoofdplanningen en het tijdig herkennen van openstaande projectvragen (RFI's) die activiteiten op het kritieke pad vertragen. Oplossing: bouwplanningsplatform Planera introduceerde Pulse met vier AI-agents boven op zijn eigen CPM-engine — een Constructability Agent (toetst volgorde tegen eigen werkwijzen), Schedule Builder Agent (stelt een eerste hoofdplanning op uit eerdere projecten en documenten), RFI-to-Schedule Risk Scanner (koppelt open Procore-RFI's aan het kritieke pad zonder datums te wijzigen) en voortgangsanalyses — plus een read-only MCP-connector voor Claude en ChatGPT met bestaande gebruikersrechten. Resultaat: de agents zijn beschikbaar voor Planera-klanten waarbij de planner altijd eerst beoordeelt; onafhankelijke cijfers over tijdsbesparing of matchpercentages zijn nog niet gepubliceerd.",
+    "relevantie": "Voor hoofdaannemers met 4PS Construct of Business Central: vraag hoe zij nu bewaken of openstaande projectvragen en wijzigingen het kritieke pad raken, en waar een read-only agent of MCP-koppeling op project- en planningsdata werkvoorbereiders eerder kan waarschuwen.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "planning",
+      "cpm",
+      "procore",
+      "mcp",
+      "ai-agent",
+      "planera"
+    ],
+    "bronnen": [
+      {
+        "titel": "Construction Metrics: Planera adds AI agents that check schedule sequence and draft CPM master schedules from past projects (22 dec 2026)",
+        "url": "https://constructionmetrics.com/2026/12/22/planera-pulse-agents-sequence-check-master-schedule/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-dozer-ai-bechtel-materieel-cameras-kostenplaatsen-2026-12-23",
+    "datum": "2026-12-23",
+    "gemeld_op": "2026-12-24",
+    "onderwerp": "Dozer.ai & Bechtel: AI-camera's op graafmachines voor veiligheid én automatische kostenplaatsen- en stilstandsregistratie richting ERP",
+    "samenvatting": "Probleem: op bouw- en GWW-locaties vormen blinde hoeken rond zwaar materieel een veiligheidsrisico, terwijl kantoor en projectadministratie tegelijk weinig real-time zicht hebben op werkelijke draaiuren, stilstand, cyclustijden en de juiste kostencodeverdeling per machine. Oplossing: Dozer.ai monteert camera's, dieptesensoren en een cabine-tablet op graafmachines en bulldozers voor lokale nabijheidswaarschuwingen, en gebruikt dezelfde beelden om machinetijd automatisch aan kostencodes toe te wijzen, stilstand te signaleren, dag- en weekrapportages te genereren en kostencodedata door te zetten naar ERP- en projectsystemen zoals Viewpoint, Procore en Oracle. Resultaat: volgens Dozer.ai (zoals gemeld in Business Observer) rondde bouw- en ingenieursgroep Bechtel twee pilots af en breidt het dit jaar uit naar meer dan 90 units (een uitrol van circa 1 miljoen dollar), met verdere uitbreiding over meer dan vijf bouwplaatsen gepland voor volgend jaar.",
+    "relevantie": "Voor GWW- en infrabedrijven met eigen materieelbeheer in 4PS Construct: vraag hoe machine-uren en stilstand nu op projecten en kostenplaatsen worden verantwoord, en of veiligheids- of telemeticadata direct gebruikt kunnen worden om de projectnacalculatie te voeden.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "gww",
+      "infra",
+      "materieel",
+      "nacalculatie",
+      "ai",
+      "dozer-ai",
+      "bechtel"
+    ],
+    "bronnen": [
+      {
+        "titel": "Construction Industry AI: Dozer.ai Raised About $2.5M to Put Cameras on Excavators. It Says Bechtel Is Taking More Than 90 Units. (23 dec 2026)",
+        "url": "https://www.constructionindustry.ai/funding/dozer-ai-2-5m-pre-seed-heavy-equipment-safety-cameras/"
+      }
+    ],
+    "bron_type": "usecase_radar"
   }
 ]

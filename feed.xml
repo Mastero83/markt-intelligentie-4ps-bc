@@ -7,6 +7,26 @@
 <language>nl-nl</language>
 <lastBuildDate>Thu, 24 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Dozer.ai &amp; Bechtel: AI-camera's op graafmachines voor veiligheid én automatische kostenplaatsen- en stilstandsregistratie richting ERP</title>
+<link>https://www.constructionindustry.ai/funding/dozer-ai-2-5m-pre-seed-heavy-equipment-safety-cameras/</link>
+<description>Probleem: op bouw- en GWW-locaties vormen blinde hoeken rond zwaar materieel een veiligheidsrisico, terwijl kantoor en projectadministratie tegelijk weinig real-time zicht hebben op werkelijke draaiuren, stilstand, cyclustijden en de juiste kostencodeverdeling per machine. Oplossing: Dozer.ai monteert camera's, dieptesensoren en een cabine-tablet op graafmachines en bulldozers voor lokale nabijheidswaarschuwingen, en gebruikt dezelfde beelden om machinetijd automatisch aan kostencodes toe te wijzen, stilstand te signaleren, dag- en weekrapportages te genereren en kostencodedata door te zetten naar ERP- en projectsystemen zoals Viewpoint, Procore en Oracle. Resultaat: volgens Dozer.ai (zoals gemeld in Business Observer) rondde bouw- en ingenieursgroep Bechtel twee pilots af en breidt het dit jaar uit naar meer dan 90 units (een uitrol van circa 1 miljoen dollar), met verdere uitbreiding over meer dan vijf bouwplaatsen gepland voor volgend jaar.
+
+Relevantie: Voor GWW- en infrabedrijven met eigen materieelbeheer in 4PS Construct: vraag hoe machine-uren en stilstand nu op projecten en kostenplaatsen worden verantwoord, en of veiligheids- of telemeticadata direct gebruikt kunnen worden om de projectnacalculatie te voeden.</description>
+<pubDate>Wed, 23 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-dozer-ai-bechtel-materieel-cameras-kostenplaatsen-2026-12-23</guid>
+</item>
+<item>
+<title>Canzone Construction: zelfgebouwde AI-tool spoort scope-gaten op in offertes van onderaannemers</title>
+<link>https://canada.constructconnect.com/dcn/news/technology/2026/12/canzone-constructions-in-house-ai-tool-helps-sharpen-construction-bids</link>
+<description>Probleem: bij complexe aanbestedingen misten onderaannemers regelmatig onderdelen in hun offertes — vooral op raakvlakken tussen werktuigbouw, elektra en bouwkunde — wat in de laatste uren voor sluitingstijd leidde tot hoge tijdsdruk, hogere onvoorzien-opslagen, meerwerk en geschillen. Oplossing: zonder eigen programmeerervaring ontwikkelde Canzone Construction stap voor stap een eigen AI-applicatie voor tender scope-gap-analyse die aanbestedingsstukken, tekeningen en bestekken doorneemt, de scope per discipline toewijst en ingekomen offertes van onderaannemers daartegen toetst, waarbij calculators de eindbeoordeling houden. Resultaat: volgens het artikel verkortte Canzone de doorlooptijd voor scope-reviews met 23 procent en verlaagde het de onvoorzien-opslag voor onbekende risico's met gemiddeld 5 procent.
+
+Relevantie: Voor bouw- en installatiebedrijven die inschrijven op complexe aanbestedingen: vraag hoeveel tijd calculators vlak voor een deadline kwijt zijn aan het vergelijken van onderaannemersoffertes met bestekken, en hoe een AI-check gekoppeld aan de calculatie- of inkoopstructuur in 4PS of Business Central margeverlies kan voorkomen.</description>
+<pubDate>Wed, 23 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-canzone-construction-ai-scope-gap-offertes-2026-12-23</guid>
+</item>
+<item>
 <title>BC30: Expense Agent ondersteunt V2 AI-verbruik, facturatieoverzicht en principal-specifieke Copilot Quota-API's (BCApps #15516)</title>
 <link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
 <description>In de Business Central 30-codebase (BCApps PR #15516, 10 objecten) heeft Microsoft ondersteuning voor V2 AI-verbruik en een uitgebreid facturatieoverzicht toegevoegd aan de Expense Agent. De wijziging introduceert nieuwe Copilot Quota-API's voor principal-specifieke quotacontroles en toont zowel V1- als V2-verbruik in het facturatieoverzicht.
@@ -15,6 +35,16 @@ Relevantie: Met de recente algemene beschikbaarheid van de Expense Agent en de a
 <pubDate>Wed, 23 Dec 2026 08:30:00 +0000</pubDate>
 <category>ai_features</category>
 <guid isPermaLink="false">radar-bcapps-15516-expense-agent-v2-consumption-billing</guid>
+</item>
+<item>
+<title>Planera Pulse: AI-agents toetsen bouwvolgorde, maken CPM-hoofdplanningen en koppelen Procore-RFI's aan het kritieke pad</title>
+<link>https://constructionmetrics.com/2026/12/22/planera-pulse-agents-sequence-check-master-schedule/</link>
+<description>Probleem: planners, uitvoerders en projectleiders besteden veel handwerk aan het controleren van uitvoeringsvolgordes in CPM-planningen, het opzetten van nieuwe hoofdplanningen en het tijdig herkennen van openstaande projectvragen (RFI's) die activiteiten op het kritieke pad vertragen. Oplossing: bouwplanningsplatform Planera introduceerde Pulse met vier AI-agents boven op zijn eigen CPM-engine — een Constructability Agent (toetst volgorde tegen eigen werkwijzen), Schedule Builder Agent (stelt een eerste hoofdplanning op uit eerdere projecten en documenten), RFI-to-Schedule Risk Scanner (koppelt open Procore-RFI's aan het kritieke pad zonder datums te wijzigen) en voortgangsanalyses — plus een read-only MCP-connector voor Claude en ChatGPT met bestaande gebruikersrechten. Resultaat: de agents zijn beschikbaar voor Planera-klanten waarbij de planner altijd eerst beoordeelt; onafhankelijke cijfers over tijdsbesparing of matchpercentages zijn nog niet gepubliceerd.
+
+Relevantie: Voor hoofdaannemers met 4PS Construct of Business Central: vraag hoe zij nu bewaken of openstaande projectvragen en wijzigingen het kritieke pad raken, en waar een read-only agent of MCP-koppeling op project- en planningsdata werkvoorbereiders eerder kan waarschuwen.</description>
+<pubDate>Tue, 22 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-planera-pulse-ai-agents-cpm-planning-mcp-2026-12-22</guid>
 </item>
 <item>
 <title>Illoca Plamo: AI-agents verwerken ontwerpwijzigingen automatisch door 3D-modellen en bouwtekeningen</title>
@@ -165,6 +195,16 @@ Relevantie: Voorkomt onnodig Copilot Credit-verbruik door doorlopende AI-agents 
 <pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
 <category>ai_features</category>
 <guid isPermaLink="false">radar-bc30-soa-auto-pause-unattended-13055</guid>
+</item>
+<item>
+<title>Business Central Agent Designer: read-only AI-agent controleert gereedheid voor jaarafsluiting</title>
+<link>https://www.linkedin.com/pulse/i-built-ai-agent-year-end-close-business-central-aziz-skhiri-7nmde</link>
+<description>Probleem: vóór een boekjaarafsluiting in Business Central moeten medewerkers handmatig meerdere controles doorlopen, zoals of het volgende boekjaar bestaat, of boekingsdata zijn vergrendeld, of er nog niet-geboekte dagboekregels openstaan, of voorraadperiodes zijn gesloten en of artikelkosten zijn aangepast. Oplossing: met de Business Central Agent Designer (preview) bouwde BC-specialist Aziz Skhiri een read-only 'Year-End Checker'-agent met alleen D365 READ-rechten en een op maat gemaakt rolcentrum met zes gerichte paginalinks, waaronder een overzichtspagina met alle dagboekbatches (pagina 251) zodat de agent geen enkele batch mist en niets wijzigt. Resultaat: in de CRONUS-sandbox rondde de agent na vier testrondes en het aanscherpen van rolcentrum en instructies alle zes controles zelfstandig af in 14 stappen met een volledig gereedheidsrapport, zonder één record te wijzigen terwijl een mens de afsluiting uitvoert.
+
+Relevantie: Voor financieel directeuren en controllers op Business Central of 4PS Construct: vraag welke terugkerende maand- of jaarafsluitingschecks zij eerst door een read-only agent zouden laten controleren voordat een medewerker op 'sluiten' klikt.</description>
+<pubDate>Sun, 20 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-bc-agent-designer-year-end-checker-2026-12-20</guid>
 </item>
 <item>
 <title>Workyard AI-agents: GPS-uren automatisch op project en kostenplaats boeken met menselijke goedkeuring</title>
