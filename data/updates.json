@@ -7776,5 +7776,130 @@
       }
     ],
     "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "uc-miter-ai-bouw-loonadministratie-job-costing-mcp-2026-12-23",
+    "datum": "2026-12-23",
+    "gemeld_op": "2026-12-25",
+    "onderwerp": "Miter AI: loonbepalingen, uren en projectkosten automatisch verwerken richting bouw-ERP via AI en MCP",
+    "samenvatting": "Probleem: loonadministratie, urenverwerking en projectkostenregistratie (job costing) in de bouw zijn complex door verschillende projectcodes, tariefgroepen, vakbondstarieven en compliance-eisen, waarbij gegevens verspreid staan over urenstaten, spreadsheets en rapporten. Oplossing: Miter koppelt direct aan de WBS- en kostencodestructuur van twaalf ERP's (waaronder IFS, Acumatica, NetSuite en CMiC) en Procore, en zet volledig belaste loon-, materieel- en materiaalkosten terug in het ERP. De nieuwe assistent Miter Intelligence — ook via MCP gekoppeld aan Claude en ChatGPT — beantwoordt vragen over live loon-, HR-, uren- en projectdata en voert acties uit, zoals het uitlezen van een 128 pagina's tellende PDF met loonbepalingen om daaruit automatisch tariefgroepen in het systeem aan te maken. Resultaat: design-build-aannemer Clayco is als klant aangesloten en Core Roofing Systems meldt snelle, nauwkeurige antwoorden over loon- en personeelsdata voor een groeiende onderneming in meerdere staten.",
+    "relevantie": "Voor middelgrote en grote bouw- en infrabedrijven op 4PS Construct/Business Central: vraag hoeveel handwerk HR en projectadministratie nu hebben aan het vertalen van nieuwe cao- of tariefafspraken naar tariefgroepen en kostenplaatsen, en of een MCP- of agentkoppeling dat voorbereidende werk kan overnemen.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "erp",
+      "loonadministratie",
+      "job-costing",
+      "mcp",
+      "ai-agents",
+      "miter",
+      "procore"
+    ],
+    "bronnen": [
+      {
+        "titel": "ENR: AI Construction Payment Startup Miter Raises $40M (23 dec 2026)",
+        "url": "https://www.enr.com/articles/print/64620-ai-construction-payment-startup-miter-raises-40m"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-avanova-neo-mcp-aanbesteding-calculatie-ifc-2026-12-23",
+    "datum": "2026-12-23",
+    "gemeld_op": "2026-12-25",
+    "onderwerp": "Avanova NEO & MCP-server: AI-assistent in bouwsoftware voor bestekken, inschrijvingsvergelijking en IFC-hoeveelheden",
+    "samenvatting": "Probleem: bij aanbesteding, kostenplanning en calculatie kost het opstellen van bestekken uit kostenramingen, het regel-voor-regel vergelijken van inschrijvingen, het uittrekken van hoeveelheden uit IFC-modellen en het berekenen van CO₂-uitstoot veel handwerk, terwijl bouwbedrijven en ingenieursbureaus huiverig zijn om projectdata naar externe AI-diensten te sturen. Oplossing: Duitse leverancier avanova opende de bèta van AI-assistent NEO in NOVA AVA; NEO draait op eigen infrastructuur in Duitsland zonder dat data wordt gebruikt om modellen te trainen, werkt strikt binnen bestaande gebruikersrechten en kan op verzoek zelf taken uitvoeren (bestekken maken uit een pdf-kostenraming, inschrijvingen vergelijken, IFC-modellen analyseren, CO₂ berekenen via ÖKOBAUDAT en gebreken vastleggen uit foto's). Via een aparte NEO MCP Server kunnen ook ChatGPT en Claude binnen gebruikersrechten op NOVA AVA aansluiten. Resultaat: zonder meerkosten opgenomen in het abonnement, met expliciete menselijke eindcontrole bij kosten, inschrijvingen en facturen; nog geen gemeten tijdsbesparing gepubliceerd.",
+    "relevantie": "Voor bouwbedrijven en ingenieursbureaus met hoge eisen aan datasoevereiniteit en rechtenbeheer: vraag welke aanbestedings- of calculatiestappen (zoals inschrijvingen vergelijken of hoeveelheden groeperen) zij als eerste aan een rechtengebonden BC/4PS-agent of MCP-koppeling zouden willen uitbesteden.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "aanbesteding",
+      "calculatie",
+      "ifc",
+      "bim",
+      "mcp",
+      "datasoevereiniteit",
+      "avanova"
+    ],
+    "bronnen": [
+      {
+        "titel": "Het Nationaal BIM Platform: Avanova opent bèta van AI-assistent NEO voor iedereen (23 dec 2026)",
+        "url": "https://hetnationaalbimplatform.nl/avanova-opent-beta-van-ai-assistent-neo-voor-iedereen/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-procore-control-tower-ai-creditbeheer-ongebruikte-automations-2026-12-24",
+    "datum": "2026-12-24",
+    "gemeld_op": "2026-12-25",
+    "onderwerp": "Procore AI Control Tower: ongebruikte AI-automations en doorlopende indexeringskosten vroegtijdig opsporen",
+    "samenvatting": "Probleem: bij gebruiksgebaseerde AI-credits in bouwsoftware lopen kosten ongemerkt op doordat geplande automations blijven draaien zonder dat iemand de uitkomsten opent, en doordat het geïndexeerd houden van grote projectdossiers dagelijks credits kost nog vóór iemand een vraag stelt (in Procore's eigen voorbeeld 3 credits/GB/dag, oftewel 300 credits per dag en 9.000 per 30 dagen voor een project van 100 GB). Oplossing: Procore's vernieuwde Control Tower geeft beheerders een maandelijkse verbruiksprognose, rangschikt de vijf agents met de meeste voorbereide conceptacties (zoals RFI's, submittals en dagrapporten), splitst kosten uit per project/agent/gebruiker en toont na 30 dagen een Worth a Look-lijst van geplande automations waarvan niemand recent de resultaten heeft geopend, aangevuld met een CSV-export op promptniveau. Resultaat: beheerders kunnen verspilde credits op slapende automations en brede data-indexering gericht stopzetten voordat het budget ontspoort.",
+    "relevantie": "Voor IT-managers en controllers bij BC/4PS-klanten nu Microsoft per januari 2027 gebruiksgebaseerde Copilot Credits activeert: vraag hoe zij straks willen bewaken welke agents daadwerkelijk door projectleiders worden gebruikt en welke geplande taken ongemerkt credits verbruiken.",
+    "categorie": "use_case",
+    "tags": [
+      "procore",
+      "bouw",
+      "ai-governance",
+      "copilot-credits",
+      "kostenbeheer",
+      "ai-agents"
+    ],
+    "bronnen": [
+      {
+        "titel": "Construction Industry AI: Procore Is Giving Admins a Closer Look at AI Spending. Stored Project Data Uses Credits Every Day. (24 dec 2026)",
+        "url": "https://www.constructionindustry.ai/product/procore-ai-control-tower-credit-spend-indexing-cost/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-provision-scope-agent-raakvlakken-onderaannemers-aanbesteding-2026-12-23",
+    "datum": "2026-12-23",
+    "gemeld_op": "2026-12-25",
+    "onderwerp": "Provision Scope Agent: AI spoort raakvlak-gaten tussen onderaannemers op in 74% van 1.290 werkpakketten",
+    "samenvatting": "Probleem: bij aanbestedingen vallen ondersteunende werkzaamheden op het raakvlak tussen disciplines — zoals instortvoorzieningen/ankers, kit- en aansluitvoegen, achterhout, tijdelijke bescherming en brandwerende doorvoeringen — vaak tussen wal en schip, wat tijdens de uitvoering leidt tot discussie en meerwerk. Oplossing: preconstructiesoftware Provision liet zijn AI-tool Scope Agent 1.290 werkpakketten uit 24 projecten van 16 hoofdaannemers controleren, met onderscheid tussen inferred flags (werk dat nodig lijkt maar nergens is toegewezen, 10.540 meldingen) en coordination flags (werk op het raakvlak van twee disciplines, 6.790 meldingen) als pre-bid checklist voor de calculator. Resultaat: in 74% van de 1.290 pakketten signaleerde de AI minstens één open raakvlakvraag, aangevoerd door ankers/instortvoorzieningen (48%), voegafdichting/waterdichting (45%) en achterhout/ondersteuning (44%); Provision benadrukt dat het aandachtspunten voor menselijke controle zijn en geen bewezen fouten (minder dan 1% was bij telling handmatig geverifieerd).",
+    "relevantie": "Voor hoofdaannemers en werkvoorbereiders op 4PS Construct: vraag op welke raakvlakken tussen onderaannemers (zoals instortvoorzieningen, sparingen of brandwerende doorvoeringen) zij het vaakst onverwacht meerwerk zien ontstaan, en of een AI-check op inkoop- en bestekpakketten vóór gunning dat kan terugdringen.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "preconstructie",
+      "aanbesteding",
+      "onderaannemers",
+      "meerwerk",
+      "ai-agents",
+      "provision"
+    ],
+    "bronnen": [
+      {
+        "titel": "Construction Industry AI: Who Sets the Embed? AI Flagged a Between-Trades Question in 74% of 1,290 Scope Packages (23 dec 2026)",
+        "url": "https://www.constructionindustry.ai/analysis/provision-scope-gap-index-q3-2026-1290-packages-trade-coordination/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-bc-copilot-projectsturing-natuurlijke-taal-datadiscipline-2026-12-22",
+    "datum": "2026-12-22",
+    "gemeld_op": "2026-12-25",
+    "onderwerp": "Business Central & Copilot voor projectsturing: van losse rapporten naar projectvragen in gewone taal",
+    "samenvatting": "Probleem: projectmanagers met meerdere lopende projecten in Business Central moeten vaak meerdere pagina's en rapporten combineren om budget versus werkelijke kosten, uren, capaciteitsknelpunten en sluipende margedalingen in beeld te krijgen. Oplossing: partnerblog OMZY op ERP Software Blog beschrijft hoe Microsoft Copilot boven op gecentraliseerde BC-projectdata werkt als beslissingsondersteuning in gewone taal, bijvoorbeeld door vóór het wekelijkse projectoverleg direct te vragen naar afwijkende kostenstijgingen, capaciteitsrisico's of projecten die extra aandacht vergen. Resultaat: geen gemeten klantcijfers (partneranalyse); de bron benadrukt dat de waarde valt of staat met menselijke validatie én strakke datadiscipline in BC (tijdige urenregistratie, consistente kostentoerekening, bijgewerkte budgetwijzigingen en voortgangsregistratie).",
+    "relevantie": "Voor directeuren en projectcontrollers op BC/4PS die AI willen inzetten voor projectbewaking: vraag of uren, kostenallocaties en goedgekeurde meerwerkbudgetten nu actueel genoeg in het ERP staan om met één Copilot-vraag vóór het weekoverleg de risicoprojecten boven tafel te krijgen.",
+    "categorie": "use_case",
+    "tags": [
+      "business-central",
+      "copilot",
+      "projectmanagement",
+      "projectbewaking",
+      "datakwaliteit",
+      "erp"
+    ],
+    "bronnen": [
+      {
+        "titel": "ERP Software Blog (OMZY): From Project Data to Project Decisions: How Copilot Is Changing Project Management in Business Central (22 dec 2026)",
+        "url": "https://erpsoftwareblog.com/2026/12/from-project-data-to-project-decisions-how-copilot-is-changing-project-management-in-business-central/"
+      }
+    ],
+    "bron_type": "usecase_radar"
   }
 ]
