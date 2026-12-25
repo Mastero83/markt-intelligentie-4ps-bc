@@ -7724,5 +7724,57 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-procore-control-tower-ai-credits-budgets-2026-12-22",
+    "datum": "2026-12-22",
+    "gemeld_op": "2026-12-25",
+    "onderwerp": "Procore AI & Datagrid: vernieuwde Control Tower voor AI-creditbudgetten en agent-productiviteit",
+    "samenvatting": "Procore rolt een vernieuwde Control Tower uit voor Procore AI en Datagrid, beschikbaar voor alle Digital Coworker-pakketten (Starter, Pro en Enterprise). Beheerders krijgen een Usage-tab met dagelijks Procore Credit-verbruik per categorie plus instelbare dag- en maandlimieten met meldingen, en een Breakdown-tab met maanduitgaven, adoptietrends, agent-productiviteit en een filterbaar, exporteerbaar activiteitenlog.",
+    "relevantie": "Belangrijk concurrentie- en governance-referentiepunt naast Microsofts variabele Copilot Credits-model (vanaf januari 2027) voor Business Central-agents: bouwklanten verwachten steeds vaker direct inzicht in creditverbruik, budgetgrenzen en rendement per AI-agent.",
+    "categorie": "concurrentie",
+    "tags": [
+      "procore",
+      "datagrid",
+      "ai-agents",
+      "credits",
+      "cost-management",
+      "bouw-erp"
+    ],
+    "bronnen": [
+      {
+        "titel": "Procore Support: Admin: Monitor AI Credit Spend and Activity (New version)",
+        "url": "https://support.procore.com/products/online/procore-ai/tutorials/admin-monitor-ai-credit-spend-and-activity"
+      },
+      {
+        "titel": "Procore Support: Admin: Manage AI Budgets (New Version)",
+        "url": "https://support.procore.com/products/online/procore-ai/tutorials/admin-manage-ai-budgets"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-sledge-construction-ai-open-beta-2026-12-21",
+    "datum": "2026-12-21",
+    "gemeld_op": "2026-12-25",
+    "onderwerp": "Sledge opent gratis publieke bèta van AI-native bouwplatform (offertes, projectbeheer en boekhouding)",
+    "samenvatting": "De Amerikaanse bouw-AI-startup Sledge heeft na een besloten bèta met ruim 100 bouwbedrijven zijn AI-native besturingssysteem zonder wachtlijst geopend als gratis open bèta voor aannemers en onderaannemers. Het platform combineert offertes/aanbestedingen, planning, contractbeheer en boekhouding op één gedeelde dataset, waarbij AI vervolgstappen klaarzet en pas na goedkeuring van de aannemer uitvoert.",
+    "relevantie": "Illustreert de opkomst van AI-native all-in-one uitdagers in het mkb-bouwsegment naast traditionele bouw-ERP's zoals 4PS Construct op Business Central, met directe self-service onboarding zonder lang implementatietraject.",
+    "categorie": "concurrentie",
+    "tags": [
+      "sledge",
+      "bouw-erp",
+      "ai-native",
+      "concurrentie",
+      "offertes",
+      "projectbeheer"
+    ],
+    "bronnen": [
+      {
+        "titel": "Construction Dive (press release): Sledge Launches Free Construction AI Open Beta After 100+ Companies Join Private Beta",
+        "url": "https://www.constructiondive.com/press-release/20261220-sledge-launches-free-construction-ai-open-beta-after-100-companies-join-pr/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]

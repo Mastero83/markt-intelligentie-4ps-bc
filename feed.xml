@@ -5,7 +5,7 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Thu, 24 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
 <title>Dozer.ai &amp; Bechtel: AI-camera's op graafmachines voor veiligheid én automatische kostenplaatsen- en stilstandsregistratie richting ERP</title>
 <link>https://www.constructionindustry.ai/funding/dozer-ai-2-5m-pre-seed-heavy-equipment-safety-cameras/</link>
@@ -35,6 +35,16 @@ Relevantie: Met de recente algemene beschikbaarheid van de Expense Agent en de a
 <pubDate>Wed, 23 Dec 2026 08:30:00 +0000</pubDate>
 <category>ai_features</category>
 <guid isPermaLink="false">radar-bcapps-15516-expense-agent-v2-consumption-billing</guid>
+</item>
+<item>
+<title>Procore AI &amp; Datagrid: vernieuwde Control Tower voor AI-creditbudgetten en agent-productiviteit</title>
+<link>https://support.procore.com/products/online/procore-ai/tutorials/admin-monitor-ai-credit-spend-and-activity</link>
+<description>Procore rolt een vernieuwde Control Tower uit voor Procore AI en Datagrid, beschikbaar voor alle Digital Coworker-pakketten (Starter, Pro en Enterprise). Beheerders krijgen een Usage-tab met dagelijks Procore Credit-verbruik per categorie plus instelbare dag- en maandlimieten met meldingen, en een Breakdown-tab met maanduitgaven, adoptietrends, agent-productiviteit en een filterbaar, exporteerbaar activiteitenlog.
+
+Relevantie: Belangrijk concurrentie- en governance-referentiepunt naast Microsofts variabele Copilot Credits-model (vanaf januari 2027) voor Business Central-agents: bouwklanten verwachten steeds vaker direct inzicht in creditverbruik, budgetgrenzen en rendement per AI-agent.</description>
+<pubDate>Tue, 22 Dec 2026 08:30:00 +0000</pubDate>
+<category>concurrentie</category>
+<guid isPermaLink="false">radar-procore-control-tower-ai-credits-budgets-2026-12-22</guid>
 </item>
 <item>
 <title>Planera Pulse: AI-agents toetsen bouwvolgorde, maken CPM-hoofdplanningen en koppelen Procore-RFI's aan het kritieke pad</title>
@@ -105,6 +115,16 @@ Relevantie: Voor mkb-aannemers (30–100 medewerkers) die nog werken met losse p
 <pubDate>Tue, 22 Dec 2026 08:30:00 +0000</pubDate>
 <category>use_case</category>
 <guid isPermaLink="false">uc-kwadraat-bouw-afas-kopersportaal-workflows-2026-12-22</guid>
+</item>
+<item>
+<title>Sledge opent gratis publieke bèta van AI-native bouwplatform (offertes, projectbeheer en boekhouding)</title>
+<link>https://www.constructiondive.com/press-release/20261220-sledge-launches-free-construction-ai-open-beta-after-100-companies-join-pr/</link>
+<description>De Amerikaanse bouw-AI-startup Sledge heeft na een besloten bèta met ruim 100 bouwbedrijven zijn AI-native besturingssysteem zonder wachtlijst geopend als gratis open bèta voor aannemers en onderaannemers. Het platform combineert offertes/aanbestedingen, planning, contractbeheer en boekhouding op één gedeelde dataset, waarbij AI vervolgstappen klaarzet en pas na goedkeuring van de aannemer uitvoert.
+
+Relevantie: Illustreert de opkomst van AI-native all-in-one uitdagers in het mkb-bouwsegment naast traditionele bouw-ERP's zoals 4PS Construct op Business Central, met directe self-service onboarding zonder lang implementatietraject.</description>
+<pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
+<category>concurrentie</category>
+<guid isPermaLink="false">radar-sledge-construction-ai-open-beta-2026-12-21</guid>
 </item>
 <item>
 <title>Sledge: AI-native bouwplatform bundelt aanvraag, calculatie, dagrapport en facturatie met menselijke goedkeuring</title>
