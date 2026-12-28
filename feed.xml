@@ -5,7 +5,47 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Fri, 25 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>TopMadera: van offerte tot factuur met een AI-assistent die alleen concepten maakt</title>
+<link>https://thecloud.group/en/case-study-topmadera/</link>
+<description>Probleem: bij een Spaans bedrijf in terrassen en buitenwerk liepen verkoop, montage en facturatie via verschillende mensen, waardoor de backoffice afhing van één persoon die wist waar elk project stond. Oplossing: The Cloud Group bouwde een ERP dat offertes, projecten en facturen koppelt: een geaccepteerde offerte wordt zonder overtypen een project in de weekplanning, monteurs registreren start en einde met foto's op hun telefoon, de factuur komt uit het afgeronde werk en stille projecten geven een melding. Een interne AI-assistent maakt op getypte of gesproken verzoeken concept-offertes en -facturen en leest foto's van klanten uit WhatsApp; niets gaat de deur uit zonder goedkeuring van een medewerker. Resultaat: de bron noemt geen cijfers.
+
+Relevantie: Voor kleinere aannemers en installateurs met veel korte klussen: vraag hoeveel afgeronde klussen nog niet gefactureerd zijn en of de uitvoerder na een opname liever een concept-offerte inspreekt dan die 's avonds intypt.</description>
+<pubDate>Mon, 28 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-topmadera-bouw-erp-ai-assistent-concepten-goedkeuring-2026-12</guid>
+</item>
+<item>
+<title>Copilot Studio-agents in een bouw- en industriegroep: veiligheidsassistent, onderdelenprijzen en AP-automatisering</title>
+<link>https://www.eswcompany.com/portfolio/microsoft-copilot-ai-agents-construction-industrial/</link>
+<description>Probleem: een bouw- en industriegroep met meerdere werkmaatschappijen had drie handmatige knelpunten: veiligheidsvoorschriften zaten in pdf's en geprinte handboeken, prijsonderzoek per MRO-onderdeel kostte 15 tot 30 minuten, en crediteurenadministratie draaide op handmatige routering, PO-matching en goedkeuringsketens per e-mail. Oplossing: met partner ESW bouwde de groep vijf agents in Copilot Studio binnen de eigen Microsoft 365-tenant, waaronder een Safety Assistant die met bronvermelding antwoordt uit de eigen veiligheidshandboeken en een Inventory Valuation-agent; een AP Automation-agent is gepland. Resultaat volgens de bron: prijsvoorstellen in seconden in plaats van 15 tot 30 minuten, de geplande AP-agent moet een aankoop van AP-software van 30.000 tot 50.000 dollar vervangen, en alle AI-interacties blijven binnen de tenant.
+
+Relevantie: Voor bouwbedrijven met eigen veiligheidshandboeken en een volle crediteurenafdeling: vraag hoe uitvoerders nu op de bouwplaats een VGM-voorschrift opzoeken, en of ze AI liever zelf bezitten in hun eigen Microsoft-tenant dan huren bij een losse leverancier.</description>
+<pubDate>Mon, 28 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-esw-copilot-studio-agents-bouwgroep-veiligheid-ap-2026-12</guid>
+</item>
+<item>
+<title>Bouw-ERP: termijnfacturen alleen op basis van gecontroleerde opnames, herleidbaar tot de controleur</title>
+<link>https://qalbit.com/case-studies/construction-erp/</link>
+<description>Probleem: een bouw- en infrabedrijf in India met meerdere ondernemingen en bouwplaatsen was zijn oude systeem ontgroeid; facturatie, magazijn, boekhouding en salaris zaten in losse tools. Oplossing: QalbIT bouwde een ERP van 22 modules waarin een contracthoeveelheid één keer in de BOQ staat, de uitvoerder opnames tegen die regel vastlegt, een controleur ze goedkeurt (met wie en wanneer) en de termijnfactuur (RA bill) alleen uit goedgekeurde opnames wordt opgebouwd. Resultaat volgens de bron: van kick-off tot werkend systeem in minder dan 4 maanden, één ERP over alle ondernemingen en bouwplaatsen en bestaande data gemigreerd; besparingscijfers worden bewust niet genoemd.
+
+Relevantie: Voor GWW- en infrabedrijven op 4PS of BC: vraag hoe een betwiste hoeveelheid op een termijnstaat nu terug te voeren is naar de opname en de persoon die die goedkeurde.</description>
+<pubDate>Sun, 27 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-qalbit-bouw-erp-termijnfactuur-goedgekeurde-opnames-2026-12-27</guid>
+</item>
+<item>
+<title>Business Central + CRM via Dataverse: offerte-naar-order zonder dubbele invoer</title>
+<link>https://www.flexsin.com/portfolio/unifying-sales-and-finance-operations-with-dynamics-365-business-central-and-crm/</link>
+<description>Probleem: een Braziliaanse IT-dienstverlener voerde gegevens dubbel in tussen sales- en boekhoudsysteem, met tikfouten, vertraagde orderverwerking, dubbele klant- en artikelrecords en geen zicht voor sales op kredietlimieten en factuurstatus. Oplossing: partner Flexsin koppelde Dynamics 365 Business Central bidirectioneel aan het CRM via Microsoft Dataverse, met tabeltoewijzingen voor klanten, contactpersonen en artikelen, afgestemde prijslogica, job queues voor bijna-realtime synchronisatie en automatische omzetting van CRM-offertes naar BC-verkooporders. Resultaat volgens de bron: één bron van waarheid zonder dubbele invoer, een snellere quote-to-cash-cyclus en direct zicht voor sales op kredietlimieten en factuurstatus (geen cijfers genoemd).
+
+Relevantie: Voor klanten waar sales in een CRM werkt en de administratie in BC of 4PS: vraag hoe vaak een gewonnen offerte nog handmatig wordt overgetypt en of verkopers de kredietlimiet zien voordat ze toezeggen.</description>
+<pubDate>Sat, 26 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-flexsin-bc-crm-dataverse-quote-to-cash-2026-12-26</guid>
+</item>
 <item>
 <title>Procore AI Control Tower: ongebruikte AI-automations en doorlopende indexeringskosten vroegtijdig opsporen</title>
 <link>https://www.constructionindustry.ai/product/procore-ai-control-tower-credit-spend-indexing-cost/</link>
@@ -15,6 +55,16 @@ Relevantie: Voor IT-managers en controllers bij BC/4PS-klanten nu Microsoft per 
 <pubDate>Thu, 24 Dec 2026 08:30:00 +0000</pubDate>
 <category>use_case</category>
 <guid isPermaLink="false">uc-procore-control-tower-ai-creditbeheer-ongebruikte-automations-2026-12-24</guid>
+</item>
+<item>
+<title>Thomas Cavanagh Construction wil eind 2027 van zijn ERP af en bouwt op een datamodel in Palantir Foundry</title>
+<link>https://erp.today/construction-firm-plans-erp-exit-as-it-builds-on-palantir/</link>
+<description>Probleem: de Canadese GWW-aannemer wilde data van aanbesteding tot financiële rapportage in één samenhangend model en verving binnen een jaar meerdere softwareplatforms. Oplossing: met Cavtera bouwt het bedrijf op Palantir Foundry, waar jobs, medewerkers en materieel als gekoppelde objecten in een ontologie staan; inkoop en contracten, crediteuren, debiteuren, salaris en projectkostprijs gingen daarheen, terwijl het grootboek apart blijft als boekhoudkundig record. Voorbeelden zijn inzicht in benutting en stilstand van het materieelpark en AI op urenregistraties. Resultaat volgens ERP Today: het bedrijf zegt zijn ERP eind 2027 uit te faseren; er worden geen besparingscijfers genoemd.
+
+Relevantie: Voor grotere aannemers met eigen materieel die over een 'AI-dataplatform' nadenken: vraag welke vragen over materieelinzet en uren ze nu niet uit hun ERP krijgen, en zet daar BC/4PS met MCP, Fabric of agents tegenover als minder ingrijpende route.</description>
+<pubDate>Wed, 23 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-cavanagh-palantir-erp-exit-datamodel-2026-12-23</guid>
 </item>
 <item>
 <title>Provision Scope Agent: AI spoort raakvlak-gaten tussen onderaannemers op in 74% van 1.290 werkpakketten</title>
