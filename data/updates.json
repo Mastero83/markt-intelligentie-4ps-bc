@@ -8021,5 +8021,51 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-bcapps-15268-soa-gpt6-2026-12-28",
+    "datum": "2026-12-28",
+    "gemeld_op": "2026-12-29",
+    "onderwerp": "BCApps #15268: Sales Order Agent, regelsuggesties en marketingtekst naar GPT-6 (BC30)",
+    "samenvatting": "Volgens de BCApps-changelog migreren de Sales Order Agent, Sales Lines Suggestions en Entity Text (marketingtekst) van GPT-5.6 Ceres naar GPT-6-chatdeployments. Dit kan de kwaliteit en het formaat van de AI-output van deze Copilot-functies veranderen.",
+    "relevantie": "Wie de Sales Order Agent of Copilot-regelsuggesties in BC gebruikt of erop bouwt, moet bij BC30 rekening houden met ander output-gedrag en dat opnieuw testen.",
+    "categorie": "ai_features",
+    "tags": [
+      "business-central",
+      "sales-order-agent",
+      "gpt-6",
+      "copilot",
+      "bc30"
+    ],
+    "bronnen": [
+      {
+        "titel": "waldo.BCObservatory – BCApps changes",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "radar-arent-genba-dock-mcp-planning-2026-12-28",
+    "datum": "2026-12-28",
+    "gemeld_op": "2026-12-29",
+    "onderwerp": "Arent GENBA Dock: AI-calculatie, fotoregistratie en connector voor AI-assistenten op bouwplanningen",
+    "samenvatting": "Het Japanse bouwsoftwarebedrijf Arent bracht op 22 december webversies uit van een calculatietool en een fotoregistratietool voor GWW-werk binnen zijn GENBA Dock-serie (nu zes producten). Op 24 december meldde het dat een proefconnector Copilot, ChatGPT, Claude en Gemini projectplanningen laat lezen zonder ze te wijzigen; AI stelt invoer voor en een mens keurt die goed.",
+    "relevantie": "Laat zien hoe bouwsoftware-concurrenten hun data alleen-lezen openzetten voor algemene AI-assistenten met menselijke goedkeuring, een patroon dat ook voor 4PS/BC-data via MCP relevant is.",
+    "categorie": "concurrentie",
+    "tags": [
+      "bouw",
+      "mcp",
+      "ai-agents",
+      "planning",
+      "calculatie"
+    ],
+    "bronnen": [
+      {
+        "titel": "Construction Industry AI – Arent GENBA Dock",
+        "url": "https://www.constructionindustry.ai/product/arent-genba-dock-estimating-photo-management-procolla-mcp/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]
