@@ -7,6 +7,16 @@
 <language>nl-nl</language>
 <lastBuildDate>Tue, 29 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Brandbeveiligingsbedrijven op Business Central: betalingen voor inspecties, storingen en installaties automatisch verwerken</title>
+<link>https://erpsoftwareblog.com/2026/12/best-payment-processing-solutions-for-fire-and-life-safety-companies-using-business-central/</link>
+<description>Probleem: brand- en veiligheidsinstallateurs hebben gemengde inkomstenstromen (terugkerende inspecties en onderhoudscontracten, spoedstoringen buiten kantoortijd, grote installaties met aanbetaling en termijnen, meerdere locaties per klant) en financiële teams matchen betalingen handmatig. Oplossing: de ISV-oplossing iPayments verwerkt binnen Business Central creditcard- en ACH-betalingen, past ze toe op facturen, automatiseert herinneringen, ondersteunt deelbetalingen en betalen op locatie door monteurs en biedt klanten selfservice. Resultaat: het artikel noemt geen concrete klantresultaten of cijfers.
+
+Relevantie: Voor installatiebedrijven met service- en onderhoudscontracten op BC of 4PS: vraag hoe ze nu betalingen van klanten met meerdere locaties of spoedklussen afletteren, en verken automatische betaalverwerking plus een agent voor herinneringen en incasso.</description>
+<pubDate>Mon, 28 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-ipayments-bc-brandbeveiliging-betalingen-2026-12-28</guid>
+</item>
+<item>
 <title>BCApps #15268: Sales Order Agent, regelsuggesties en marketingtekst naar GPT-6 (BC30)</title>
 <link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
 <description>Volgens de BCApps-changelog migreren de Sales Order Agent, Sales Lines Suggestions en Entity Text (marketingtekst) van GPT-5.6 Ceres naar GPT-6-chatdeployments. Dit kan de kwaliteit en het formaat van de AI-output van deze Copilot-functies veranderen.
@@ -65,6 +75,26 @@ Relevantie: Voor klanten waar sales in een CRM werkt en de administratie in BC o
 <pubDate>Sat, 26 Dec 2026 08:30:00 +0000</pubDate>
 <category>use_case</category>
 <guid isPermaLink="false">uc-flexsin-bc-crm-dataverse-quote-to-cash-2026-12-26</guid>
+</item>
+<item>
+<title>H2 AISP: AI zet bouwtekeningen om in offertes en orders voor bouwmaterialenleveranciers, gekoppeld aan het bestaande ERP</title>
+<link>https://www.constructionindustry.ai/funding/h2corporation-2-3bn-yen-series-a-quoting-building-materials-suppliers/</link>
+<description>Probleem: een offerte van een materiaalleverancier vraagt meer dan een hoeveelhedenstaat; aantallen uit tekeningen moeten aan de catalogus gekoppeld, geconfigureerd en volgens eigen prijsregels geprijsd worden en bij gunning een order worden. Oplossing: het Japanse H2 leest met zijn AISekisan Platform de tekening, telt en meet, kiest producten, maakt de offerte en verwerkt de order, gekoppeld aan het ERP dat de klant al heeft. Resultaat volgens de bedrijfseigen cijfers: een niet nader genoemde Amerikaanse distributeur van gipsplaat en isolatie verkortte de offertetijd met 70% en een grote Japanse kozijnen- en deurenfabrikant met 50%.
+
+Relevantie: Voor groothandels en fabrikanten in bouwmaterialen of installatiecomponenten op BC: vraag hoeveel tijd hun binnendienst kwijt is aan het uittrekken van tekeningen en omzetten naar offertes, en schets hoe een agent (bijvoorbeeld voortbouwend op de Sales Order Agent) offertes in BC kan voorbereiden ter goedkeuring.</description>
+<pubDate>Fri, 25 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-h2-aisp-tekening-naar-offerte-bouwmaterialen-2026-12-25</guid>
+</item>
+<item>
+<title>Arent PROCOLLA: AI-assistenten lezen bouwplanningen via MCP, alleen-lezen en binnen bestaande rechten</title>
+<link>https://www.constructionindustry.ai/product/arent-genba-dock-estimating-photo-management-procolla-mcp/</link>
+<description>Probleem: uitvoerders en projectleiders willen snel weten welk werk deze week gepland staat en welke taken achterlopen, over meerdere bouwplaatsen heen. Oplossing: het Japanse Arent heeft zijn planningssysteem PROCOLLA (ontwikkeld met aannemer Obayashi) via het Model Context Protocol (MCP) ontsloten, zodat Copilot, ChatGPT, Claude of Gemini die vragen kunnen beantwoorden; de koppeling is voorlopig alleen-lezen, volgt de bestaande gebruikersrechten en wordt per klant als trial aangezet. Resultaat: de bron noemt nog geen resultaten; Arent plant voor voorjaar 2027 een chattool waarin data pas verandert na akkoord van iemand met bevoegdheid.
+
+Relevantie: Voor aannemers die AI willen maar huiverig zijn voor schrijfrechten: vraag welke projectvragen hun uitvoerders nu bij planning of administratie moeten navragen, en stel een start voor met de BC MCP-server in alleen-lezen-modus op project- en planningsdata.</description>
+<pubDate>Thu, 24 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-arent-procolla-mcp-planning-alleen-lezen-2026-12-24</guid>
 </item>
 <item>
 <title>Procore AI Control Tower: ongebruikte AI-automations en doorlopende indexeringskosten vroegtijdig opsporen</title>

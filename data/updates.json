@@ -8067,5 +8067,78 @@
       }
     ],
     "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "uc-arent-procolla-mcp-planning-alleen-lezen-2026-12-24",
+    "datum": "2026-12-24",
+    "gemeld_op": "2026-12-29",
+    "onderwerp": "Arent PROCOLLA: AI-assistenten lezen bouwplanningen via MCP, alleen-lezen en binnen bestaande rechten",
+    "samenvatting": "Probleem: uitvoerders en projectleiders willen snel weten welk werk deze week gepland staat en welke taken achterlopen, over meerdere bouwplaatsen heen. Oplossing: het Japanse Arent heeft zijn planningssysteem PROCOLLA (ontwikkeld met aannemer Obayashi) via het Model Context Protocol (MCP) ontsloten, zodat Copilot, ChatGPT, Claude of Gemini die vragen kunnen beantwoorden; de koppeling is voorlopig alleen-lezen, volgt de bestaande gebruikersrechten en wordt per klant als trial aangezet. Resultaat: de bron noemt nog geen resultaten; Arent plant voor voorjaar 2027 een chattool waarin data pas verandert na akkoord van iemand met bevoegdheid.",
+    "relevantie": "Voor aannemers die AI willen maar huiverig zijn voor schrijfrechten: vraag welke projectvragen hun uitvoerders nu bij planning of administratie moeten navragen, en stel een start voor met de BC MCP-server in alleen-lezen-modus op project- en planningsdata.",
+    "categorie": "use_case",
+    "tags": [
+      "mcp",
+      "planning",
+      "bouw",
+      "alleen-lezen",
+      "governance",
+      "concurrentie",
+      "copilot"
+    ],
+    "bronnen": [
+      {
+        "titel": "Construction Industry AI: Arent Adds Estimating and Site Photos to GENBA Dock, and Trials AI Access to Its Schedules (28 dec 2026)",
+        "url": "https://www.constructionindustry.ai/product/arent-genba-dock-estimating-photo-management-procolla-mcp/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-h2-aisp-tekening-naar-offerte-bouwmaterialen-2026-12-25",
+    "datum": "2026-12-25",
+    "gemeld_op": "2026-12-29",
+    "onderwerp": "H2 AISP: AI zet bouwtekeningen om in offertes en orders voor bouwmaterialenleveranciers, gekoppeld aan het bestaande ERP",
+    "samenvatting": "Probleem: een offerte van een materiaalleverancier vraagt meer dan een hoeveelhedenstaat; aantallen uit tekeningen moeten aan de catalogus gekoppeld, geconfigureerd en volgens eigen prijsregels geprijsd worden en bij gunning een order worden. Oplossing: het Japanse H2 leest met zijn AISekisan Platform de tekening, telt en meet, kiest producten, maakt de offerte en verwerkt de order, gekoppeld aan het ERP dat de klant al heeft. Resultaat volgens de bedrijfseigen cijfers: een niet nader genoemde Amerikaanse distributeur van gipsplaat en isolatie verkortte de offertetijd met 70% en een grote Japanse kozijnen- en deurenfabrikant met 50%.",
+    "relevantie": "Voor groothandels en fabrikanten in bouwmaterialen of installatiecomponenten op BC: vraag hoeveel tijd hun binnendienst kwijt is aan het uittrekken van tekeningen en omzetten naar offertes, en schets hoe een agent (bijvoorbeeld voortbouwend op de Sales Order Agent) offertes in BC kan voorbereiden ter goedkeuring.",
+    "categorie": "use_case",
+    "tags": [
+      "offertes",
+      "hoeveelheden",
+      "bouwmaterialen",
+      "groothandel",
+      "erp-koppeling",
+      "concurrentie"
+    ],
+    "bronnen": [
+      {
+        "titel": "Construction Industry AI: H2 Raised ¥2.3 Billion to Turn Construction Drawings Into Quotes for the Companies That Sell the Materials (25 dec 2026)",
+        "url": "https://www.constructionindustry.ai/funding/h2corporation-2-3bn-yen-series-a-quoting-building-materials-suppliers/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-ipayments-bc-brandbeveiliging-betalingen-2026-12-28",
+    "datum": "2026-12-28",
+    "gemeld_op": "2026-12-29",
+    "onderwerp": "Brandbeveiligingsbedrijven op Business Central: betalingen voor inspecties, storingen en installaties automatisch verwerken",
+    "samenvatting": "Probleem: brand- en veiligheidsinstallateurs hebben gemengde inkomstenstromen (terugkerende inspecties en onderhoudscontracten, spoedstoringen buiten kantoortijd, grote installaties met aanbetaling en termijnen, meerdere locaties per klant) en financiële teams matchen betalingen handmatig. Oplossing: de ISV-oplossing iPayments verwerkt binnen Business Central creditcard- en ACH-betalingen, past ze toe op facturen, automatiseert herinneringen, ondersteunt deelbetalingen en betalen op locatie door monteurs en biedt klanten selfservice. Resultaat: het artikel noemt geen concrete klantresultaten of cijfers.",
+    "relevantie": "Voor installatiebedrijven met service- en onderhoudscontracten op BC of 4PS: vraag hoe ze nu betalingen van klanten met meerdere locaties of spoedklussen afletteren, en verken automatische betaalverwerking plus een agent voor herinneringen en incasso.",
+    "categorie": "use_case",
+    "tags": [
+      "installatietechniek",
+      "brandbeveiliging",
+      "debiteuren",
+      "betalingen",
+      "isv",
+      "service-onderhoud"
+    ],
+    "bronnen": [
+      {
+        "titel": "ERP Software Blog: Best Payment Processing Solutions for Fire and Life Safety Companies Using Business Central (28 dec 2026)",
+        "url": "https://erpsoftwareblog.com/2026/12/best-payment-processing-solutions-for-fire-and-life-safety-companies-using-business-central/"
+      }
+    ],
+    "bron_type": "usecase_radar"
   }
 ]
