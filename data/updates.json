@@ -8191,5 +8191,78 @@
       }
     ],
     "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "uc-web-i-labs-ai-capaciteitscheck-installatieplanning-2026-12-29",
+    "datum": "2026-12-29",
+    "gemeld_op": "2026-12-30",
+    "onderwerp": "Web I Laboratories: AI toetst de planning van de hoofdaannemer op tekort aan monteurs vóór de aanneembeslissing",
+    "samenvatting": "Probleem: elektro- en W-installateurs krijgen van de hoofdaannemer een PDF-planning en besteden uren aan overtypen en het zelf opbouwen van hun installatieplanning, waardoor weinig tijd overblijft voor de vraag of er genoeg mensen zijn. Oplossing: het Japanse Web I Laboratories kondigde op 21 december een AI-planningsdienst aan die de PDF-planning inleest, daaronder de elektro- en werktuigbouwkundige planning opbouwt, onderbezette dagen in resourcegrafieken toont en resource-leveling simuleert als input voor de go/no-go. Resultaat: in een voorbeeldproject signaleerde de AI een piek van 88 elektriciens op één dag tegen een maximum van 75; leveling loste dat op, maar de buffer vóór oplevering zakte van acht naar drie dagen. Het besluit blijft bij mensen; echte klantresultaten zijn niet gepubliceerd.",
+    "relevantie": "Voor installatiebedrijven op 4PS of BC met krappe monteurscapaciteit: vraag hoe ze nu beoordelen of ze een project met de planning van de hoofdaannemer kunnen bemannen, en verken een agent die zo'n planning inleest en tegen de capaciteitsplanning in het ERP legt.",
+    "categorie": "use_case",
+    "tags": [
+      "installatietechniek",
+      "planning",
+      "capaciteitsplanning",
+      "ai-agent",
+      "document-ai",
+      "go-no-go"
+    ],
+    "bronnen": [
+      {
+        "titel": "Construction Industry AI: Web I Laboratories Wants Trade Contractors to Test a Schedule for Labour Gaps Before They Take the Job (29 dec 2026)",
+        "url": "https://www.constructionindustry.ai/product/web-i-laboratories-ai-schedule-planning-mep-labor-shortage/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-estim8-pro-plan-foto-naar-offerte-2026-12-29",
+    "datum": "2026-12-29",
+    "gemeld_op": "2026-12-30",
+    "onderwerp": "Estim8 Pro: van foto van de tekening of opgenomen rondgang naar calculatie, ondertekende offerte en termijnen",
+    "samenvatting": "Probleem: kleine aannemers en verbouwers maken hun offertes vaak 's avonds na het werk. Oplossing: de app van DVC Apps maakt uit een foto van een tekening, een PDF-tekeningenset, een opgenomen rondgang met de klant of een gesproken beschrijving een geprijsde hoeveelhedenstaat met materiaal, arbeid en kostenopbouw, markeert aannames en ontbrekende details voor menselijke controle, en zet die na review om in een offerte die de klant op de telefoon tekent; dezelfde cijfers voeden daarna termijnen en meerwerk. Resultaat: alleen claims van de leverancier; klantaantallen, nauwkeurigheid en tijdwinst zijn nog niet openbaar.",
+    "relevantie": "Voor kleinere aannemers en onderhouds-/verbouwbedrijven op 4PS of BC: vraag hoeveel tijd een calculatie na een opname op locatie kost, en verken een agent die foto's, tekeningen of een gesproken rondgang omzet in een conceptcalculatie die de calculator in het ERP controleert.",
+    "categorie": "use_case",
+    "tags": [
+      "bouw",
+      "calculatie",
+      "offertes",
+      "hoeveelheden",
+      "document-ai",
+      "meerwerk",
+      "human-in-the-loop"
+    ],
+    "bronnen": [
+      {
+        "titel": "Construction Metrics: Estim8 Pro turns plan photos and recorded walkthroughs into e-signed proposals for small contractors (29 dec 2026)",
+        "url": "https://constructionmetrics.com/2026/12/29/estim8-pro-plan-photo-takeoff-proposals/"
+      }
+    ],
+    "bron_type": "usecase_radar"
+  },
+  {
+    "id": "uc-vyas-spa-chargeback-bc-groothandel-2026-12-29",
+    "datum": "2026-12-29",
+    "gemeld_op": "2026-12-30",
+    "onderwerp": "Groothandels op Business Central: projectprijsafspraken met fabrikanten en terugclaims automatisch toepassen (Vyas SPA & Chargeback)",
+    "samenvatting": "Probleem: groothandels werken met honderden speciale prijsafspraken met fabrikanten (per klant, product, aantal en geldigheid) en missen of berekenen terugclaims verkeerd, wat direct marge kost. Oplossing: de ISV-oplossing Vyas SPA & Chargeback voor Business Central herkent tijdens orderinvoer de geldende afspraak, toont per orderregel de waarde en het claimbedrag en ondersteunt de hele keten van opbouw en claimgeneratie tot betaling en afstemming. Resultaat: het artikel noemt geen concrete klantresultaten of cijfers.",
+    "relevantie": "Voor technische groothandels en installateurs met projectprijsafspraken bij fabrikanten op BC: vraag hoe ze nu controleren of elke in aanmerking komende verkoop ook geclaimd wordt, en verken automatische toepassing plus een agent die openstaande claims bewaakt.",
+    "categorie": "use_case",
+    "tags": [
+      "groothandel",
+      "prijsafspraken",
+      "chargeback",
+      "marge",
+      "isv",
+      "business-central"
+    ],
+    "bronnen": [
+      {
+        "titel": "ERP Software Blog: Special Pricing Agreements in Business Central: How Distributors Can Recover What They Earn (29 dec 2026)",
+        "url": "https://erpsoftwareblog.com/2026/12/special-pricing-agreements-in-business-central-how-distributors-can-recover-what-they-earn/"
+      }
+    ],
+    "bron_type": "usecase_radar"
   }
 ]
