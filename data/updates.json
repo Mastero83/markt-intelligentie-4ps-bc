@@ -8264,5 +8264,29 @@
       }
     ],
     "bron_type": "usecase_radar"
+  },
+  {
+    "id": "radar-bcapps-15922-soa-agent-creation-control-2026-12-30",
+    "datum": "2026-12-30",
+    "gemeld_op": "2026-12-31",
+    "onderwerp": "Business Central: niet-beheerders kunnen de Sales Order Agent aanmaken via Agent Creation Control (BC30)",
+    "samenvatting": "Volgens de BC Observatory-samenvatting van BCApps-PR #15922 (gemerged 30-12-2026, main/BC30) kunnen gebruikers zonder beheerrechten een Sales Order Agent aanmaken als er een passende Agent Creation Control-regel voor hen bestaat. De controle geldt consequent in het Role Center, de setup en bij het opslaan.",
+    "relevantie": "Geeft BC-klanten en partners fijnmaziger governance over wie AI-agents mag aanmaken, wat de drempel verlaagt om agents breder in bedrijven (ook bouw/installatie op BC) uit te rollen zonder volledige adminrechten.",
+    "categorie": "ai_features",
+    "tags": [
+      "sales-order-agent",
+      "agent-governance",
+      "agent-creation-control",
+      "bcapps",
+      "bc30",
+      "business-central"
+    ],
+    "bronnen": [
+      {
+        "titel": "BC Observatory: #15922 [SOA] Let non-admins create the Sales Order Agent through Agent Creation Control (30 dec 2026)",
+        "url": "https://waldo1001.github.io/waldo.BCObservatory/changes/"
+      }
+    ],
+    "bron_type": "dagelijkse_radar"
   }
 ]

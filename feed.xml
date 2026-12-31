@@ -5,7 +5,17 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Wed, 30 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:30:00 +0000</lastBuildDate>
+<item>
+<title>Business Central: niet-beheerders kunnen de Sales Order Agent aanmaken via Agent Creation Control (BC30)</title>
+<link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
+<description>Volgens de BC Observatory-samenvatting van BCApps-PR #15922 (gemerged 30-12-2026, main/BC30) kunnen gebruikers zonder beheerrechten een Sales Order Agent aanmaken als er een passende Agent Creation Control-regel voor hen bestaat. De controle geldt consequent in het Role Center, de setup en bij het opslaan.
+
+Relevantie: Geeft BC-klanten en partners fijnmaziger governance over wie AI-agents mag aanmaken, wat de drempel verlaagt om agents breder in bedrijven (ook bouw/installatie op BC) uit te rollen zonder volledige adminrechten.</description>
+<pubDate>Wed, 30 Dec 2026 08:30:00 +0000</pubDate>
+<category>ai_features</category>
+<guid isPermaLink="false">radar-bcapps-15922-soa-agent-creation-control-2026-12-30</guid>
+</item>
 <item>
 <title>Web I Laboratories: AI toetst de planning van de hoofdaannemer op tekort aan monteurs vóór de aanneembeslissing</title>
 <link>https://www.constructionindustry.ai/product/web-i-laboratories-ai-schedule-planning-mep-labor-shortage/</link>
