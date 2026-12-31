@@ -7,6 +7,16 @@
 <language>nl-nl</language>
 <lastBuildDate>Thu, 31 Dec 2026 08:30:00 +0000</lastBuildDate>
 <item>
+<title>Copilot Cowork via BC MCP-server: achterstallige debiteuren in Excel en conceptmails voor opvolging</title>
+<link>https://erpsoftwareblog.com/2026/12/how-to-connect-copilot-cowork-to-dynamics-365-business-central/</link>
+<description>Probleem: medewerkers schakelen veel tussen applicaties om Business Central-gegevens om te zetten in rapporten en klantcommunicatie. Oplossing: Innovia koppelde Microsoft Copilot Cowork in een test via de Business Central MCP-server en een eigen plugin aan BC, en liet Cowork achterstallige klanten opzoeken, in een Excel-overzicht zetten en conceptmails voor opvolging schrijven; terugkerende stappen kunnen als herbruikbare Cowork-skill worden vastgelegd. Resultaat: de openstaande facturen werden correct opgehaald, maar niet-afgeletterde betalingen werden gemist, waardoor menselijke controle door iemand met financiële kennis nodig bleef.
+
+Relevantie: Inbrengen bij financieel managers van bedrijven die al op Microsoft 365 en BC werken met de vraag: welke terugkerende debiteurenopvolging of rapportage kost jullie nu handwerk, en wie zou de uitkomst van een AI-agent controleren?</description>
+<pubDate>Wed, 30 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-copilot-cowork-bc-mcp-debiteuren</guid>
+</item>
+<item>
 <title>Business Central: niet-beheerders kunnen de Sales Order Agent aanmaken via Agent Creation Control (BC30)</title>
 <link>https://waldo1001.github.io/waldo.BCObservatory/changes/</link>
 <description>Volgens de BC Observatory-samenvatting van BCApps-PR #15922 (gemerged 30-12-2026, main/BC30) kunnen gebruikers zonder beheerrechten een Sales Order Agent aanmaken als er een passende Agent Creation Control-regel voor hen bestaat. De controle geldt consequent in het Role Center, de setup en bij het opslaan.

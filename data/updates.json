@@ -8288,5 +8288,29 @@
       }
     ],
     "bron_type": "dagelijkse_radar"
+  },
+  {
+    "id": "uc-copilot-cowork-bc-mcp-debiteuren",
+    "datum": "2026-12-30",
+    "gemeld_op": "2026-12-31",
+    "onderwerp": "Copilot Cowork via BC MCP-server: achterstallige debiteuren in Excel en conceptmails voor opvolging",
+    "samenvatting": "Probleem: medewerkers schakelen veel tussen applicaties om Business Central-gegevens om te zetten in rapporten en klantcommunicatie. Oplossing: Innovia koppelde Microsoft Copilot Cowork in een test via de Business Central MCP-server en een eigen plugin aan BC, en liet Cowork achterstallige klanten opzoeken, in een Excel-overzicht zetten en conceptmails voor opvolging schrijven; terugkerende stappen kunnen als herbruikbare Cowork-skill worden vastgelegd. Resultaat: de openstaande facturen werden correct opgehaald, maar niet-afgeletterde betalingen werden gemist, waardoor menselijke controle door iemand met financiële kennis nodig bleef.",
+    "relevantie": "Inbrengen bij financieel managers van bedrijven die al op Microsoft 365 en BC werken met de vraag: welke terugkerende debiteurenopvolging of rapportage kost jullie nu handwerk, en wie zou de uitkomst van een AI-agent controleren?",
+    "categorie": "use_case",
+    "tags": [
+      "copilot-cowork",
+      "mcp",
+      "business-central",
+      "debiteurenbeheer",
+      "agents",
+      "human-in-the-loop"
+    ],
+    "bronnen": [
+      {
+        "titel": "How to Connect Copilot Cowork to Dynamics 365 Business Central (Innovia Consulting, ERP Software Blog)",
+        "url": "https://erpsoftwareblog.com/2026/12/how-to-connect-copilot-cowork-to-dynamics-365-business-central/"
+      }
+    ],
+    "bron_type": "usecase_radar"
   }
 ]
