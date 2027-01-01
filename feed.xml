@@ -5,7 +5,27 @@
 <link>https://github.com/Mastero83/markt-intelligentie-4ps-bc</link>
 <description>Dagelijkse markt- en AI-intelligentie rond 4PS Construct en Microsoft Dynamics 365 Business Central</description>
 <language>nl-nl</language>
-<lastBuildDate>Thu, 31 Dec 2026 08:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 08:30:00 +0000</lastBuildDate>
+<item>
+<title>BESIX Watpac: AI-assistent voor alle medewerkers, met MCP-koppeling naar het bouwmanagementplatform</title>
+<link>https://constructionmetrics.com/2026/12/31/besix-watpac-aws-quick-ai-staff-rollout/</link>
+<description>Probleem: de Australische aannemer wilde routinewerk versnellen, zoals rekenwerk op tekeningen van onderaannemers, betaalrapporten matchen met facturen en zoeken in contractdocumenten, met data in Australië, zonder modeltraining op eigen data en met rolgebaseerde toegang. Oplossing: uitrol van AWS Quick aan alle medewerkers (pilot met 20 leidinggevenden in juli, bedrijfsbreed in augustus) plus training; een lead engineer ontsloot de API van het bouwmanagementplatform in ongeveer twee dagen als MCP-tools, zodat projectdata zonder systeemwissel in de assistent beschikbaar is. Resultaat volgens AWS: 450 actieve gebruikers binnen een maand, 79% van de ondervraagden ervaart hogere productiviteit, en een kwartaalreview van zes systemen ging van enkele dagen naar 4 tot 6 uur.
+
+Relevantie: Inbrengen bij directie of IT van middelgrote en grote bouwers met de vraag: welke data uit jullie bouw-ERP (zoals 4PS Construct of BC) zouden medewerkers in een AI-assistent willen bevragen, en welke voorwaarden over datalocatie en rechten stellen jullie daaraan?</description>
+<pubDate>Thu, 31 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-besix-watpac-aws-quick-mcp-bouw-2026-12-31</guid>
+</item>
+<item>
+<title>Brown Haven Homes: AI toetst elke inkooporder aan andere goedgekeurde leveranciers vóór het geld vastligt</title>
+<link>https://constructionmetrics.com/2026/12/30/brown-haven-oasis-ai-purchase-order-savings/</link>
+<description>Probleem: bij deze Amerikaanse woningbouwer wijken bijna alle woningen af van het basisplan en zaten ERP, CRM, SharePoint en klantdata in losse systemen. Oplossing: het eigen AI-platform Oasis combineert de materiaallijst uit Higharc Estimate met kostendata uit het ERP, vergelijkt elke komende inkooporderregel met de andere goedgekeurde leveranciers en markeert goedkopere alternatieven; een inkoper keurt elke wissel goed of af. Resultaat volgens de eigen cijfers van de bouwer: gemiddeld meer dan $16.000 besparing op inkooporders per woning, en $12.600 op één order voor een vloerplaat.
+
+Relevantie: Inbrengen bij projectmatige bouwers en installateurs met veel inkoop per project, met de vraag: controleren jullie inkooporders nu al tegen alternatieve leveranciers en prijsafspraken in het ERP, en wie beslist over een wissel?</description>
+<pubDate>Wed, 30 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-brown-haven-oasis-inkooporder-leverancierscheck-2026-12-30</guid>
+</item>
 <item>
 <title>Copilot Cowork via BC MCP-server: achterstallige debiteuren in Excel en conceptmails voor opvolging</title>
 <link>https://erpsoftwareblog.com/2026/12/how-to-connect-copilot-cowork-to-dynamics-365-business-central/</link>
@@ -25,6 +45,16 @@ Relevantie: Geeft BC-klanten en partners fijnmaziger governance over wie AI-agen
 <pubDate>Wed, 30 Dec 2026 08:30:00 +0000</pubDate>
 <category>ai_features</category>
 <guid isPermaLink="false">radar-bcapps-15922-soa-agent-creation-control-2026-12-30</guid>
+</item>
+<item>
+<title>Volt Cortex: AI-agents op Business Central voor datamigratie, AL-ontwikkeling en dagelijkse finance-taken</title>
+<link>https://windowsforum.com/news/volt-cortex-enters-private-preview-for-business-central-ai-migration-and-al-speed-claims-remain-unverified.459090/</link>
+<description>Probleem: algemene AI-assistenten missen de bedrijfsspecifieke context (processen, maatwerk, ISV-apps, koppelingen) die nodig is om in een BC-omgeving echt werk te doen. Oplossing: Volt Technologies brengt Volt Cortex in private preview, een orkestratielaag op Business Central en Copilot Studio die agents een beheerde kennisbank met SOP's, integraties en BC-broncode geeft, AL-wijzigingen via GitHub ALM uitrolt, Copilot Studio-agents inzet voor o.a. maandafsluiting, orderuitzonderingen en inkoopfacturen, en als MCP-server ook vanuit Claude en ChatGPT bruikbaar is. Resultaat: Volt claimt circa 5x snellere initiële datamigratie en een nieuw BC-veld van eis tot sandbox in 12 minuten; onafhankelijke onderbouwing van die cijfers ontbreekt volgens de bron, en klanten valideren gemigreerde data nog zelf.
+
+Relevantie: Inbrengen bij klanten die een migratie naar BC of 4PS Construct in de cloud voorbereiden of veel maatwerk hebben, met de vraag: waar zit nu de meeste doorlooptijd in jullie implementatie of wijzigingsverzoeken, en hoe is jullie proces- en maatwerkkennis vastgelegd?</description>
+<pubDate>Tue, 29 Dec 2026 08:30:00 +0000</pubDate>
+<category>use_case</category>
+<guid isPermaLink="false">uc-volt-cortex-bc-agents-migratie-al-2026-12-29</guid>
 </item>
 <item>
 <title>Web I Laboratories: AI toetst de planning van de hoofdaannemer op tekort aan monteurs vóór de aanneembeslissing</title>
